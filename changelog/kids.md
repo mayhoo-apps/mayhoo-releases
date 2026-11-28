@@ -2,6 +2,14 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.29 (2026-11-28)
+- Kids 0.29: cuter card backs (Gemini, sticker style: one big smiling owl, fish, rainbow or rocket on a calm color)
+- Tiles for Pinochle, TriPeaks, Baccarat, Sumo Push, Threes, Math Facts and Balance; Learn listed (GitHub builds) with a berry tile to match its icon
+- Casino: Baccarat (Player, Banker less 5%, Tie 8 to 1; house drawing rules; recent-results dots)
+- Solitaire: TriPeaks (three peaks, one up or down from the waste, streaks; hint finds the longest run)
+- Cards: Pinochle (partnership, bid by 10s from 200, meld card, must-beat play; Hootie plays each card out 400 ways)
+- Kids 0.28: redrawn Old Maid skunk with one tail (Gemini drew two)
+
 ## 0.28 (2026-11-28)
 - Kids 0.28: redrawn Old Maid skunk with one tail (Gemini drew two)
 - Kids 0.27: Old Maid starts by showing the skunk card big while Hootie explains it has no match
