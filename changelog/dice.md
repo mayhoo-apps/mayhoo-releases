@@ -2,6 +2,14 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.18 (2026-11-28)
+- Tiles for Pinochle, TriPeaks, Baccarat, Sumo Push, Threes, Math Facts and Balance; Learn listed (GitHub builds) with a berry tile to match its icon
+- Dice: Threes (low score, 3s are zero, keep at least one each roll; Hootie plays the exact odds)
+- Casino: Baccarat (Player, Banker less 5%, Tie 8 to 1; house drawing rules; recent-results dots)
+- Solitaire: TriPeaks (three peaks, one up or down from the waste, streaks; hint finds the longest run)
+- Cards: Pinochle (partnership, bid by 10s from 200, meld card, must-beat play; Hootie plays each card out 400 ways)
+- Farkle and Hootzee: drag a finger across the dice to hold (or let go of) several at once
+
 ## 0.17 (2026-11-28)
 - Farkle and Hootzee: drag a finger across the dice to hold (or let go of) several at once
 - Hootie: just the advice and its reason (no "I played the hand out 400 ways")
