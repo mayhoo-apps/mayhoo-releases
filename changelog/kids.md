@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.7 (2026-11-28)
+- Kids 0.7: gentler animal voices (pitch 0.8-1.25, speed 0.82-1.1); the extreme pitches sounded strange
+- Kids 0.6: grown-ups lock says what to do: 'For grown-ups', a one-line instruction, and the number in big words above the buttons
+
 ## 0.6 (2026-11-28)
 - Kids 0.6: grown-ups lock says what to do: 'For grown-ups', a one-line instruction, and the number in big words above the buttons
 
