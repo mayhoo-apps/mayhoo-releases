@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.26 (2026-11-28)
+- Kids 0.26: Old Maid ending: the skunk card flies out big from whoever had it, wiggles, "Ribbit had the skunk!", and the skunk giggles (Gemini clip) before the results
+- Kids 0.25: Old Maid cards sit side by side when they fit, so every word shows; the odd last menu tile keeps its size (checked on the Pixel 8a)
+
 ## 0.25 (2026-11-28)
 - Kids 0.25: Old Maid cards sit side by side when they fit, so every word shows; the odd last menu tile keeps its size (checked on the Pixel 8a)
 
