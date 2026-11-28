@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.14 (2026-11-28)
+- Kids 0.14: Hootie says "Okay, it's your turn now!" when play comes back to you (Go Fish, Memory); Gemini clip
+- Kids 0.13: Go Fish shows the out-of-cards rule: when a hand runs empty, the new card flies from the pond and the message says why (it used to just appear)
+
 ## 0.13 (2026-11-28)
 - Kids 0.13: Go Fish shows the out-of-cards rule: when a hand runs empty, the new card flies from the pond and the message says why (it used to just appear)
 - Kids 0.12: in Go Fish your matching card stays in your hand until the new card lands, then the two make the pair
