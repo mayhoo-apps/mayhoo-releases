@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.101 (2026-11-28)
+- Icons: friendly round eyes with blush, no ear tufts (they read as angry); Duel is two players facing each other
+
 ## 0.100 (2026-11-28)
 - New launcher icons: one cream symbol with the Mayhoo owl eyes per app, made with Gemini to Ava's style guide (art/gemini/icons/ICON_STYLE.md); short launcher labels (Cards, Rummy, Hub...)
 - Cards: side players sit below the scoreboard on short screens (Hearts portrait covered 'Lowest wins at 100')
