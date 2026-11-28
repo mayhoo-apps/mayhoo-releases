@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.15 (2026-11-28)
+- Kids 0.15: in Memory Hootie names each picture as it turns over ("A star!", "Another star! Yay, a match!", "A teddy bear! Not a match."); tiles stay up until he's done; 105 new Gemini clips
+- Kids 0.14: Hootie says "Okay, it's your turn now!" when play comes back to you (Go Fish, Memory); Gemini clip
+
 ## 0.14 (2026-11-28)
 - Kids 0.14: Hootie says "Okay, it's your turn now!" when play comes back to you (Go Fish, Memory); Gemini clip
 - Kids 0.13: Go Fish shows the out-of-cards rule: when a hand runs empty, the new card flies from the pond and the message says why (it used to just appear)
