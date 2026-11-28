@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.22 (2026-11-28)
+- Kids 0.22: Spot the Match speech bubble is drawn on top of the cards and always comes from the animal
+- Kids 0.21: Card War lines are plainer: My card wins!, Your card wins!, Lucky me! (dropped Mine is bigger, Yours is bigger, Ooh a big one)
+
 ## 0.21 (2026-11-28)
 - Kids 0.21: Card War lines are plainer: My card wins!, Your card wins!, Lucky me! (dropped Mine is bigger, Yours is bigger, Ooh a big one)
 - Kids 0.20: Spot the Match takes a tap on the matching picture on either card
