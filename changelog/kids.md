@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.24 (2026-11-28)
+- Kids 0.24: Go Fish and Old Maid show each animal's hand as a little fan of face-down cards instead of a number
+- Kids 0.23: Old Maid with our own picture cards (10 pairs from the Kids pictures, word under each) and a silly Gemini skunk as the odd card; you and two animals; your turn fans out the other player's cards to tap; pairs show and fly to the pile; spoken lines in Gemini voices
+
 ## 0.23 (2026-11-28)
 - Kids 0.23: Old Maid with our own picture cards (10 pairs from the Kids pictures, word under each) and a silly Gemini skunk as the odd card; you and two animals; your turn fans out the other player's cards to tap; pairs show and fly to the pile; spoken lines in Gemini voices
 
