@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.6 (2026-11-28)
+- Kids 0.6: grown-ups lock says what to do: 'For grown-ups', a one-line instruction, and the number in big words above the buttons
+
 ## 0.5 (2026-11-28)
 - Kids 0.5: kids' own How to play page (game picture, five big numbered steps in crayon boxes on the game's scene, Read it to me, Let's play!) instead of the grown-up rules screen
 - Kids 0.5: each animal speaks with its own phone voice (offline English voices), plus its own pitch and speed
