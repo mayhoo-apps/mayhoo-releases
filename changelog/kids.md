@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.12 (2026-11-28)
+- Kids 0.12: in Go Fish your matching card stays in your hand until the new card lands, then the two make the pair
+- Kids 0.11: the Go Fish pond's water is drawn at full strength (it was faded to 20%) and the cards spread across it
+
 ## 0.11 (2026-11-28)
 - Kids 0.11: the Go Fish pond's water is drawn at full strength (it was faded to 20%) and the cards spread across it
 - Kids 0.10: Go Fish waits for each line to be said (question, then answer, then the card moves); the pond is a pool of water with the cards scattered face down in it
