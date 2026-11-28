@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.18 (2026-11-28)
+- Kids 0.18: Card War ties play out step by step: the two same cards stay up, the animal says Card war!, your tap lays one card face down and one face up on each side, the animal says who won, then every card flies to the winner's pile (pile counts change when they land)
+
 ## 0.17 (2026-11-28)
 - Kids 0.17: shared cheer lines (Lines.java) across all four games: animals cheer your matches, pairs, wins and finds, and say a happy word for their own, never twice in a row
 - Kids 0.16: Spot the Match gets harder by level (Easy 3 pictures a card, Medium 4, Hard 6; planes of order 2, 3, 5, at most 14 cards); 15 cheers and 8 found-it lines, never twice in a row (1,285 new Gemini clips)
