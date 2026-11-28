@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.8 (2026-11-28)
+- Kids 0.8: Go Fish shows every card move: dealt pairs show, slide together and fly to the pairs pile; handed-over cards fly from the animal; fished cards fly from the pond; new pairs fly to the pile with a sound (pair counts tick up when they land)
+- Hub tiles now match the app icons: Rummy red, Solitaire blue, Puzzles purple, Casino green, Duel teal, Dice gold, Kids orange
+- Kids 0.7: gentler animal voices (pitch 0.8-1.25, speed 0.82-1.1); the extreme pitches sounded strange
+
 ## 0.7 (2026-11-28)
 - Kids 0.7: gentler animal voices (pitch 0.8-1.25, speed 0.82-1.1); the extreme pitches sounded strange
 - Kids 0.6: grown-ups lock says what to do: 'For grown-ups', a one-line instruction, and the number in big words above the buttons
