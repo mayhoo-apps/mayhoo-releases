@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.20 (2026-11-28)
+- Kids 0.20: Spot the Match takes a tap on the matching picture on either card
+- Kids 0.19: Spot the Match has one puzzle: you and the animal race to find the picture on YOUR card and the middle card (the animal's own small card was confusing)
+
 ## 0.19 (2026-11-28)
 - Kids 0.19: Spot the Match has one puzzle: you and the animal race to find the picture on YOUR card and the middle card (the animal's own small card was confusing)
 - Hootie: just the advice and its reason (no "I played the hand out 400 ways")
