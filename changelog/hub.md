@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.63 (2026-11-28)
+- Hub tiles now match the app icons: Rummy red, Solitaire blue, Puzzles purple, Casino green, Duel teal, Dice gold, Kids orange
+- Icons: friendly round eyes with blush, no ear tufts (they read as angry); Duel is two players facing each other
+
 ## 0.62 (2026-11-28)
 - Icons: friendly round eyes with blush, no ear tufts (they read as angry); Duel is two players facing each other
 - New launcher icons: one cream symbol with the Mayhoo owl eyes per app, made with Gemini to Ava's style guide (art/gemini/icons/ICON_STYLE.md); short launcher labels (Cards, Rummy, Hub...)
