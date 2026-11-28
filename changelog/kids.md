@@ -2,6 +2,14 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.5 (2026-11-28)
+- Kids 0.5: kids' own How to play page (game picture, five big numbered steps in crayon boxes on the game's scene, Read it to me, Let's play!) instead of the grown-up rules screen
+- Kids 0.5: each animal speaks with its own phone voice (offline English voices), plus its own pitch and speed
+- Kids 0.5: playful menu and Settings background (grape-to-ocean night with glows, crayon squiggles, confetti and stars); Spot the Match pictures no longer overlap; shorter star line on the menu
+- Kids 0.5: Spot the Match; 35 cartoon pictures (Memory and Spot pick fresh ones each game); stars shown on the menu and unlock four kid card backs; Card War animals talk; readable grown-ups question
+- Kids 0.4: Memory uses cartoon pictures (Gemini: ball, banana, car, cupcake, fish, star, strawberry, sun; six per game); new kids win tune (marimba run + bells, synthesized by tools/sound/kids_win.py) for every ending, with Hootie cheering out loud
+- Kids 0.3: Go Fish plays with pairs (they go down right away); silly animal voices say every line ("Bananas, got any sixes?", "Do you have any fives?"); rank names in words
+
 ## 0.2 (2026-11-28)
 - New launcher icons: one cream symbol with the Mayhoo owl eyes per app, made with Gemini to Ava's style guide (art/gemini/icons/ICON_STYLE.md); short launcher labels (Cards, Rummy, Hub...)
 - Hand and Foot: Hootie plays each choice two trips around the table ahead (100 ways) and scores the table; +183 pts a round over the old advice (3,000 rounds)
