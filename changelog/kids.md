@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.28 (2026-11-28)
+- Kids 0.28: redrawn Old Maid skunk with one tail (Gemini drew two)
+- Kids 0.27: Old Maid starts by showing the skunk card big while Hootie explains it has no match
+
 ## 0.27 (2026-11-28)
 - Kids 0.27: Old Maid starts by showing the skunk card big while Hootie explains it has no match
 - Kids 0.26: Old Maid ending: the skunk card flies out big from whoever had it, wiggles, "Ribbit had the skunk!", and the skunk giggles (Gemini clip) before the results
