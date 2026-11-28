@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.10 (2026-11-28)
+- Kids 0.10: Go Fish waits for each line to be said (question, then answer, then the card moves); the pond is a pool of water with the cards scattered face down in it
+- Kids 0.9: recorded Gemini voices (1,159 clips, gemini-2.5-flash-preview-tts: five animal voices + Hootie, made by tools/sound/kids_voices.py); Hootie explains the rules for the moment in every game; steady two-line message box
+
 ## 0.9 (2026-11-28)
 - Kids 0.9: recorded Gemini voices (1,159 clips, gemini-2.5-flash-preview-tts: five animal voices + Hootie, made by tools/sound/kids_voices.py); Hootie explains the rules for the moment in every game; steady two-line message box
 - Kids 0.8: Go Fish shows every card move: dealt pairs show, slide together and fly to the pairs pile; handed-over cards fly from the animal; fished cards fly from the pond; new pairs fly to the pile with a sound (pair counts tick up when they land)
