@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.19 (2026-11-28)
+- Kids 0.19: Spot the Match has one puzzle: you and the animal race to find the picture on YOUR card and the middle card (the animal's own small card was confusing)
+- Hootie: just the advice and its reason (no "I played the hand out 400 ways")
+- Kids 0.18: Card War ties play out step by step: the two same cards stay up, the animal says Card war!, your tap lays one card face down and one face up on each side, the animal says who won, then every card flies to the winner's pile (pile counts change when they land)
+
 ## 0.18 (2026-11-28)
 - Kids 0.18: Card War ties play out step by step: the two same cards stay up, the animal says Card war!, your tap lays one card face down and one face up on each side, the animal says who won, then every card flies to the winner's pile (pile counts change when they land)
 
