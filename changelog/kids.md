@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.30 (2026-11-28)
+- Kids 0.30: Hoots the baby owl is the Kids helper instead of grown-up Hootie: new Gemini sticker art (matches the owl card back) and a young voice (Gemini Zephyr, 208 clips re-recorded); "Hoots says:"
+- Kids 0.29: cuter card backs (Gemini, sticker style: one big smiling owl, fish, rainbow or rocket on a calm color)
+
 ## 0.29 (2026-11-28)
 - Kids 0.29: cuter card backs (Gemini, sticker style: one big smiling owl, fish, rainbow or rocket on a calm color)
 - Tiles for Pinochle, TriPeaks, Baccarat, Sumo Push, Threes, Math Facts and Balance; Learn listed (GitHub builds) with a berry tile to match its icon
