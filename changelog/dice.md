@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.17 (2026-11-28)
+- Farkle and Hootzee: drag a finger across the dice to hold (or let go of) several at once
+- Hootie: just the advice and its reason (no "I played the hand out 400 ways")
+
 ## 0.16 (2026-11-28)
 - Hub tiles now match the app icons: Rummy red, Solitaire blue, Puzzles purple, Casino green, Duel teal, Dice gold, Kids orange
 
