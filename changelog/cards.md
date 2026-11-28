@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.102 (2026-11-28)
+- Hub tiles now match the app icons: Rummy red, Solitaire blue, Puzzles purple, Casino green, Duel teal, Dice gold, Kids orange
+- Icons: friendly round eyes with blush, no ear tufts (they read as angry); Duel is two players facing each other
+
 ## 0.101 (2026-11-28)
 - Icons: friendly round eyes with blush, no ear tufts (they read as angry); Duel is two players facing each other
 
