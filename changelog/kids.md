@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.23 (2026-11-28)
+- Kids 0.23: Old Maid with our own picture cards (10 pairs from the Kids pictures, word under each) and a silly Gemini skunk as the odd card; you and two animals; your turn fans out the other player's cards to tap; pairs show and fly to the pile; spoken lines in Gemini voices
+
 ## 0.22 (2026-11-28)
 - Kids 0.22: Spot the Match speech bubble is drawn on top of the cards and always comes from the animal
 - Kids 0.21: Card War lines are plainer: My card wins!, Your card wins!, Lucky me! (dropped Mine is bigger, Yours is bigger, Ooh a big one)
