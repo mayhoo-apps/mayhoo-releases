@@ -1,0 +1,18 @@
+# Mayhoo Learn release notes
+
+Newest first. The app shows the notes for every version newer than the one you have.
+
+## 0.1 (2026-11-28)
+- Tiles for Pinochle, TriPeaks, Baccarat, Sumo Push, Threes, Math Facts and Balance; Learn listed (GitHub builds) with a berry tile to match its icon
+- Mayhoo Learn 0.1: Math Facts (20 against the clock, misses come back, best times and stars) and Balance (algebra on a balance scale, four levels); berry open-book icon
+- Casino: Baccarat (Player, Banker less 5%, Tie 8 to 1; house drawing rules; recent-results dots)
+- Solitaire: TriPeaks (three peaks, one up or down from the waste, streaks; hint finds the longest run)
+- Cards: Pinochle (partnership, bid by 10s from 200, meld card, must-beat play; Hootie plays each card out 400 ways)
+- Hootie: just the advice and its reason (no "I played the hand out 400 ways")
+- Hub tiles now match the app icons: Rummy red, Solitaire blue, Puzzles purple, Casino green, Duel teal, Dice gold, Kids orange
+- Hand and Foot: Hootie plays each choice two trips around the table ahead (100 ways) and scores the table; +183 pts a round over the old advice (3,000 rounds)
+- Mayhoo Kids 0.1: Go Fish, Memory and Card War with twelve animal friends
+- The owl is Hootie: "Hootie says", "Ask Hootie", HOOTIE over the advice box (Jena's name)
+- Release all eight apps: Dice listed for Play builds (Hub and every Settings list), tip_50/tip_100; Dice joins the daily Play push
+- Play: daily closed-testing push script (play_daily.sh, hold list) and track tool; tip jar adds tip_50 and tip_100
+
