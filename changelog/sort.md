@@ -2,6 +2,14 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.8 (2026-11-29)
+- Sort 0.8: Spartan Stadium redone from a real game-day photo (the outside view is gone); two more pictures of Duane's maltipoos without costumes (135 pictures)
+- Sort 0.8: a tap always starts the road (and the belt) moving; before, a tap that changed nothing else on screen left the cars waiting
+- Sort 0.8: Beaumont Tower (flat pinnacled top) and the outside of Spartan Stadium redone from Wikimedia Commons photos as guides; the maltipoo picture is now Duane's two dogs (gray and white) in an autumn park
+- Sort 0.8: Parking fixes from Duane: cars park from the back so the front ones must move first, a full garage of one color closes its gate (cars stay; close every garage to win), one open garage (only the reserved one from level 10), a 2.2-second lap
+- Learn 0.22: geography. Maps: find countries by region (Europe, Africa, Asia, North and South America, Oceania) or US states on the map, and capitals (US states; countries of 20M+) with the same spaced repetition as Math Facts; Pin Drop: a Gemini picture and a clue for one of 28 landmarks, drop a pin on the world map, see miles/km and points (1,000, halved every 1,000 km). Map outlines from Natural Earth (public domain, tools/geo/make_geo.py; Crimea drawn with Ukraine, as the US and UN recognize it). Pinch and drag to zoom; wide maps start filling the height; labels stay on screen. Gemini tiles for Maps and Pin Drop.
+- Sort 0.7: the outside of Spartan Stadium with its big sign (no logos); Hiroshima Castle redone dark-walled (134 pictures)
+
 ## 0.7 (2026-11-29)
 - Sort 0.7: the outside of Spartan Stadium with its big sign (no logos); Hiroshima Castle redone dark-walled (134 pictures)
 - Sort 0.7: Picture Snap has 133 pictures (43 new from Duane's list: Mackinac Bridge, Arch Rock, Chapel Rock, Kitch-iti-kipi, Beaumont Tower, up-north fall color, Trunk Bay, Hawaii, Isla Mujeres, Costa Rica, Arizona, Seattle, San Francisco, Kyoto, Fuji, Tokyo, Hiroshima, Osaka, Kenroku-en, Korea, Taj Mahal, Venice, Tower Bridge, Great Wall, Hong Kong, Singapore, New York, a maltipoo, Aruba glass beach and colorful ones); the picture list has All and Categories (a list of folders with counts), new Japan and Around the world folders
