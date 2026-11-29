@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.12 (2026-11-29)
+- Sort 0.12: Blaster drop is harder: bigger blasters that come further out of order (more of them wait and fill the dock), more decoys in later levels (careless play now loses about half the time; every level still checked finishable); the dock-full note clears when a place opens
+- Sort 0.12: Blaster belt gets the machine at its bottom-left corner where blasters get on and off, and runs faster (5.5 s lap); Blaster drop fires in real time so several blasters share the dock, blasters with more shots than their color shows wait (and fill the dock), ? blasters, and a full dock of blasters with nothing to shoot loses
+- Sort 0.11: the eight new dog pictures redone with varied poses (running, napping, leaping, tug of war, by the lake, snow, garden, chasing a ball)
+
 ## 0.11 (2026-11-29)
 - Sort 0.11: the eight new dog pictures redone with varied poses (running, napping, leaping, tug of war, by the lake, snow, garden, chasing a ball)
 - Sort 0.10: Spartan Stadium picture removed (Duane); eight more pictures of his two maltipoos and an Our dogs folder (142 pictures)
