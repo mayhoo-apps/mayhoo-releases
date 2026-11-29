@@ -2,6 +2,13 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.13 (2026-11-29)
+- Tiles 0.13: Mahjong: Gemini engraved faces for every tile (dots, bamboo, numbers, winds, dragons; counts and characters checked); bright always means you can take it and blocked tiles are clearly shaded, no more darkening by layer
+- Sort 0.4: every Blaster column starts with a blaster that can shoot; Picture Snap adds Pictured Rocks, Miners Castle, Tahquamenon Falls, Spartan Stadium and the Detroit skyline (90 pictures)
+- Sort 0.4: Blaster sort blasters ride a belt round the picture and shoot straight in at their color; leftovers park in 5 holding spots (tap to send again; full spots = stuck). Picture Snap has 85 pictures (63 new Gemini photos incl. Christmas, snow, beaches, a restaurant wall, marina, Lake Michigan, Mackinac Island and bridge, Sleeping Bear, South Manitou lighthouse)
+- Play Hub lists Numbers, Tiles, Sort, Learn and Kids (they're on Google Play now)
+- Play Hub shows Update as soon as Play has a newer game: play_daily.sh publishes play-versions.json, the Hub reads it (falls back to the versions it was built with)
+
 ## 0.12 (2026-11-29)
 - Splash: the app name shrinks to fit narrow screens (Mayhoo Numbers, Solitaire, Puzzles ran off the edges)
 - Tiles 0.11: Hootlands: no 'X'S HABITAT' label drawn over the NEXT row (the highlighted panel and status line say whose land it is)
