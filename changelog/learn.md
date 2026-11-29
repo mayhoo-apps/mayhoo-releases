@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.18 (2026-11-29)
+- Learn 0.18: the miss pop-up's Pause is a small part with just the pause symbol; Got it gets the rest of the button
+- Learn 0.17: Balance keeps the equation out of Levels 1 and 2; the math code is introduced after 2 solves in Level 3 (or on entering Level 4); a solved scale reads x = ? until the answer is picked, and the prompt no longer states x
+
 ## 0.17 (2026-11-29)
 - Learn 0.17: Balance keeps the equation out of Levels 1 and 2; the math code is introduced after 2 solves in Level 3 (or on entering Level 4); a solved scale reads x = ? until the answer is picked, and the prompt no longer states x
 - Learn 0.16: a miss opens a pop-up: "That's not right" (or "Time's up!") with what you typed, the fact and its answer, Hootie's advice with his picture, and a split Pause | Got it button; the fill runs across Got it and moves on at 15 s, Pause stops it and leaves one big Got it
