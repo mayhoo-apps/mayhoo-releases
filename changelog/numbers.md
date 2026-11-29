@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.9 (2026-11-29)
+- Numbers 0.9: Figures tips lead with Duane's 8-tile opening pair, 2×3+4=10 then 96÷8−5=7 (all ten digits, all four signs)
+
 ## 0.8 (2026-11-29)
 - Numbers 0.8: Today's equation is always 8 tiles (Duane's favorite, the classic length); new Figures games start at 8
 - Tiles 0.5: Hootlands, a terrain-domino habitat builder for 2-4 players
