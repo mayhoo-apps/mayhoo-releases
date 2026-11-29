@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.6 (2026-11-29)
+- Learn 0.6: Math Facts answers count by themselves, right or wrong: half a second after the answer's number of digits is typed (⌫ fixes a slip), or after a 1.5 s pause; 10 s per question (the card's band runs down), then it counts as a miss
+- Learn 0.5: Balance skips the last 8 puzzles of a level; Level 2 has more box/acorn combinations (2-5 boxes, 2-7 acorns each)
+
 ## 0.5 (2026-11-29)
 - Learn 0.5: Balance skips the last 8 puzzles of a level; Level 2 has more box/acorn combinations (2-5 boxes, 2-7 acorns each)
 - Learn 0.4: each sign has its own colored row of numbers (swipe to toggle, All/Clear); a right answer shows green for half a second before it counts; Balance: 3 puzzles per level then Level N+1 is suggested, warm light behind piles, Make N groups shares acorns one group per box and a swiped group leaves with its box
