@@ -2,6 +2,12 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.15 (2026-11-29)
+- Sort 0.15: Parking road a clearer shade lighter
+- Sort 0.15: Parking cars on the road are bigger, outlined in white with a shadow, on a lighter road
+- Sort 0.15: Blaster drop: drag a blaster onto the dock place you want (it shoots the bottom pixels nearest its place first; a tap still takes the first free place); no moves counter in either Blaster mode
+- Splash: soft dark band and outline behind the app name and version, so they read over light art (Tiles, Numbers)
+
 ## 0.14 (2026-11-29)
 - Splash: soft dark band and outline behind the app name and version, so they read over light art (Tiles, Numbers)
 - Sort 0.13: Parking layouts always fit (gaps counted when scaling), a strip at the top keeps garages off the header, and the traffic light sits there instead of on the road
