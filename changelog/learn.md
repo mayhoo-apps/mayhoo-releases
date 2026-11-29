@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.2 (2026-11-29)
+- Learn 0.2 phone fixes: full-strength backgrounds and pictures (paint alpha), roomier setup, keypad at the bottom, buttons clear of the owl, known + learning bar, new facts mixed by size, bigger boxes, steady status height, math-code card tidied; new Balance tile (Hootie, mystery box, acorns)
+- Hub catalog: new Learn blurb (Math Facts that bring back what you miss; Balance mystery box)
+- Learn 0.2: Math Facts with full control and spaced repetition; Balance rebuilt as a real scale
+
 ## 0.1 (2026-11-28)
 - Tiles for Pinochle, TriPeaks, Baccarat, Sumo Push, Threes, Math Facts and Balance; Learn listed (GitHub builds) with a berry tile to match its icon
 - Mayhoo Learn 0.1: Math Facts (20 against the clock, misses come back, best times and stars) and Balance (algebra on a balance scale, four levels); berry open-book icon
