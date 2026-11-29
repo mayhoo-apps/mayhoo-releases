@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.27 (2026-11-29)
+- Learn 0.27: Pin Drop keeps the confirm (tap places or moves the pin, Drop confirms) but drops the Try again and hand-off buttons: tap the map for another pin, or Keep it; two players confirm in turn with the first pin hidden
+- Learn 0.26: Pin Drop takes fewer taps: a tap on the map is the pin (no Drop button), tap again to try again or Keep it; two players just tap in turn (the first pin stays hidden, no ready button)
+- Duel 0.26: Double Take has 120 pictures (63 new Gemini ones); each game picks its 57, taking the ones last game didn't use first, so back-to-back games share none
+
 ## 0.26 (2026-11-29)
 - Learn 0.26: Pin Drop takes fewer taps: a tap on the map is the pin (no Drop button), tap again to try again or Keep it; two players just tap in turn (the first pin stays hidden, no ready button)
 - Duel 0.26: Double Take has 120 pictures (63 new Gemini ones); each game picks its 57, taking the ones last game didn't use first, so back-to-back games share none
