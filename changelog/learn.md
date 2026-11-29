@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.8 (2026-11-29)
+- Learn 0.8: Math Facts picker is a list of signs: a circle turns each on, tapping a row opens its numbers 0-12 (0 is new, not for ÷) with All/Clear; closed rows show what's picked ("1–4")
+
 ## 0.7 (2026-11-29)
 - Learn 0.7: Math Facts picker scrolls when it doesn't fit, Start stays pinned below it (never covers the sections), tighter sections with 3-4 signs; drag up/down scrolls, a sideways drag from a number swipes numbers on/off, a tap toggles
 - Learn 0.6: Math Facts answers count by themselves, right or wrong: half a second after the answer's number of digits is typed (⌫ fixes a slip), or after a 1.5 s pause; 10 s per question (the card's band runs down), then it counts as a miss
