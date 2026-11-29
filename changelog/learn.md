@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.15 (2026-11-29)
+- Learn 0.15 (vc15; back to 0.x until production): spaced repetition tuned to research: within 3 s = fluent and moves up, slower keeps its box; forgotten facts (lapses) get shorter waits (-20% each, down to half); a first miss comes back right away, ~3 and ~7 questions later; at most 40% of a round is new facts, mixed with known ones
+- Learn 1.4: the first miss of a fact in a round is asked again right after Got it ("Now you try it!") and still comes back later; a second miss only comes back later. A fact's dot fills once no copies of it are left
+
 ## 1.4 (2026-11-29)
 - Learn 1.4: the first miss of a fact in a round is asked again right after Got it ("Now you try it!") and still comes back later; a second miss only comes back later. A fact's dot fills once no copies of it are left
 - Learn 1.3: after a miss, a gold Got it button over the keypad; a lighter fill runs across it and after 15 s it moves on by itself (tap it, or any key, to go on sooner)
