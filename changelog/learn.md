@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.20 (2026-11-29)
+- Learn 0.20: Balance piles put boxes and acorns side by side (never stacked), pans hang at the same height for every puzzle, and the solved box's acorns pop up into a neat block above it with the count in the pan's tag (no label over the beam)
+- Learn 0.19: Hootie strategy tips for every fact (9s/8s via 10, make ten, count on/back, down to ten, count up, doubles and near doubles, x4 double-double, x3/x6/x11/x12 tricks, halves for ÷2); Balance has 6 levels: pictures-only 1-2, then the math code and Levels 3-4 redo them with an x box (Gemini) and the equation, 5-6 go further; a level opens after 10 solves, 3 on a return
+
 ## 0.19 (2026-11-29)
 - Learn 0.19: Hootie strategy tips for every fact (9s/8s via 10, make ten, count on/back, down to ten, count up, doubles and near doubles, x4 double-double, x3/x6/x11/x12 tricks, halves for ÷2); Balance has 6 levels: pictures-only 1-2, then the math code and Levels 3-4 redo them with an x box (Gemini) and the equation, 5-6 go further; a level opens after 10 solves, 3 on a return
 - Numbers 0.2: Notes is now Pencil; new Auto pencil button keeps every empty square marked with the numbers still possible there, updates as you play, and stays on (in every game) until turned off
