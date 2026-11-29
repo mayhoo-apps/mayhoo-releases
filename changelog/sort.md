@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.9 (2026-11-29)
+- Sort 0.9: Spartan Stadium is now the outside view after Duane's own photo (big sign board as a plain green panel, no logo)
+- Sort 0.8: Spartan Stadium redone from a real game-day photo (the outside view is gone); two more pictures of Duane's maltipoos without costumes (135 pictures)
+
 ## 0.8 (2026-11-29)
 - Sort 0.8: Spartan Stadium redone from a real game-day photo (the outside view is gone); two more pictures of Duane's maltipoos without costumes (135 pictures)
 - Sort 0.8: a tap always starts the road (and the belt) moving; before, a tap that changed nothing else on screen left the cars waiting
