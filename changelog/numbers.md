@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.11 (2026-11-29)
+- Numbers 0.11: Undo, Erase, Pencil and Auto are the standard Mayhoo plate buttons (gold with a check when on); Hootie is the round owl button; in Pencil mode the keys for the chosen square's marks light up and a tap turns each mark on or off
+- Numbers 0.10: Today's Equation works like the Puzzles daily: play it, keep a streak (on-time solves), then a paper calendar shows every day's tries; tap any past day to play it (counts as late); Figures gets its own tile right after it
+
 ## 0.10 (2026-11-29)
 - Numbers 0.10: Today's Equation works like the Puzzles daily: play it, keep a streak (on-time solves), then a paper calendar shows every day's tries; tap any past day to play it (counts as late); Figures gets its own tile right after it
 - Numbers 0.9: Figures tips lead with Duane's 8-tile opening pair, 2×3+4=10 then 96÷8−5=7 (all ten digits, all four signs)
