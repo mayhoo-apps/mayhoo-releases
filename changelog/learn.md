@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 1.0 (2026-11-29)
+- Learn 1.0: Hootie's tips pop up by themselves in Math Facts (on by default, double-tap to turn off); Settings shows practice sessions and problems solved (core Mayhoo.recordsText); Balance opens straight into play with a level picker once more levels are open, an intro card per level, divide into groups then take a box and a group separately (no colors; "9 acorns in 3 groups"), next level opens after 3 solves and turns gold after 5 (2 on a return), acorns drawn above the pan rim; Play flavor without the tip jar (Families)
+- Settings shows only the looks an app uses: no card backs in Puzzles, Duel, Dice or Learn; no table in Casino (its games bring their own felt) or Learn
+- Learn 0.9: 0 for ÷ means 0 ÷ 1…12 (never ÷ 0); optional daily practice reminder in Settings (off by default, asks for notification permission only when turned on, skips days already practiced, says how many facts are due)
+
 ## 0.9 (2026-11-29)
 - Learn 0.9: 0 for ÷ means 0 ÷ 1…12 (never ÷ 0); optional daily practice reminder in Settings (off by default, asks for notification permission only when turned on, skips days already practiced, says how many facts are due)
 - Learn 0.8: Math Facts picker is a list of signs: a circle turns each on, tapping a row opens its numbers 0-12 (0 is new, not for ÷) with All/Clear; closed rows show what's picked ("1–4")
