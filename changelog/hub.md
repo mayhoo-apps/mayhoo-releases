@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.71 (2026-11-29)
+- Play Hub lists Numbers, Tiles, Sort, Learn and Kids (they're on Google Play now)
+- Play Hub shows Update as soon as Play has a newer game: play_daily.sh publishes play-versions.json, the Hub reads it (falls back to the versions it was built with)
+
 ## 0.70 (2026-11-29)
 - Play Hub shows Update as soon as Play has a newer game: play_daily.sh publishes play-versions.json, the Hub reads it (falls back to the versions it was built with)
 
