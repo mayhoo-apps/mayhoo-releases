@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.13 (2026-11-29)
+- Numbers 0.13: every game tile has the Puzzles-style size drop-down in its own color (best time or fewest tries per size, Puzzle # last); tapping the tile continues the game in progress or starts a new one at the chosen size, no extra screen
+- Numbers 0.12: Today's Equation opens in one tap like the Puzzles daily: not played goes straight to the puzzle, played (solved or missed) straight to the calendar
+
 ## 0.12 (2026-11-29)
 - Numbers 0.12: Today's Equation opens in one tap like the Puzzles daily: not played goes straight to the puzzle, played (solved or missed) straight to the calendar
 - Numbers 0.11: Undo, Erase, Pencil and Auto are the standard Mayhoo plate buttons (gold with a check when on); Hootie is the round owl button; in Pencil mode the keys for the chosen square's marks light up and a tap turns each mark on or off
