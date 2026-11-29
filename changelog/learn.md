@@ -2,6 +2,15 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.19 (2026-11-29)
+- Learn 0.19: Hootie strategy tips for every fact (9s/8s via 10, make ten, count on/back, down to ten, count up, doubles and near doubles, x4 double-double, x3/x6/x11/x12 tricks, halves for ÷2); Balance has 6 levels: pictures-only 1-2, then the math code and Levels 3-4 redo them with an x box (Gemini) and the equation, 5-6 go further; a level opens after 10 solves, 3 on a return
+- Numbers 0.2: Notes is now Pencil; new Auto pencil button keeps every empty square marked with the numbers still possible there, updates as you play, and stays on (in every game) until turned off
+- Tiles 0.4: Gemini art: splash (owl eyes with dominoes and mahjong tiles on walnut) and menu tiles for Tiles, Dominoes, All Fives, Block Dominoes and Mahjong Solitaire
+- Numbers 0.1: new app (sky blue #0A7FBF) with Sudoku (4x4, 6x6, 9x9 Easy/Medium/Hard), Killer Sudoku, Cross Sums, Calcudoku, More or Less and Figures (5-10 tiles, plus today's equation); notes, undo, Hootie hints, puzzle numbers, best times; Gemini tiles, splash and icon
+- Numbers engine: one solver and generator for Sudoku, Killer Sudoku, Cross Sums, Calcudoku and More or Less (every puzzle has exactly one answer, seeded by puzzle number), Hootie's step-by-step hints, and Figures, the guess-the-equation game
+- Learn 0.18: the miss pop-up's Pause is a small part with just the pause symbol; Got it gets the rest of the button
+- Learn 0.17: Balance keeps the equation out of Levels 1 and 2; the math code is introduced after 2 solves in Level 3 (or on entering Level 4); a solved scale reads x = ? until the answer is picked, and the prompt no longer states x
+
 ## 0.18 (2026-11-29)
 - Learn 0.18: the miss pop-up's Pause is a small part with just the pause symbol; Got it gets the rest of the button
 - Learn 0.17: Balance keeps the equation out of Levels 1 and 2; the math code is introduced after 2 solves in Level 3 (or on entering Level 4); a solved scale reads x = ? until the answer is picked, and the prompt no longer states x
