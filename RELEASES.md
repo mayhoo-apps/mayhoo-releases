@@ -548,3 +548,4 @@ One line (and one commit) per release. Tags start with the UTC date and time so 
 - 2026-11-29T20:23:15Z 20261129-2023-sort-v0.8
 - 2026-11-29T20:34:20Z 20261129-2034-sort-v0.9
 - 2026-11-29T20:35:57Z 20261129-2035-sort-v0.10
+- 2026-11-29T20:38:15Z 20261129-2038-sort-v0.11

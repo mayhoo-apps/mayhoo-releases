@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.11 (2026-11-29)
+- Sort 0.11: the eight new dog pictures redone with varied poses (running, napping, leaping, tug of war, by the lake, snow, garden, chasing a ball)
+- Sort 0.10: Spartan Stadium picture removed (Duane); eight more pictures of his two maltipoos and an Our dogs folder (142 pictures)
+
 ## 0.10 (2026-11-29)
 - Sort 0.10: Spartan Stadium picture removed (Duane); eight more pictures of his two maltipoos and an Our dogs folder (142 pictures)
 - Sort 0.9: Spartan Stadium is now the outside view after Duane's own photo (big sign board as a plain green panel, no logo)
