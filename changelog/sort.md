@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.7 (2026-11-29)
+- Sort 0.7: the outside of Spartan Stadium with its big sign (no logos); Hiroshima Castle redone dark-walled (134 pictures)
+- Sort 0.7: Picture Snap has 133 pictures (43 new from Duane's list: Mackinac Bridge, Arch Rock, Chapel Rock, Kitch-iti-kipi, Beaumont Tower, up-north fall color, Trunk Bay, Hawaii, Isla Mujeres, Costa Rica, Arizona, Seattle, San Francisco, Kyoto, Fuji, Tokyo, Hiroshima, Osaka, Kenroku-en, Korea, Taj Mahal, Venice, Tower Bridge, Great Wall, Hong Kong, Singapore, New York, a maltipoo, Aruba glass beach and colorful ones); the picture list has All and Categories (a list of folders with counts), new Japan and Around the world folders
+- Sort 0.6: a full road (Parking) or full holding spots (Blaster belt) shows an Out of room card with Undo and Try again
+
 ## 0.6 (2026-11-29)
 - Sort 0.6: a full road (Parking) or full holding spots (Blaster belt) shows an Out of room card with Undo and Try again
 - Sort 0.6: Parking road runs in real time: cars with nowhere to park keep circling, 8 cars fit on the road, a tap sends as many pairs as fit, and a tap with the road full loses; a jam of cars that can never park also loses
