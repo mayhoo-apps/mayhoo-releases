@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.8 (2026-11-29)
+- Tiles 0.8: the drop-down's ▾ always shows (long labels shorten instead); shorter Mahjong and Hootlands labels
+- Tiles 0.7: menu follows the house rule: each game's tile plays it, and a drop-down under it in the tile's color picks players or layout (remembered), with How to play as its last row; no extra choice screen
+- Tiles 0.6: Hootlands from the 8a check: the board no longer jumps when buttons come and go (all Tiles games); round 1 shows only the claim row with a clear label; rows say they're placed in number order / claim after you place; your-turn prompts say what's next; Cancel after the first tap; 'viewing' only on a rival's panel and no claim glow while viewing; '+1 point'
+
 ## 0.6 (2026-11-29)
 - Tiles 0.6: Hootlands from the 8a check: the board no longer jumps when buttons come and go (all Tiles games); round 1 shows only the claim row with a clear label; rows say they're placed in number order / claim after you place; your-turn prompts say what's next; Cancel after the first tap; 'viewing' only on a rival's panel and no claim glow while viewing; '+1 point'
 - Tiles 0.5: Hootlands, a terrain-domino habitat builder for 2-4 players
