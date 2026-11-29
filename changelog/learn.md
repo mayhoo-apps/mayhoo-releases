@@ -2,6 +2,13 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.26 (2026-11-29)
+- Learn 0.26: Pin Drop takes fewer taps: a tap on the map is the pin (no Drop button), tap again to try again or Keep it; two players just tap in turn (the first pin stays hidden, no ready button)
+- Duel 0.26: Double Take has 120 pictures (63 new Gemini ones); each game picks its 57, taking the ones last game didn't use first, so back-to-back games share none
+- Sort 0.13: Parking cars drive at an even speed (their place is a share of the real road length), three road layouts (two lanes, ring road, snake) that change by level and flip every other round, garages with striped awnings and bay lines, a Gemini toy-town background; the solver prefers short answers
+- Sort 0.12: Blaster drop is harder: bigger blasters that come further out of order (more of them wait and fill the dock), more decoys in later levels (careless play now loses about half the time; every level still checked finishable); the dock-full note clears when a place opens
+- Learn 0.25: better maps and more Pin Drop. Equal Earth projection for the world and regions (Greenland its true size), Albers for the US; Natural Earth outlines with lakes cut out (Michigan's two peninsulas); 'Capitals: Countries'. Pin Drop: 98 places (70 new Gemini pictures), tap the picture to see it big, up to 3 pins with the distance and a ring (100/70/50%), a closer zoom with country and city names after the reveal (labels kept apart and off the pins), and a two-player pass-and-play mode
+
 ## 0.25 (2026-11-29)
 - Sort 0.12: Blaster drop is harder: bigger blasters that come further out of order (more of them wait and fill the dock), more decoys in later levels (careless play now loses about half the time; every level still checked finishable); the dock-full note clears when a place opens
 - Learn 0.25: better maps and more Pin Drop. Equal Earth projection for the world and regions (Greenland its true size), Albers for the US; Natural Earth outlines with lakes cut out (Michigan's two peninsulas); 'Capitals: Countries'. Pin Drop: 98 places (70 new Gemini pictures), tap the picture to see it big, up to 3 pins with the distance and a ring (100/70/50%), a closer zoom with country and city names after the reveal (labels kept apart and off the pins), and a two-player pass-and-play mode
