@@ -2,6 +2,12 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.21 (2026-11-29)
+- Splash: the app name shrinks to fit narrow screens (Mayhoo Numbers, Solitaire, Puzzles ran off the edges)
+- Sort 0.2: Parking sort is now a loop road (tap a lane, the front car drives round and parks with its color or in the first empty area; four of a color drive off), new Gemini cars, lawn and trees; Picture Snap pieces that belong together join and move as one; Tube sort modes and Snap sizes in a drop-down under the tile
+- Tiles 0.5: Hootlands, a terrain-domino habitat builder for 2-4 players
+- Numbers 0.7: Cross Sums is now Kakuro and More or Less is now Futoshiki (Duane's pick; no live US trademarks found), saves and best times kept
+
 ## 0.20 (2026-11-29)
 - Learn 0.20: Balance piles put boxes and acorns side by side (never stacked), pans hang at the same height for every puzzle, and the solved box's acorns pop up into a neat block above it with the count in the pan's tag (no label over the beam)
 - Learn 0.19: Hootie strategy tips for every fact (9s/8s via 10, make ten, count on/back, down to ten, count up, doubles and near doubles, x4 double-double, x3/x6/x11/x12 tricks, halves for ÷2); Balance has 6 levels: pictures-only 1-2, then the math code and Levels 3-4 redo them with an x box (Gemini) and the equation, 5-6 go further; a level opens after 10 solves, 3 on a return
