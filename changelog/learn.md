@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 1.3 (2026-11-29)
+- Learn 1.3: after a miss, a gold Got it button over the keypad; a lighter fill runs across it and after 15 s it moves on by itself (tap it, or any key, to go on sooner)
+- Learn 1.2: a missed fact pauses (4.5 s, or tap to go on) with the right answer on the card and Hootie's way to remember it (rhymes and patterns for 7×8, 3×4, 6×8, 6×6, 8×8, 4×6; think-addition / think-times with the answer)
+
 ## 1.2 (2026-11-29)
 - Learn 1.2: a missed fact pauses (4.5 s, or tap to go on) with the right answer on the card and Hootie's way to remember it (rhymes and patterns for 7×8, 3×4, 6×8, 6×6, 8×8, 4×6; think-addition / think-times with the answer)
 - Learn 1.1: Gemini splash (owl eyes on berry with math signs, acorns, mystery box, little scale), also for the Play feature graphic
