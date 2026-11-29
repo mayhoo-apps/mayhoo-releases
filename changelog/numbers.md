@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.5 (2026-11-29)
+- Numbers 0.5: Figures keys pick up every guess's colors (they stopped after the first); Calcudoku cages get solid ink outlines on the tiles; typed numbers bold and a deeper blue
+- Numbers 0.4: Figures strategy tips from Duane's Numberle article: fixed openers, 5-tile starter triplets covering 9 digits and 3 signs, rearranging for guess three, probing repeats with doubled digits
+
 ## 0.4 (2026-11-29)
 - Numbers 0.4: Figures strategy tips from Duane's Numberle article: fixed openers, 5-tile starter triplets covering 9 digits and 3 signs, rearranging for guess three, probing repeats with doubled digits
 - Numbers 0.3: Gemini board art: puzzles sit in a wooden tray on cream porcelain tiles (given numbers on sand tiles, Cross Sums clues on slate tiles), wider gaps mark Sudoku boxes and Calcudoku cages, round Fredoka numbers, a study-desk background; Figures gets glazed green, gold and slate tiles on a game-show stage with rimmed empty slots; Killer sums bigger with a patch so the dotted line never crosses them; no felt watermark
