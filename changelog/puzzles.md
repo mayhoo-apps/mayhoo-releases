@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.69 (2026-11-29)
+- Settings shows only the looks an app uses: no card backs in Puzzles, Duel, Dice or Learn; no table in Casino (its games bring their own felt) or Learn
+- Daily HootDoku: once solved, no Next puzzle or Try a harder one; See your calendar, and come back tomorrow for the next one
+
 ## 0.68 (2026-11-29)
 - Daily HootDoku: once solved, no Next puzzle or Try a harder one; See your calendar, and come back tomorrow for the next one
 - Learn 0.3: Math Facts opens straight to setup; 'a few minutes every day' line under the title; How to play puts tips first and explains spaced repetition near the top (core RulesActivity.openLearning: tips first, no card-table colors)
