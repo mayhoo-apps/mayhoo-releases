@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.17 (2026-11-29)
+- Sort 0.17: Picture Snap folders Holidays and Seasons (winter, autumn, spring, summer) replace Christmas & winter, dogs are in Animals, Tokyo at night added (143); Parking garages across a road are staggered so cars don't bounce back and forth
+- Hub catalog: Learn blurb names its games and the memory techniques it uses
+- Sort 0.16: the 'road is full' note only shows when the road really ran out of room
+
 ## 0.16 (2026-11-29)
 - Sort 0.16: the 'road is full' note only shows when the road really ran out of room
 - Sort 0.16: Parking cars can park in the garage straight across the road from the one they left (before, a tie in road position sent them round the loop and back home)
