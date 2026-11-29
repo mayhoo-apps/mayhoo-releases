@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.12 (2026-11-29)
+- Numbers 0.12: Today's Equation opens in one tap like the Puzzles daily: not played goes straight to the puzzle, played (solved or missed) straight to the calendar
+- Numbers 0.11: Undo, Erase, Pencil and Auto are the standard Mayhoo plate buttons (gold with a check when on); Hootie is the round owl button; in Pencil mode the keys for the chosen square's marks light up and a tap turns each mark on or off
+
 ## 0.11 (2026-11-29)
 - Numbers 0.11: Undo, Erase, Pencil and Auto are the standard Mayhoo plate buttons (gold with a check when on); Hootie is the round owl button; in Pencil mode the keys for the chosen square's marks light up and a tap turns each mark on or off
 - Numbers 0.10: Today's Equation works like the Puzzles daily: play it, keep a streak (on-time solves), then a paper calendar shows every day's tries; tap any past day to play it (counts as late); Figures gets its own tile right after it
