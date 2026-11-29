@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.9 (2026-11-29)
+- Learn 0.9: 0 for ÷ means 0 ÷ 1…12 (never ÷ 0); optional daily practice reminder in Settings (off by default, asks for notification permission only when turned on, skips days already practiced, says how many facts are due)
+- Learn 0.8: Math Facts picker is a list of signs: a circle turns each on, tapping a row opens its numbers 0-12 (0 is new, not for ÷) with All/Clear; closed rows show what's picked ("1–4")
+
 ## 0.8 (2026-11-29)
 - Learn 0.8: Math Facts picker is a list of signs: a circle turns each on, tapping a row opens its numbers 0-12 (0 is new, not for ÷) with All/Clear; closed rows show what's picked ("1–4")
 
