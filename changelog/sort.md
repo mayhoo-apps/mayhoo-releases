@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.16 (2026-11-29)
+- Sort 0.16: the 'road is full' note only shows when the road really ran out of room
+- Sort 0.16: Parking cars can park in the garage straight across the road from the one they left (before, a tie in road position sent them round the loop and back home)
+- Sort 0.15: Parking road a clearer shade lighter
+
 ## 0.15 (2026-11-29)
 - Sort 0.15: Parking road a clearer shade lighter
 - Sort 0.15: Parking cars on the road are bigger, outlined in white with a shadow, on a lighter road
