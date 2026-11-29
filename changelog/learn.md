@@ -2,6 +2,13 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.29 (2026-11-29)
+- Learn 0.29: release the flat world map for Pin Drop (0.28 was taken by the splash update)
+- Learn 0.28: Pin Drop and Capitals: Countries use a flat rectangular world map (Miller) instead of the rounded Equal Earth, so every coast is easy to reach; regions keep Equal Earth
+- Hub catalog: Learn blurb names its games and the memory techniques it uses
+- Sort 0.16: Parking cars can park in the garage straight across the road from the one they left (before, a tie in road position sent them round the loop and back home)
+- Sort 0.15: Blaster drop: drag a blaster onto the dock place you want (it shoots the bottom pixels nearest its place first; a tap still takes the first free place); no moves counter in either Blaster mode
+
 ## 0.28 (2026-11-29)
 - Splash: soft dark band and outline behind the app name and version, so they read over light art (Tiles, Numbers)
 - Learn 0.27: Pin Drop keeps the confirm (tap places or moves the pin, Drop confirms) but drops the Try again and hand-off buttons: tap the map for another pin, or Keep it; two players confirm in turn with the first pin hidden
