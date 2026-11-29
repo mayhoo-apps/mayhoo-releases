@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.6 (2026-11-29)
+- Numbers 0.6: Figures laid out like Numberle: a two-row keyboard (digits, then ⌫ + − × ÷ = Enter), bigger tiles, Hootie's Hint just above the keys
+- Numbers 0.5: Figures keys pick up every guess's colors (they stopped after the first); Calcudoku cages get solid ink outlines on the tiles; typed numbers bold and a deeper blue
+
 ## 0.5 (2026-11-29)
 - Numbers 0.5: Figures keys pick up every guess's colors (they stopped after the first); Calcudoku cages get solid ink outlines on the tiles; typed numbers bold and a deeper blue
 - Numbers 0.4: Figures strategy tips from Duane's Numberle article: fixed openers, 5-tile starter triplets covering 9 digits and 3 signs, rearranging for guess three, probing repeats with doubled digits
