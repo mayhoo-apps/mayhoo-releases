@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.19 (2026-11-29)
+- Threes: Keep 2, roll 3 does both in one tap
+- Learn 0.2 phone fixes: full-strength backgrounds and pictures (paint alpha), roomier setup, keypad at the bottom, buttons clear of the owl, known + learning bar, new facts mixed by size, bigger boxes, steady status height, math-code card tidied; new Balance tile (Hootie, mystery box, acorns)
+- Hub catalog: new Learn blurb (Math Facts that bring back what you miss; Balance mystery box)
+
 ## 0.18 (2026-11-28)
 - Tiles for Pinochle, TriPeaks, Baccarat, Sumo Push, Threes, Math Facts and Balance; Learn listed (GitHub builds) with a berry tile to match its icon
 - Dice: Threes (low score, 3s are zero, keep at least one each roll; Hootie plays the exact odds)
