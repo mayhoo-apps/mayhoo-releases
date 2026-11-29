@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.15 (2026-11-29)
+- Splash: the app name shrinks to fit narrow screens (Mayhoo Numbers, Solitaire, Puzzles ran off the edges)
+- Numbers 0.14: Play build includes the tip jar (billing permission), like the other games
+
 ## 0.14 (2026-11-29)
 - Numbers 0.14: Play build includes the tip jar (billing permission), like the other games
 - Sort 0.2: Parking sort is now a loop road (tap a lane, the front car drives round and parks with its color or in the first empty area; four of a color drive off), new Gemini cars, lawn and trees; Picture Snap pieces that belong together join and move as one; Tube sort modes and Snap sizes in a drop-down under the tile
