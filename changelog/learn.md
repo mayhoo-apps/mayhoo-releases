@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.16 (2026-11-29)
+- Learn 0.16: a miss opens a pop-up: "That's not right" (or "Time's up!") with what you typed, the fact and its answer, Hootie's advice with his picture, and a split Pause | Got it button; the fill runs across Got it and moves on at 15 s, Pause stops it and leaves one big Got it
+- Tiles 0.3: Mahjong layers shade darker as they go down, with an edge on every tile; Hootie's tip no longer makes the table jump; a hint keeps your selection. Hub lists Mayhoo Tiles
+- Mayhoo Sort 0.1: new leaf-lime app with Tube sort (Classic, Super tubes, Mystery), Parking sort (reserved lots, ? cars), Blaster sort (pixel pictures cleared from the outside in) and Picture Snap (photo jigsaw at 3x3, 6x6, 9x9); numbered levels with Level #, Hootie hints from a solver
+
 ## 0.15 (2026-11-29)
 - Learn 0.15 (vc15; back to 0.x until production): spaced repetition tuned to research: within 3 s = fluent and moves up, slower keeps its box; forgotten facts (lapses) get shorter waits (-20% each, down to half); a first miss comes back right away, ~3 and ~7 questions later; at most 40% of a round is new facts, mixed with known ones
 - Learn 1.4: the first miss of a fact in a round is asked again right after Got it ("Now you try it!") and still comes back later; a second miss only comes back later. A fact's dot fills once no copies of it are left
