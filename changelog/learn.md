@@ -2,6 +2,13 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.25 (2026-11-29)
+- Sort 0.12: Blaster drop is harder: bigger blasters that come further out of order (more of them wait and fill the dock), more decoys in later levels (careless play now loses about half the time; every level still checked finishable); the dock-full note clears when a place opens
+- Learn 0.25: better maps and more Pin Drop. Equal Earth projection for the world and regions (Greenland its true size), Albers for the US; Natural Earth outlines with lakes cut out (Michigan's two peninsulas); 'Capitals: Countries'. Pin Drop: 98 places (70 new Gemini pictures), tap the picture to see it big, up to 3 pins with the distance and a ring (100/70/50%), a closer zoom with country and city names after the reveal (labels kept apart and off the pins), and a two-player pass-and-play mode
+- Sort 0.12: Blaster belt gets the machine at its bottom-left corner where blasters get on and off, and runs faster (5.5 s lap); Blaster drop fires in real time so several blasters share the dock, blasters with more shots than their color shows wait (and fill the dock), ? blasters, and a full dock of blasters with nothing to shoot loses
+- Sort 0.8: Parking fixes from Duane: cars park from the back so the front ones must move first, a full garage of one color closes its gate (cars stay; close every garage to win), one open garage (only the reserved one from level 10), a 2.2-second lap
+- Learn 0.23: US maps show the whole country (no West Coast cut off); Pin Drop opens on the whole world
+
 ## 0.23 (2026-11-29)
 - Learn 0.23: US maps show the whole country (no West Coast cut off); Pin Drop opens on the whole world
 - Learn 0.22: geography. Maps: find countries by region (Europe, Africa, Asia, North and South America, Oceania) or US states on the map, and capitals (US states; countries of 20M+) with the same spaced repetition as Math Facts; Pin Drop: a Gemini picture and a clue for one of 28 landmarks, drop a pin on the world map, see miles/km and points (1,000, halved every 1,000 km). Map outlines from Natural Earth (public domain, tools/geo/make_geo.py; Crimea drawn with Ukraine, as the US and UN recognize it). Pinch and drag to zoom; wide maps start filling the height; labels stay on screen. Gemini tiles for Maps and Pin Drop.
