@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 1.4 (2026-11-29)
+- Learn 1.4: the first miss of a fact in a round is asked again right after Got it ("Now you try it!") and still comes back later; a second miss only comes back later. A fact's dot fills once no copies of it are left
+- Learn 1.3: after a miss, a gold Got it button over the keypad; a lighter fill runs across it and after 15 s it moves on by itself (tap it, or any key, to go on sooner)
+
 ## 1.3 (2026-11-29)
 - Learn 1.3: after a miss, a gold Got it button over the keypad; a lighter fill runs across it and after 15 s it moves on by itself (tap it, or any key, to go on sooner)
 - Learn 1.2: a missed fact pauses (4.5 s, or tap to go on) with the right answer on the card and Hootie's way to remember it (rhymes and patterns for 7×8, 3×4, 6×8, 6×6, 8×8, 4×6; think-addition / think-times with the answer)
