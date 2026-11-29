@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.14 (2026-11-29)
+- Tiles 0.14: Mahjong: blocked tiles shaded more strongly; 8 bamboo redrawn as eight upright sticks (the M shapes read as letters)
+
 ## 0.13 (2026-11-29)
 - Tiles 0.13: Mahjong: Gemini engraved faces for every tile (dots, bamboo, numbers, winds, dragons; counts and characters checked); bright always means you can take it and blocked tiles are clearly shaded, no more darkening by layer
 - Sort 0.4: every Blaster column starts with a blaster that can shoot; Picture Snap adds Pictured Rocks, Miners Castle, Tahquamenon Falls, Spartan Stadium and the Detroit skyline (90 pictures)
