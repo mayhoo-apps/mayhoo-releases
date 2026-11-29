@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.7 (2026-11-29)
+- Learn 0.7: Math Facts picker scrolls when it doesn't fit, Start stays pinned below it (never covers the sections), tighter sections with 3-4 signs; drag up/down scrolls, a sideways drag from a number swipes numbers on/off, a tap toggles
+- Learn 0.6: Math Facts answers count by themselves, right or wrong: half a second after the answer's number of digits is typed (⌫ fixes a slip), or after a 1.5 s pause; 10 s per question (the card's band runs down), then it counts as a miss
+
 ## 0.6 (2026-11-29)
 - Learn 0.6: Math Facts answers count by themselves, right or wrong: half a second after the answer's number of digits is typed (⌫ fixes a slip), or after a 1.5 s pause; 10 s per question (the card's band runs down), then it counts as a miss
 - Learn 0.5: Balance skips the last 8 puzzles of a level; Level 2 has more box/acorn combinations (2-5 boxes, 2-7 acorns each)
