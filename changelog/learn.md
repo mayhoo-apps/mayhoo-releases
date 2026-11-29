@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.5 (2026-11-29)
+- Learn 0.5: Balance skips the last 8 puzzles of a level; Level 2 has more box/acorn combinations (2-5 boxes, 2-7 acorns each)
+- Learn 0.4: each sign has its own colored row of numbers (swipe to toggle, All/Clear); a right answer shows green for half a second before it counts; Balance: 3 puzzles per level then Level N+1 is suggested, warm light behind piles, Make N groups shares acorns one group per box and a swiped group leaves with its box
+
 ## 0.4 (2026-11-29)
 - Learn 0.4: each sign has its own colored row of numbers (swipe to toggle, All/Clear); a right answer shows green for half a second before it counts; Balance: 3 puzzles per level then Level N+1 is suggested, warm light behind piles, Make N groups shares acorns one group per box and a swiped group leaves with its box
 - Learn 0.3: Math Facts opens straight to setup; 'a few minutes every day' line under the title; How to play puts tips first and explains spaced repetition near the top (core RulesActivity.openLearning: tips first, no card-table colors)
