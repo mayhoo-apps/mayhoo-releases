@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.8 (2026-11-29)
+- Numbers 0.8: Today's equation is always 8 tiles (Duane's favorite, the classic length); new Figures games start at 8
+- Tiles 0.5: Hootlands, a terrain-domino habitat builder for 2-4 players
+- Numbers 0.7: Cross Sums is now Kakuro and More or Less is now Futoshiki (Duane's pick; no live US trademarks found), saves and best times kept
+
 ## 0.7 (2026-11-29)
 - Numbers 0.7: Cross Sums is now Kakuro and More or Less is now Futoshiki (Duane's pick; no live US trademarks found), saves and best times kept
 - Numbers 0.6: Figures laid out like Numberle: a two-row keyboard (digits, then ⌫ + − × ÷ = Enter), bigger tiles, Hootie's Hint just above the keys
