@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.30 (2026-11-29)
+- Learn 0.30: the whole-world map fits the screen again (its box was measured from -180 to 180, which wrapped around the map's center and pushed the Americas off the left edge)
+- Learn 0.29: release the flat world map for Pin Drop (0.28 was taken by the splash update)
+- Learn 0.28: Pin Drop and Capitals: Countries use a flat rectangular world map (Miller) instead of the rounded Equal Earth, so every coast is easy to reach; regions keep Equal Earth
+
 ## 0.29 (2026-11-29)
 - Learn 0.29: release the flat world map for Pin Drop (0.28 was taken by the splash update)
 - Learn 0.28: Pin Drop and Capitals: Countries use a flat rectangular world map (Miller) instead of the rounded Equal Earth, so every coast is easy to reach; regions keep Equal Earth
