@@ -2,6 +2,13 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.6 (2026-11-29)
+- Sort 0.6: a full road (Parking) or full holding spots (Blaster belt) shows an Out of room card with Undo and Try again
+- Sort 0.6: Parking road runs in real time: cars with nowhere to park keep circling, 8 cars fit on the road, a tap sends as many pairs as fit, and a tap with the road full loses; a jam of cars that can never park also loses
+- Sort 0.6: Blaster sort gets a Drop mode (Duane's screenshots): no belt, the picture falls as its bottom row is shot, 5 dock places, decoys that block the blasters behind them, every level checked solvable; Belt/Drop drop-down under the Blaster tile. Parking: slower road trips, plain gray ? cars, the light moved onto the side road, a note when an empty garage is tapped
+- Sort 0.6: Parking sort redone from Duane's screenshots: garages of car pairs in three rows along a looping road; tap a garage and its front pairs drive to the first garage they pass with their color in front or empty; a full garage of one color drives off through the tunnel; ? pairs, a reserved P garage, an 8-car road light; new Gemini front-view cars and tunnel
+- Sort 0.5: Picture Snap folder chips wrap onto rows of three (no hidden scrolling); shorter folder names
+
 ## 0.5 (2026-11-29)
 - Sort 0.5: Picture Snap folder chips wrap onto rows of three (no hidden scrolling); shorter folder names
 - Sort 0.5: Picture Snap folders: chips for All, Michigan, Christmas & winter, Beach & water, Animals, Treats, Places, Nature and Colorful
