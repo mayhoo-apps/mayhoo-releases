@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.12 (2026-11-29)
+- Splash: the app name shrinks to fit narrow screens (Mayhoo Numbers, Solitaire, Puzzles ran off the edges)
+- Tiles 0.11: Hootlands: no 'X'S HABITAT' label drawn over the NEXT row (the highlighted panel and status line say whose land it is)
+
 ## 0.11 (2026-11-29)
 - Tiles 0.11: Hootlands: no 'X'S HABITAT' label drawn over the NEXT row (the highlighted panel and status line say whose land it is)
 - Tiles 0.10: Hootlands: flip between your land and rivals' while choosing (button, or swipe across the board), claims still work while you look; each unclaimed domino in NEXT shows the rival it would help most and by how much (+N), for blocking
