@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.18 (2026-11-29)
+- Sort 0.18: 12 more Picture Snap photos (New Year's, Easter eggs, Fourth of July, Holi, Thanksgiving, Halloween, Diwali, birthday cake, candy canes, a box of puzzle pieces, cut flowers, musical instruments): 155 pictures
+
 ## 0.17 (2026-11-29)
 - Sort 0.17: Picture Snap folders Holidays and Seasons (winter, autumn, spring, summer) replace Christmas & winter, dogs are in Animals, Tokyo at night added (143); Parking garages across a road are staggered so cars don't bounce back and forth
 - Hub catalog: Learn blurb names its games and the memory techniques it uses
