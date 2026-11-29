@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 1.2 (2026-11-29)
+- Learn 1.2: a missed fact pauses (4.5 s, or tap to go on) with the right answer on the card and Hootie's way to remember it (rhymes and patterns for 7×8, 3×4, 6×8, 6×6, 8×8, 4×6; think-addition / think-times with the answer)
+- Learn 1.1: Gemini splash (owl eyes on berry with math signs, acorns, mystery box, little scale), also for the Play feature graphic
+
 ## 1.1 (2026-11-29)
 - Learn 1.1: Gemini splash (owl eyes on berry with math signs, acorns, mystery box, little scale), also for the Play feature graphic
 - Learn 1.0: Hootie's tips pop up by themselves in Math Facts (on by default, double-tap to turn off); Settings shows practice sessions and problems solved (core Mayhoo.recordsText); Balance opens straight into play with a level picker once more levels are open, an intro card per level, divide into groups then take a box and a group separately (no colors; "9 acorns in 3 groups"), next level opens after 3 solves and turns gold after 5 (2 on a return), acorns drawn above the pan rim; Play flavor without the tip jar (Families)
