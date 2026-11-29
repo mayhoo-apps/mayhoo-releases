@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.7 (2026-11-29)
+- Numbers 0.7: Cross Sums is now Kakuro and More or Less is now Futoshiki (Duane's pick; no live US trademarks found), saves and best times kept
+- Numbers 0.6: Figures laid out like Numberle: a two-row keyboard (digits, then ⌫ + − × ÷ = Enter), bigger tiles, Hootie's Hint just above the keys
+
 ## 0.6 (2026-11-29)
 - Numbers 0.6: Figures laid out like Numberle: a two-row keyboard (digits, then ⌫ + − × ÷ = Enter), bigger tiles, Hootie's Hint just above the keys
 - Numbers 0.5: Figures keys pick up every guess's colors (they stopped after the first); Calcudoku cages get solid ink outlines on the tiles; typed numbers bold and a deeper blue
