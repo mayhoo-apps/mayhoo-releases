@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.19 (2026-11-29)
+- Sort 0.19: Parking road cars keep their size but lose the white outline (they looked white)
+- Sort 0.18: 12 more Picture Snap photos (New Year's, Easter eggs, Fourth of July, Holi, Thanksgiving, Halloween, Diwali, birthday cake, candy canes, a box of puzzle pieces, cut flowers, musical instruments): 155 pictures
+
 ## 0.18 (2026-11-29)
 - Sort 0.18: 12 more Picture Snap photos (New Year's, Easter eggs, Fourth of July, Holi, Thanksgiving, Halloween, Diwali, birthday cake, candy canes, a box of puzzle pieces, cut flowers, musical instruments): 155 pictures
 
