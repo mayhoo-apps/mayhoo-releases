@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.27 (2026-11-30)
+- Sort 0.27: end-of-level buttons float over the bottom of the board, so the board no longer shrinks on a win
+- Sort 0.26: a color with its own P garage only closes there
+
 ## 0.26 (2026-11-30)
 - Sort 0.26: a color with its own P garage only closes there
 - Hub 0.74: Mayhoo Arcade in the catalog (Crowd Run, Crowd Clash, Owl Patrol)
