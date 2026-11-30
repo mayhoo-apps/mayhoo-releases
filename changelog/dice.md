@@ -2,6 +2,20 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.26 (2026-11-30, 2de8da9)
+- Tests: Craps payout tables, and saved card games load the same table (including saves from this build)
+- Dice 0.26: back arrow, win confetti, a gold end button over the table, dice sounds through core Sfx
+- Learn 0.36: house rules: back arrow on every game screen (core BackArrow), confetti on a finished round or solved puzzle (core Confetti), end buttons as the core EndPanel floating over the board (Math Facts, Balance, Maps); drops the fixed learn lines from house_rules_known.txt. Grown-ups check before Settings unchanged
+- Rules screen: the "Colors on the table" legend only in Cards and Rummy
+- Puzzles 0.74: sounds play through core Sfx (no own SoundPool)
+- Core: every Play app in LATEST_CODES, shared BackArrow/Confetti/EndPanel, tidy <queries>
+- How to play: rules text checked against the code in every app, and Hootie wording everywhere
+- Tests: rules for Klondike, FreeCell, Pig, Shut the Box, Sumo Push, table tennis, Lot Escape and Blackjack
+- Board: house rules: tap to hurry (finishes a slide or Hootie's whole turn), no Menu button, tile color matches the icon (#425460), Board in core <queries> (core: affects every app's package visibility list)
+- Numbers 0.19: app color is #0E7AB6 everywhere (core GameTile tile color changed to match the launcher icon; affects the Numbers tile in every app's Our other games and the Hub); house-rules known gaps for Numbers cleared
+- Docs: Kids guide called out on its own, with "no way out without a grown-up" (no Mayhoo owl to the Hub) first; Board tips follow the Arimaa rename
+- Learn 0.35 (Families): the menu owl no longer opens Mayhoo Hub (which shows Casino and the tip page), and the Settings gear (every link out: Hub, sponsor) opens only after a grown-ups check, a neutral birth-year question (core Ui.FamilyApp)
+
 ## 0.25 (2026-11-30)
 - Dice 0.25: games resume where you left off; the menu uses drop-downs under each tile (players, How to play, start a new game) instead of a pop-up
 - Board 0.1: drop-down says Easy, Medium, Hard or 2 players (fits); no link button beside Ready on the Arimaa setup (the link is on the rules page); Board listed as available in the Hub catalog
