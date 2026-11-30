@@ -2,6 +2,15 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.28 (2026-11-30)
+- Duel 0.28: Double Take picks each game's 57 pictures at random from all 120 (skipping last game's just flipped between two sets)
+- Sort 0.21: a tap never crowds the road's last spot: when a group won't fit with room to spare, only enough pairs leave to keep one spot free (Duane: pull them out 2 at a time)
+- Sort 0.20: cars join the road in single file behind pairs already passing, sized from the drawn cars, so they never stack on top of each other
+- Sort 0.20: Parking locked garages (one from level 8, two from level 20) that open once enough other garages close, a red flashing road edge when the road is nearly full, and a much faster level builder
+- Hub catalog: Learn blurb names its games and the memory techniques it uses
+- Sort 0.16: Parking cars can park in the garage straight across the road from the one they left (before, a tie in road position sent them round the loop and back home)
+- Sort 0.15: Blaster drop: drag a blaster onto the dock place you want (it shoots the bottom pixels nearest its place first; a tap still takes the first free place); no moves counter in either Blaster mode
+
 ## 0.27 (2026-11-29)
 - Splash: soft dark band and outline behind the app name and version, so they read over light art (Tiles, Numbers)
 - Duel 0.26: Double Take has 120 pictures (63 new Gemini ones); each game picks its 57, taking the ones last game didn't use first, so back-to-back games share none
