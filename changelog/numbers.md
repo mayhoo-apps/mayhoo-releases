@@ -2,6 +2,16 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.18 (2026-11-30)
+- Numbers 0.18: the message line under the board is a fixed three lines, so with the reserved button bar nothing resizes the board when a hint or the end buttons appear
+- Sort 0.26: a color with its own P garage only closes there
+- Hub 0.74: Mayhoo Arcade in the catalog (Crowd Run, Crowd Clash, Owl Patrol)
+- Arcade 0.1: the invader game becomes Owl Patrol (owls defend the garden from bugs)
+- Arcade 0.1: Star Swarm, the invader shooter
+- Board 0.1: drop-down says Easy, Medium, Hard or 2 players (fits); no link button beside Ready on the Arimaa setup (the link is on the rules page); Board listed as available in the Hub catalog
+- Sort 0.24: house style end buttons (Next level gold, Try a harder one purple, no Menu button); button bar keeps its height
+- Numbers 0.17: house screen rules: end buttons are Next puzzle (gold, 64 dp) over Try a harder one (purple, 52 dp); the button bar keeps its height so the board never jumps
+
 ## 0.17 (2026-11-30)
 - Numbers 0.17: house screen rules: end buttons are Next puzzle (gold, 64 dp) over Try a harder one (purple, 52 dp); the button bar keeps its height so the board never jumps
 - Rules pages: web addresses are tappable links (Board's Arimaa notice links to www.arimaa.com)
