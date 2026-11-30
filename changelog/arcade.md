@@ -2,6 +2,14 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.11 (2026-11-30, 4a4228c)
+- Numbers 0.26: the Figures tip links the word "article" to Duane's Nerdle article instead of showing the address. Core: RulesActivity shows [word](https://…) in rules and tips as a tappable word (every app)
+- Arcade 0.11: a box only squishes the people in its path; the shot stream is a little wider
+- Arcade 0.11: Crowd Clash: red people fight hand to hand when they reach you, unfinished boxes squish, a tight stream of shots
+- Numbers 0.24: Hootie no longer gives Figures tiles away: before the first guess he suggests an opener, after that an equation that fits every color so far (never the answer); rules say so; the first "Duane's pair" tip links his Nerdle article. Core: RulesActivity makes web addresses in Strategy tips tappable too (every app)
+- Learn 0.40: Settings has a For grown-ups button: a birth-year check (18+) opens Settings again with Mayhoo Hub, the other apps and the tip page (core SettingsActivity, Mayhoo.familyApp only; affects Learn only)
+- Settings: "Your games" is just the record (core, every game app)
+
 ## 0.10 (2026-11-30, 406cbae)
 - Arcade 0.10: Crowd Clash starts busy: +1s, a x2 flag and a small group already close
 
