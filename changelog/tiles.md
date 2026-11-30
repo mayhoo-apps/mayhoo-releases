@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.23 (2026-11-30, 0875f1b)
+- Tiles 0.23: computer players' moves in Dominoes and Hootlands play at half volume (Sfx.playComputer)
+- Sound: computer players' moves at half volume (cardui CardSounds, Sfx.COMPUTER)
+- Tests: shared plumbing (catalog vs modules and <queries>, release picking, update order, installer failure path, Settings, look sharing, tip ids) and the Hub grid
+
 ## 0.22 (2026-11-30, 2de8da9)
 - Small fixes and polish.
 
