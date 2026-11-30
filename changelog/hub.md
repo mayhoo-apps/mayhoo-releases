@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.81 (2026-11-30, 854fbbb)
+- Hub 0.81: hide "Update all in Google Play" until apps are in production
+
 ## 0.80 (2026-11-30, 36e0438)
 - Hub 0.80, Cards 0.111, Solitaire 0.52, Casino 0.99: rebuild on core 039f0291 (apps that followed the Hub move to each game's own table)
 - Duel 0.35: Tic-Tac-Toe gets its own background (Gemini dark teal slate table, Looks.OwnBackground), so every Duel game has its own and the table picker is off; Double Take listed in Duel's games (records)
