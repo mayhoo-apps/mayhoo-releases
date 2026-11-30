@@ -2,6 +2,20 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.2 (2026-11-30, 23f0e5b)
+- Tests: Pinochle meld table, bidding, must-beat play and hand scoring
+- Tests: Crazy Eights, Spades, Pyramid and TriPeaks rules against their How to play text
+- Board 0.2: the animal game is Trapdoor (our own name and rules text; Duane 11/30), so Board has tips and Sponsor links again; Arimaa name, notices and links removed. Core: Catalog blurb and tile id (trapdoor); docs updated
+- Tests: Craps payout tables, and saved card games load the same table (including saves from this build)
+- Board: back arrow and win confetti from core's shared BackArrow and Confetti; Board's house-rule gaps are all closed
+- Rules screen: the "Colors on the table" legend only in Cards and Rummy
+- Puzzles 0.74: sounds play through core Sfx (no own SoundPool)
+- Core: every Play app in LATEST_CODES, shared BackArrow/Confetti/EndPanel, tidy <queries>
+- How to play: rules text checked against the code in every app, and Hootie wording everywhere
+- Tests: rules for Klondike, FreeCell, Pig, Shut the Box, Sumo Push, table tennis, Lot Escape and Blackjack
+- Board: house rules: tap to hurry (finishes a slide or Hootie's whole turn), no Menu button, tile color matches the icon (#425460), Board in core <queries> (core: affects every app's package visibility list)
+- Numbers 0.19: app color is #0E7AB6 everywhere (core GameTile tile color changed to match the launcher icon; affects the Numbers tile in every app's Our other games and the Hub); house-rules known gaps for Numbers cleared
+
 ## 0.1 (2026-11-30)
 - Board 0.1: drop-down says Easy, Medium, Hard or 2 players (fits); no link button beside Ready on the Arimaa setup (the link is on the rules page); Board listed as available in the Hub catalog
 - Sort 0.24: house style end buttons (Next level gold, Try a harder one purple, no Menu button); button bar keeps its height
