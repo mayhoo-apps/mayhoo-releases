@@ -2,6 +2,12 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.27 (2026-11-30, cdbd5e4)
+- Dice 0.27: computer players' rolls and moves play at about half volume (core Sfx.COMPUTER)
+- Sound: computer players' moves at half volume (cardui CardSounds, Sfx.COMPUTER)
+- Tests: shared plumbing (catalog vs modules and <queries>, release picking, update order, installer failure path, Settings, look sharing, tip ids) and the Hub grid
+- Tests: Pinochle meld table, bidding, must-beat play and hand scoring
+
 ## 0.26 (2026-11-30, 2de8da9)
 - Tests: Craps payout tables, and saved card games load the same table (including saves from this build)
 - Dice 0.26: back arrow, win confetti, a gold end button over the table, dice sounds through core Sfx
