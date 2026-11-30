@@ -2,6 +2,12 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.18 (2026-11-30)
+- Tiles 0.18: every Tiles game picks up where you left it
+- Board 0.1: new Mayhoo Board app (slate #37474F) with Checkers, Chess and Trapdoor (our push-and-pull animal game); vs Hootie Easy/Medium/Hard or 2 players, undo, Hootie hints with reasons, Gemini carved pieces, tiles, splash and pawn icon
+- Arcade 0.1: new Mayhoo Arcade app with Crowd Run and Crowd Clash
+- Tiles 0.17: Mahjong: no match glow (too easy, Duane); picking a flower or season just reminds that they match any of their kind and to ask Hootie when stuck
+
 ## 0.17 (2026-11-30)
 - Tiles 0.17: Mahjong: no match glow (too easy, Duane); picking a flower or season just reminds that they match any of their kind and to ask Hootie when stuck
 - Tiles 0.16: Mahjong: picking a tile lights every free tile it can pair with, and flowers/seasons say they match any of their kind (Lia thought a seasons pair was a stuck board)
