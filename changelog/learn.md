@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.33 (2026-11-30)
+- Learn 0.33: Pin Drop zooms in up to 120x (a few miles across the screen) so tens of miles matter; the reveal zooms as close as it needs to
+- Learn 0.32: region buttons under the world map, each in its map color
+
 ## 0.32 (2026-11-30)
 - Learn 0.32: region buttons under the world map, each in its map color
 - Sort 0.24: house style end buttons (Next level gold, Try a harder one purple, no Menu button); button bar keeps its height
