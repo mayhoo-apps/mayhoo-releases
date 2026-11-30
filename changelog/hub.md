@@ -2,6 +2,20 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.75 (2026-11-30, 2de8da9)
+- release.sh builds from a clean clone of origin/main, not the shared copy; Hub 0.75 (core ad1bb1e: manifest queries, LATEST_CODES for all 15 apps)
+- Tests: Craps payout tables, and saved card games load the same table (including saves from this build)
+- Rules screen: the "Colors on the table" legend only in Cards and Rummy
+- Puzzles 0.74: sounds play through core Sfx (no own SoundPool)
+- Core: every Play app in LATEST_CODES, shared BackArrow/Confetti/EndPanel, tidy <queries>
+- How to play: rules text checked against the code in every app, and Hootie wording everywhere
+- Tests: rules for Klondike, FreeCell, Pig, Shut the Box, Sumo Push, table tennis, Lot Escape and Blackjack
+- Board: house rules: tap to hurry (finishes a slide or Hootie's whole turn), no Menu button, tile color matches the icon (#425460), Board in core <queries> (core: affects every app's package visibility list)
+- Numbers 0.19: app color is #0E7AB6 everywhere (core GameTile tile color changed to match the launcher icon; affects the Numbers tile in every app's Our other games and the Hub); house-rules known gaps for Numbers cleared
+- Docs: Kids guide called out on its own, with "no way out without a grown-up" (no Mayhoo owl to the Hub) first; Board tips follow the Arimaa rename
+- Learn 0.35 (Families): the menu owl no longer opens Mayhoo Hub (which shows Casino and the tip page), and the Settings gear (every link out: Hub, sponsor) opens only after a grown-ups check, a neutral birth-year question (core Ui.FamilyApp)
+- DropTest: replay the found solution for real, check the old 120 deals too, and bound careless play both ways
+
 ## 0.74 (2026-11-30)
 - Hub 0.74: Mayhoo Arcade in the catalog (Crowd Run, Crowd Clash, Owl Patrol)
 - Arcade 0.1: the invader game becomes Owl Patrol (owls defend the garden from bugs)
