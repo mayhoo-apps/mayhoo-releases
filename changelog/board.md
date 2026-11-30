@@ -2,6 +2,15 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.3 (2026-11-30, b1288d5)
+- Casino 0.94: payouts exact to the cent; Craps come odds and hardways off on the come-out
+- Catalog blurbs: Puzzles adds Lot Escape, Kids lists all five games
+- Core tests green again: the tip page test's stand-in tip jar no longer leaks
+- Tip page (Play builds): one full-width button per price, so $19.99 never wraps
+- Screenshot sweep: every app's ShotsTest pictures its menu and every screen off the phone; tools/shots.py makes one contact sheet
+- Board 0.3: ships the half-volume computer move sounds
+- Board 0.2: Hootie's moves and steps sound at half volume (Sfx.playComputer)
+
 ## 0.2 (2026-11-30, 23f0e5b)
 - Tests: Pinochle meld table, bidding, must-beat play and hand scoring
 - Tests: Crazy Eights, Spades, Pyramid and TriPeaks rules against their How to play text
