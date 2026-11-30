@@ -2,6 +2,17 @@
  {
   "assets": [
    {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261130-1808-numbers-v0.24/mayhoo-numbers-0.24.apk",
+    "name": "mayhoo-numbers-0.24.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261130-1808-numbers-v0.24"
+ },
+ {
+  "assets": [
+   {
     "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261130-1801-dice-v0.32/mayhoo-dice-0.32.apk",
     "name": "mayhoo-dice-0.32.apk"
    }
@@ -449,17 +460,6 @@
   "draft": false,
   "prerelease": false,
   "tag_name": "20261130-1431-cards-v0.108"
- },
- {
-  "assets": [
-   {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261130-0748-numbers-v0.21/mayhoo-numbers-0.21.apk",
-    "name": "mayhoo-numbers-0.21.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261130-0748-numbers-v0.21"
  },
  {
   "assets": [
