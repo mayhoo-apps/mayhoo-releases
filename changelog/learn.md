@@ -2,6 +2,16 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.35 (2026-11-30, bf33e9d)
+- Learn 0.35 (Families): the menu owl no longer opens Mayhoo Hub (which shows Casino and the tip page), and the Settings gear (every link out: Hub, sponsor) opens only after a grown-ups check, a neutral birth-year question (core Ui.FamilyApp)
+- DropTest: replay the found solution for real, check the old 120 deals too, and bound careless play both ways
+- DropTest: check every level the game deals can be finished, instead of requiring a simple greedy player to win 80%
+- Sort 0.26: a color with its own P garage only closes there
+- Hub 0.74: Mayhoo Arcade in the catalog (Crowd Run, Crowd Clash, Owl Patrol)
+- Arcade 0.1: the invader game becomes Owl Patrol (owls defend the garden from bugs)
+- Arcade 0.1: Star Swarm, the invader shooter
+- Learn 0.34: Maps menu shows Math Facts-style progress rings (green as places are learned, red dot for a recent miss) on every region, the US map and both capitals cards; fix: Maps' spaced-repetition memory was discarded on load (keys not starting with a math sign were skipped), so map progress now carries over between sessions
+
 ## 0.34 (2026-11-30)
 - Learn 0.34: Maps menu shows Math Facts-style progress rings (green as places are learned, red dot for a recent miss) on every region, the US map and both capitals cards; fix: Maps' spaced-repetition memory was discarded on load (keys not starting with a math sign were skipped), so map progress now carries over between sessions
 - Board 0.1: drop-down says Easy, Medium, Hard or 2 players (fits); no link button beside Ready on the Arimaa setup (the link is on the rules page); Board listed as available in the Hub catalog
