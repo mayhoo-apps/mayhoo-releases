@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.17 (2026-11-30)
+- Tiles 0.17: Mahjong: no match glow (too easy, Duane); picking a flower or season just reminds that they match any of their kind and to ask Hootie when stuck
+- Tiles 0.16: Mahjong: picking a tile lights every free tile it can pair with, and flowers/seasons say they match any of their kind (Lia thought a seasons pair was a stuck board)
+
 ## 0.16 (2026-11-30)
 - Tiles 0.16: Mahjong: picking a tile lights every free tile it can pair with, and flowers/seasons say they match any of their kind (Lia thought a seasons pair was a stuck board)
 - Sort 0.21: a tap never crowds the road's last spot: when a group won't fit with room to spare, only enough pairs leave to keep one spot free (Duane: pull them out 2 at a time)
