@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.13 (2026-11-30, 218e533)
+- Arcade 0.13: a trampled snow path for Crowd Run and a dirt path for Crowd Clash
+
 ## 0.12 (2026-11-30, afd7588)
 - Version bumps so every tip-jar app's Play build drops fragment 1.1.0 (9544d6cd)
 - Sort 0.45: Parking road holds 12 cars (6 pairs) and a tap may fill it right up
