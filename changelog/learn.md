@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.42 (2026-11-30, 493478a)
+- Small improvements and fixes.
+
 ## 0.41 (2026-11-30, 2ce14bf)
 - Learn 0.41: the practice-reminder status line updates as soon as you come back from Android's notification prompt or settings (it said notifications were off until Settings was reopened)
 
