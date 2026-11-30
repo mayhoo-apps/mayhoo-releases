@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.45 (2026-11-30, f5a8241)
+- Sort 0.45: Parking road holds 12 cars (6 pairs) and a tap may fill it right up
+- Sort 0.44: Car Pool's line steps forward when someone leaves it (people used to jump a place at once)
+
 ## 0.43 (2026-11-30, 52dda04)
 - Sort 0.43: Car Pool people walk up a footpath in small groups to join the line
 
