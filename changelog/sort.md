@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.22 (2026-11-30)
+- Sort 0.22: horns wait until their sounds have loaded instead of being skipped in the first seconds
+- Sort 0.22: Parking cars honk (CC0 horn recording) when the road is nearly full, twice when it's full
+
 ## 0.21 (2026-11-29)
 - Sort 0.21: a tap never crowds the road's last spot: when a group won't fit with room to spare, only enough pairs leave to keep one spot free (Duane: pull them out 2 at a time)
 
