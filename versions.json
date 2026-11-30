@@ -2,6 +2,17 @@
  {
   "assets": [
    {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261130-0827-board-v0.4/mayhoo-board-0.4.apk",
+    "name": "mayhoo-board-0.4.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261130-0827-board-v0.4"
+ },
+ {
+  "assets": [
+   {
     "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261130-0818-arcade-v0.3/mayhoo-arcade-0.3.apk",
     "name": "mayhoo-arcade-0.3.apk"
    }
@@ -438,17 +449,6 @@
   "draft": false,
   "prerelease": false,
   "tag_name": "20261130-0109-arcade-v0.1"
- },
- {
-  "assets": [
-   {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261130-0053-board-v0.1/mayhoo-board-0.1.apk",
-    "name": "mayhoo-board-0.1.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261130-0053-board-v0.1"
  },
  {
   "assets": [
