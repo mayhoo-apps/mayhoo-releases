@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.80 (2026-11-30, 286e0ff)
+- Puzzles 0.80: Acorns, Circuits and Pipes get their own Gemini backgrounds (autumn forest floor, circuit board, waterworks wall)
+
 ## 0.79 (2026-11-30, 854fbbb)
 - Puzzles 0.79: Lot Escape cars show which way they face: headlights with a soft beam ahead, red tail lights behind (tester feedback)
 
