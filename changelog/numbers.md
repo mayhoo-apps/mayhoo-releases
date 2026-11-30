@@ -2,6 +2,20 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.21 (2026-11-30, 75e801b)
+- Solitaire 0.49, Dice 0.28, Numbers 0.21, Sort 0.30: version bumps to ship core's stacked tip buttons (9619804) on Play
+- Hub 0.77: the Play Hub offers Get for apps on Play's internal track (Arcade, Board)
+- Screenshot sweep: each run writes to its own folder and moves it into build/shots/<app> in one step; the sheet skips pictures that vanish or can't be read
+- Numbers screenshots: a mid-game and a solved picture for each grid game, and Figures with Duane's opening pair and a solve (ShotsTest.extraScreens, fixed puzzle #1234)
+- Screenshot sweep: each game's real rules page at full length, a game in progress and its end (engine card games), no blank shared rules screen; sheet links can show one app (#cards)
+- Play Hub: turn Test builds on by itself on an internal-track phone
+- Play Hub: "Test builds" switch shows Update for internal-track versions
+- Hub: check GitHub for updates every few hours, not every time it opens
+- Casino 0.94: payouts exact to the cent; Craps come odds and hardways off on the come-out
+- Catalog blurbs: Puzzles adds Lot Escape, Kids lists all five games
+- Core tests green again: the tip page test's stand-in tip jar no longer leaks
+- Tip page (Play builds): one full-width button per price, so $19.99 never wraps
+
 ## 0.20 (2026-11-30, 2de8da9)
 - Small fixes and polish.
 
