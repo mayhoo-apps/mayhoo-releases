@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.4 (2026-11-30, 449be14)
+- Arcade 0.4: Crowd Clash becomes stand-and-defend (Duane's design)
+
 ## 0.3 (2026-11-30, 5e14bd6)
 - Arcade 0.3: Duane's play-test: charging round crowds, a club-swinging giant, Owl Patrol follows the finger
 - Hub 0.77: the Play Hub offers Get for apps on Play's internal track (Arcade, Board)
