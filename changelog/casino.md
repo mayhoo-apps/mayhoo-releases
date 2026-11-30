@@ -2,6 +2,12 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.95 (2026-11-30, cfad5e3)
+- Screenshot sweep: each run writes to its own folder and moves it into build/shots/<app> in one step; the sheet skips pictures that vanish or can't be read
+- Casino 0.95: screenshot sweep pictures each game mid-hand and on a win; Blackjack says "You have 16" (was lowercase)
+- Screenshot sweep: each game's real rules page at full length, a game in progress and its end (engine card games), no blank shared rules screen; sheet links can show one app (#cards)
+- Play Hub: turn Test builds on by itself on an internal-track phone
+
 ## 0.94 (2026-11-30, b1288d5)
 - Casino 0.94: payouts exact to the cent; Craps come odds and hardways off on the come-out
 - Catalog blurbs: Puzzles adds Lot Escape, Kids lists all five games
