@@ -2,6 +2,13 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.79 (2026-11-30, 3470889)
+- Version bumps for core's back arrow on Settings, Rules and the tip page (4210d0d), per-game tables (c2b6286) and Learn's rules order (abd7002, 4b5f8f0): Hub 0.79, Puzzles 0.78, Duel 0.34, Learn 0.38, Numbers 0.23, Tiles 0.26, Sort 0.33, Arcade 0.6, Board 0.6
+- Core RulesActivity: fix openLearning's comment (no longer strategy first)
+- Core RulesActivity: Learn's ? pages use the standard order (Quick reminder, Full rules, Strategy tips) and label; openLearning now only leaves off the card-table colors. Affects Learn only
+- Back arrow at the top of Settings, Rules and the tip page
+- Looks: each app keeps its own table and card back; "Each game's own table" choice
+
 ## 0.78 (2026-11-30, e718135)
 - Hub 0.78: "Update all in Google Play" button when any app is behind
 - Hub 0.78: Update in the Play Hub updates the game itself instead of opening its Play page
