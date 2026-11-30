@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.8 (2026-11-30, b41d5ab)
+- Board 0.8: ships optional Checkers jumps with must-jump as a Settings switch (e441da3f); 0.7 went out before it
+
 ## 0.7 (2026-11-30, 080bcc9)
 - Board 0.7: Trapdoor setup starts with your animals in a tray under the board (tap one, then a square; Auto and Clear); the strength order and the goal show under the board while playing; the white gaps between animals' legs are now see-through
 - Catalog: Arcade's blurb lists Owl Patrol first
