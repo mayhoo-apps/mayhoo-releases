@@ -2,6 +2,28 @@
  {
   "assets": [
    {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261130-1827-arcade-v0.11/mayhoo-arcade-0.11.apk",
+    "name": "mayhoo-arcade-0.11.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261130-1827-arcade-v0.11"
+ },
+ {
+  "assets": [
+   {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261130-1826-numbers-v0.26/mayhoo-numbers-0.26.apk",
+    "name": "mayhoo-numbers-0.26.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261130-1826-numbers-v0.26"
+ },
+ {
+  "assets": [
+   {
     "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261130-1819-numbers-v0.25/mayhoo-numbers-0.25.apk",
     "name": "mayhoo-numbers-0.25.apk"
    }
@@ -134,17 +156,6 @@
  {
   "assets": [
    {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261130-1609-arcade-v0.8/mayhoo-arcade-0.8.apk",
-    "name": "mayhoo-arcade-0.8.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261130-1609-arcade-v0.8"
- },
- {
-  "assets": [
-   {
     "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261130-1556-dice-v0.31/mayhoo-dice-0.31.apk",
     "name": "mayhoo-dice-0.31.apk"
    }
@@ -218,17 +229,6 @@
   "draft": false,
   "prerelease": false,
   "tag_name": "20261130-1522-tiles-v0.26"
- },
- {
-  "assets": [
-   {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261130-1521-numbers-v0.23/mayhoo-numbers-0.23.apk",
-    "name": "mayhoo-numbers-0.23.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261130-1521-numbers-v0.23"
  },
  {
   "assets": [
