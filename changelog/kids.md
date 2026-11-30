@@ -2,6 +2,16 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.35 (2026-11-30, ebe8818)
+- Kids 0.35: the menu header no longer links to Mayhoo Hub (the Hub shows Casino and the tip page; every way out of Kids is behind the grown-ups lock); the header shows Hoots instead of the grown-up owl mark
+- DropTest: replay the found solution for real, check the old 120 deals too, and bound careless play both ways
+- DropTest: check every level the game deals can be finished, instead of requiring a simple greedy player to win 80%
+- Sort 0.26: a color with its own P garage only closes there
+- Hub 0.74: Mayhoo Arcade in the catalog (Crowd Run, Crowd Clash, Owl Patrol)
+- Arcade 0.1: the invader game becomes Owl Patrol (owls defend the garden from bugs)
+- Arcade 0.1: Star Swarm, the invader shooter
+- Board 0.1: drop-down says Easy, Medium, Hard or 2 players (fits); no link button beside Ready on the Arimaa setup (the link is on the rules page); Board listed as available in the Hub catalog
+
 ## 0.34 (2026-11-30)
 - Sort 0.24: house style end buttons (Next level gold, Try a harder one purple, no Menu button); button bar keeps its height
 - Rules pages: web addresses are tappable links (Board's Arimaa notice links to www.arimaa.com)
