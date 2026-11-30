@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.32 (2026-11-30, e718135)
+- Version bumps so every tip-jar app ships in-app updates from Play (core b9d8ff4): Cards 0.108, Rummy 0.131, Solitaire 0.50, Puzzles 0.77, Casino 0.96, Duel 0.33, Dice 0.29, Numbers 0.22, Tiles 0.25, Sort 0.32, Arcade 0.5, Board 0.5
+- Hub 0.78: Update in the Play Hub updates the game itself instead of opening its Play page
+
 ## 0.31 (2026-11-30, e90485f)
 - Sort 0.31: Car Pool rebuilt from Duane's play; tube, parking and gallery fixes
 
