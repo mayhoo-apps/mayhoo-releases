@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.77 (2026-11-30, 0721744)
+- Hub 0.77: the Play Hub offers Get for apps on Play's internal track (Arcade, Board)
+- Screenshot sweep: each run writes to its own folder and moves it into build/shots/<app> in one step; the sheet skips pictures that vanish or can't be read
+- Screenshot sweep: each game's real rules page at full length, a game in progress and its end (engine card games), no blank shared rules screen; sheet links can show one app (#cards)
+
 ## 0.76 (2026-11-30, f7eef32)
 - Releases also go to Play's internal track and update play-internal-versions.json and versions.json; play_daily covers Arcade and Board; Hub 0.76 (GitHub backoff, Test builds switch)
 - Play Hub: turn Test builds on by itself on an internal-track phone
