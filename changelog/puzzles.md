@@ -2,6 +2,13 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.82 (2026-11-30, 4c52c0d)
+- Core ToolBar + IconButton: puzzle tools as icons, not words (Duane); Puzzles 0.82 uses them
+- Puzzles 0.82: Gridlock gives a soft horn honk after a car bumps another car (Duane)
+- Puzzles 0.82: the daily streak sits under the Daily tile, with the best streak below it when that was longer (Duane)
+- Puzzles 0.82: every game has its own background (HootDoku, Tracks, Flight, Gridlock join Acorns, Circuits, Pipes); Gridlock gets more vehicles
+- Puzzles 0.82 and Hub 0.82: ship Lot Escape's new name, Gridlock (573ee121; catalog blurb in core); Puzzles 0.81 went out before it
+
 ## 0.81 (2026-11-30, d60871f)
 - Puzzles 0.81: Lot Escape's 3-cell vehicles are buses (Sort's Car Pool bus), not stretched vans; every car keeps its picture's shape
 - Numbers 0.26: the Figures tip links the word "article" to Duane's Nerdle article instead of showing the address. Core: RulesActivity shows [word](https://…) in rules and tips as a tappable word (every app)
