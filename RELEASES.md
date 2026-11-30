@@ -732,3 +732,4 @@ One line (and one commit) per release. Tags start with the UTC date and time so 
 - 2026-11-30T20:52:11Z 20261130-2052-tiles-v0.28 afd7588
 - 2026-11-30T20:53:51Z 20261130-2053-sort-v0.46 afd7588
 - 2026-11-30T20:55:08Z 20261130-2055-arcade-v0.12 afd7588
+- 2026-11-30T20:56:57Z 20261130-2056-board-v0.11 afd7588
