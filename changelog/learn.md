@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.34 (2026-11-30)
+- Learn 0.34: Maps menu shows Math Facts-style progress rings (green as places are learned, red dot for a recent miss) on every region, the US map and both capitals cards; fix: Maps' spaced-repetition memory was discarded on load (keys not starting with a math sign were skipped), so map progress now carries over between sessions
+- Board 0.1: drop-down says Easy, Medium, Hard or 2 players (fits); no link button beside Ready on the Arimaa setup (the link is on the rules page); Board listed as available in the Hub catalog
+
 ## 0.33 (2026-11-30)
 - Learn 0.33: Pin Drop zooms in up to 120x (a few miles across the screen) so tens of miles matter; the reveal zooms as close as it needs to
 - Learn 0.32: region buttons under the world map, each in its map color
