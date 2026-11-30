@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.42 (2026-11-30, ae38cdc)
+- Sort 0.42: Parking traffic jam (or a tap onto a full road) honks a burst of horns before the loss card
+
 ## 0.39 (2026-11-30, dba1538)
 - Puzzles 0.83: Ava's layout: tools right under the board, Start over is a broom beside the "?", hold Undo to rewind (Duane)
 - Sort 0.39: Car Pool's line is one snaking queue with a lane, arrows toward the front and a NEXT tag
