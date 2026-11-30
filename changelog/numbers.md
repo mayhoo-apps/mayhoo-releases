@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.20 (2026-11-30, 2de8da9)
+- Small fixes and polish.
+
 ## 0.19 (2026-11-30, ad1bb1e)
 - Core: every Play app in LATEST_CODES, shared BackArrow/Confetti/EndPanel, tidy <queries>
 - How to play: rules text checked against the code in every app, and Hootie wording everywhere
