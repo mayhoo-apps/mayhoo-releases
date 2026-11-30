@@ -2,6 +2,20 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.107 (2026-11-30, b1288d5)
+- Casino 0.94: payouts exact to the cent; Craps come odds and hardways off on the come-out
+- Catalog blurbs: Puzzles adds Lot Escape, Kids lists all five games
+- Core tests green again: the tip page test's stand-in tip jar no longer leaks
+- Tip page (Play builds): one full-width button per price, so $19.99 never wraps
+- Screenshot sweep: every app's ShotsTest pictures its menu and every screen off the phone; tools/shots.py makes one contact sheet
+- Cards 0.107: back arrow on every game screen (core BackArrow), no Menu button (the arrow leads out; the end-of-game card has just New game)
+- Sound: computer players' moves at half volume (cardui CardSounds, Sfx.COMPUTER)
+- Tests: shared plumbing (catalog vs modules and <queries>, release picking, update order, installer failure path, Settings, look sharing, tip ids) and the Hub grid
+- Tests: Pinochle meld table, bidding, must-beat play and hand scoring
+- Tests: Crazy Eights, Spades, Pyramid and TriPeaks rules against their How to play text
+- Board 0.2: the animal game is Trapdoor (our own name and rules text; Duane 11/30), so Board has tips and Sponsor links again; Arimaa name, notices and links removed. Core: Catalog blurb and tile id (trapdoor); docs updated
+- Tests: Craps payout tables, and saved card games load the same table (including saves from this build)
+
 ## 0.105 (2026-11-29)
 - Splash: the app name shrinks to fit narrow screens (Mayhoo Numbers, Solitaire, Puzzles ran off the edges)
 - Sort 0.2: Parking sort is now a loop road (tap a lane, the front car drives round and parks with its color or in the first empty area; four of a color drive off), new Gemini cars, lawn and trees; Picture Snap pieces that belong together join and move as one; Tube sort modes and Snap sizes in a drop-down under the tile
