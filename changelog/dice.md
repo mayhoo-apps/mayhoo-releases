@@ -2,6 +2,13 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.32 (2026-11-30, f9cb4c4)
+- Dice 0.32: Farkle three 1s score 1,000 (Duane's call; most rules say 1,000)
+- Learn 0.40: Settings has a For grown-ups button: a birth-year check (18+) opens Settings again with Mayhoo Hub, the other apps and the tip page (core SettingsActivity, Mayhoo.familyApp only; affects Learn only)
+- Settings: "Your games" is just the record (core, every game app)
+- Learn 0.39: no birth-year question; instead Learn's Settings has no way out of the app (core Mayhoo.familyApp hides the Hub link, other games, sponsor/tip and update links; affects Learn only). Practice reminder: fires while the phone is idle (setAndAllowWhileIdle), Settings says when the next one comes or why it won't (notifications off, already practiced today), with a Notification settings button
+- Catalog: Arcade's blurb lists Owl Patrol first
+
 ## 0.31 (2026-11-30, 286e0ff)
 - Dice 0.31: each game has its own table (style guide, Backgrounds)
 
