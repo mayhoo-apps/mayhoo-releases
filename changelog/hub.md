@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.84 (2026-11-30, afd7588)
+- Version bumps so every tip-jar app's Play build drops fragment 1.1.0 (9544d6cd)
+- Sort 0.45: Parking road holds 12 cars (6 pairs) and a tap may fill it right up
+
 ## 0.83 (2026-11-30, dba1538)
 - Puzzles 0.83: Ava's layout: tools right under the board, Start over is a broom beside the "?", hold Undo to rewind (Duane)
 - Hub 0.83: tap the owl to check for updates now
