@@ -2,6 +2,12 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.75 (2026-11-30, a1f186d)
+- Puzzles 0.75: no Menu button on HootDoku's out-of-feathers dialog (the back arrow leads out)
+- Sound: computer players' moves at half volume (cardui CardSounds, Sfx.COMPUTER)
+- Tests: shared plumbing (catalog vs modules and <queries>, release picking, update order, installer failure path, Settings, look sharing, tip ids) and the Hub grid
+- Tests: Pinochle meld table, bidding, must-beat play and hand scoring
+
 ## 0.74 (2026-11-30, 2de8da9)
 - Tests: Craps payout tables, and saved card games load the same table (including saves from this build)
 - Puzzles 0.74: use core's BackArrow, Confetti and EndPanel; drop the Puzzles copies
