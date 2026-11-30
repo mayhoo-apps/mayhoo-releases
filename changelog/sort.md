@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.31 (2026-11-30, e90485f)
+- Sort 0.31: Car Pool rebuilt from Duane's play; tube, parking and gallery fixes
+
 ## 0.30 (2026-11-30, 75e801b)
 - Solitaire 0.49, Dice 0.28, Numbers 0.21, Sort 0.30: version bumps to ship core's stacked tip buttons (9619804) on Play
 - Hub 0.77: the Play Hub offers Get for apps on Play's internal track (Arcade, Board)
