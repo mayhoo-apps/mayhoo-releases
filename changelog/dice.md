@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.24 (2026-11-30)
+- Threes: the last turn of a round says its real score (it said -1)
+- Dice: tap to hurry the computer players (Threes, Pig, Farkle, Hootzee, Left Right Hoot)
+
 ## 0.23 (2026-11-30)
 - Dice: tap to hurry the computer players (Threes, Pig, Farkle, Hootzee, Left Right Hoot)
 - Sort 0.21: a tap never crowds the road's last spot: when a group won't fit with room to spare, only enough pairs leave to keep one spot free (Duane: pull them out 2 at a time)
