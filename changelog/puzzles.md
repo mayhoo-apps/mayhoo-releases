@@ -2,6 +2,16 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.78 (2026-11-30, 36e0438)
+- Duel 0.35: Tic-Tac-Toe gets its own background (Gemini dark teal slate table, Looks.OwnBackground), so every Duel game has its own and the table picker is off; Double Take listed in Duel's games (records)
+- Looks: apps that followed the Hub move to each game's own table
+- Puzzles: every game screen asks for its own background (Looks.GameTable: table_<game>); art generator ready
+- Version bumps for core's back arrow on Settings, Rules and the tip page (4210d0d), per-game tables (c2b6286) and Learn's rules order (abd7002, 4b5f8f0): Hub 0.79, Puzzles 0.78, Duel 0.34, Learn 0.38, Numbers 0.23, Tiles 0.26, Sort 0.33, Arcade 0.6, Board 0.6
+- Core RulesActivity: fix openLearning's comment (no longer strategy first)
+- Core RulesActivity: Learn's ? pages use the standard order (Quick reminder, Full rules, Strategy tips) and label; openLearning now only leaves off the card-table colors. Affects Learn only
+- Back arrow at the top of Settings, Rules and the tip page
+- Looks: each app keeps its own table and card back; "Each game's own table" choice
+
 ## 0.77 (2026-11-30, e718135)
 - Version bumps so every tip-jar app ships in-app updates from Play (core b9d8ff4): Cards 0.108, Rummy 0.131, Solitaire 0.50, Puzzles 0.77, Casino 0.96, Duel 0.33, Dice 0.29, Numbers 0.22, Tiles 0.25, Sort 0.32, Arcade 0.5, Board 0.5
 - Hub 0.78: Update in the Play Hub updates the game itself instead of opening its Play page
