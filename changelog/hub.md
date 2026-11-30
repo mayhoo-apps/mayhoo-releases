@@ -2,6 +2,12 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.74 (2026-11-30)
+- Hub 0.74: Mayhoo Arcade in the catalog (Crowd Run, Crowd Clash, Owl Patrol)
+- Arcade 0.1: the invader game becomes Owl Patrol (owls defend the garden from bugs)
+- Arcade 0.1: Star Swarm, the invader shooter
+- Hub 0.73: Mayhoo Board in the catalog (Checkers, Chess, Arimaa); release.sh default list includes board
+
 ## 0.73 (2026-11-30)
 - Hub 0.73: Mayhoo Board in the catalog (Checkers, Chess, Arimaa); release.sh default list includes board
 - Board 0.1: drop-down says Easy, Medium, Hard or 2 players (fits); no link button beside Ready on the Arimaa setup (the link is on the rules page); Board listed as available in the Hub catalog
