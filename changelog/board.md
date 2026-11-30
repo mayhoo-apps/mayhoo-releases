@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.9 (2026-11-30, 3ac7302)
+- Board 0.9: ships Trapdoor keep-selected and Hootie's advice staying on screen (d761e0f6); 0.8 went out before it
+- Board 0.8: Trapdoor keeps the animal you just moved picked up, so you can keep moving it; Hootie's advice stays on screen until your turn ends
+
 ## 0.8 (2026-11-30, b41d5ab)
 - Board 0.8: ships optional Checkers jumps with must-jump as a Settings switch (e441da3f); 0.7 went out before it
 
