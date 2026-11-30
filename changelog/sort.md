@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.37 (2026-11-30, 4c52c0d)
+- Core ToolBar + IconButton: puzzle tools as icons, not words (Duane); Puzzles 0.82 uses them
+- Sort 0.37: Car Pool vehicles of many kinds (bug, sports, luxury, SUV, sedan, hatchback, pickup; bus, semi, tanker) in the game's colors
+
 ## 0.36 (2026-11-30, 8d03d54)
 - Puzzles 0.81: Lot Escape is now Gridlock (Duane); 'Escape the Lot' is kept for a future one-exit game
 - Sort 0.36: a Car Pool car waiting to pull out stays in its space (it was drawn sliding backwards onto its neighbour)
