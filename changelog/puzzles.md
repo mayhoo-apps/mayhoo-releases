@@ -2,6 +2,12 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.76 (2026-11-30, b1288d5)
+- Puzzles 0.76: Settings lists every game (adds Acorns, Flight, Lot Escape); Lot Escape in LINEUP.md
+- Casino 0.94: payouts exact to the cent; Craps come odds and hardways off on the come-out
+- Catalog blurbs: Puzzles adds Lot Escape, Kids lists all five games
+- Core tests green again: the tip page test's stand-in tip jar no longer leaks
+
 ## 0.75 (2026-11-30, a1f186d)
 - Puzzles 0.75: no Menu button on HootDoku's out-of-feathers dialog (the back arrow leads out)
 - Sound: computer players' moves at half volume (cardui CardSounds, Sfx.COMPUTER)
