@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.39 (2026-11-30, dba1538)
+- Puzzles 0.83: Ava's layout: tools right under the board, Start over is a broom beside the "?", hold Undo to rewind (Duane)
+- Sort 0.39: Car Pool's line is one snaking queue with a lane, arrows toward the front and a NEXT tag
+
 ## 0.37 (2026-11-30, 4c52c0d)
 - Core ToolBar + IconButton: puzzle tools as icons, not words (Duane); Puzzles 0.82 uses them
 - Sort 0.37: Car Pool vehicles of many kinds (bug, sports, luxury, SUV, sedan, hatchback, pickup; bus, semi, tanker) in the game's colors
