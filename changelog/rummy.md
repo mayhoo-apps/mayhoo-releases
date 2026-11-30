@@ -2,6 +2,20 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.130 (2026-11-30, b815a0e)
+- Rummy 0.130: no Menu button on the end-of-game card (the back arrow goes to the menu)
+- Screenshot sweep: each game's real rules page at full length, a game in progress and its end (engine card games), no blank shared rules screen; sheet links can show one app (#cards)
+- Play Hub: turn Test builds on by itself on an internal-track phone
+- Play Hub: "Test builds" switch shows Update for internal-track versions
+- Hub: check GitHub for updates every few hours, not every time it opens
+- Casino 0.94: payouts exact to the cent; Craps come odds and hardways off on the come-out
+- Catalog blurbs: Puzzles adds Lot Escape, Kids lists all five games
+- Core tests green again: the tip page test's stand-in tip jar no longer leaks
+- Tip page (Play builds): one full-width button per price, so $19.99 never wraps
+- Screenshot sweep: every app's ShotsTest pictures its menu and every screen off the phone; tools/shots.py makes one contact sheet
+- Sound: computer players' moves at half volume (cardui CardSounds, Sfx.COMPUTER)
+- Tests: shared plumbing (catalog vs modules and <queries>, release picking, update order, installer failure path, Settings, look sharing, tip ids) and the Hub grid
+
 ## 0.129 (2026-11-30, 2de8da9)
 - Tests: Craps payout tables, and saved card games load the same table (including saves from this build)
 - Arcade: use core's BackArrow and Confetti, drop the local copies
