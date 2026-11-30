@@ -2,6 +2,15 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.3 (2026-11-30, 5e14bd6)
+- Arcade 0.3: Duane's play-test: charging round crowds, a club-swinging giant, Owl Patrol follows the finger
+- Hub 0.77: the Play Hub offers Get for apps on Play's internal track (Arcade, Board)
+- Screenshot sweep: each run writes to its own folder and moves it into build/shots/<app> in one step; the sheet skips pictures that vanish or can't be read
+- Arcade shots: mid-game and end pictures for Crowd Run, Crowd Clash and Owl Patrol
+- Screenshot sweep: each game's real rules page at full length, a game in progress and its end (engine card games), no blank shared rules screen; sheet links can show one app (#cards)
+- Play Hub: turn Test builds on by itself on an internal-track phone
+- Play Hub: "Test builds" switch shows Update for internal-track versions
+
 ## 0.2 (2026-11-30, b1288d5)
 - Casino 0.94: payouts exact to the cent; Craps come odds and hardways off on the come-out
 - Catalog blurbs: Puzzles adds Lot Escape, Kids lists all five games
