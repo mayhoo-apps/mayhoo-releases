@@ -2,6 +2,15 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.40 (2026-11-30, b1288d5)
+- Casino 0.94: payouts exact to the cent; Craps come odds and hardways off on the come-out
+- Kids 0.40: fix Go Fish crash on open (about 1 deal in 6): a dealt pair could be shown before the table was first drawn, and Table.spot read the animal seats only onDraw fills; seats are now worked out on demand. GoFishOpenTest opens 40 new games without drawing (failed before the fix); ShotsTest no longer skips Go Fish
+- Catalog blurbs: Puzzles adds Lot Escape, Kids lists all five games
+- Core tests green again: the tip page test's stand-in tip jar no longer leaks
+- Tip page (Play builds): one full-width button per price, so $19.99 never wraps
+- Screenshot sweep: every app's ShotsTest pictures its menu and every screen off the phone; tools/shots.py makes one contact sheet
+- Kids 0.39: grown-ups part of Settings gets one link out, "Grown-ups: try our other apps in Mayhoo Hub" (Open Mayhoo Hub, or its Play page); no app tiles, no Casino; the link to the shared Settings screen (which lists every app) is gone. house_rules 'no way out' now allows the Hub only in KidsSettingsActivity (behind the lock); Kids guide updated
+
 ## 0.38 (2026-11-30, cdbd5e4)
 - Kids 0.38: nothing jarring: the win tune is just the chord and sparkles (about 1 s, 4 dB quieter); animals' move sounds play at half volume (core Sfx.COMPUTER) in Go Fish, Old Maid, Card War and Memory
 - Sound: computer players' moves at half volume (cardui CardSounds, Sfx.COMPUTER)
