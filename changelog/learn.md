@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.32 (2026-11-30)
+- Learn 0.32: region buttons under the world map, each in its map color
+- Sort 0.24: house style end buttons (Next level gold, Try a harder one purple, no Menu button); button bar keeps its height
+- Learn 0.31: the Maps menu is pictures: a world map with each region in its own color (tap a region), a US map in soft colors (tap for the states), and two picture cards for capitals (US states, Countries). Learn gets Robolectric screen shots (ShotTest -> build/learn-shots/robo_*.png)
+
 ## 0.31 (2026-11-30)
 - Learn 0.31: the Maps menu is pictures: a world map with each region in its own color (tap a region), a US map in soft colors (tap for the states), and two picture cards for capitals (US states, Countries). Learn gets Robolectric screen shots (ShotTest -> build/learn-shots/robo_*.png)
 - Rules pages: web addresses are tappable links (Board's Arimaa notice links to www.arimaa.com)
