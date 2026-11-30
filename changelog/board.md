@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.7 (2026-11-30, 080bcc9)
+- Board 0.7: Trapdoor setup starts with your animals in a tray under the board (tap one, then a square; Auto and Clear); the strength order and the goal show under the board while playing; the white gaps between animals' legs are now see-through
+- Catalog: Arcade's blurb lists Owl Patrol first
+
 ## 0.6 (2026-11-30, 36e0438)
 - Duel 0.35: Tic-Tac-Toe gets its own background (Gemini dark teal slate table, Looks.OwnBackground), so every Duel game has its own and the table picker is off; Double Take listed in Duel's games (records)
 - Board 0.6: each game's Gemini scene fills the whole screen (OwnBackground), under a soft shade behind the status line and buttons, instead of the shared navy table
