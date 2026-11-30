@@ -2,6 +2,20 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.74 (2026-11-30, 2de8da9)
+- Tests: Craps payout tables, and saved card games load the same table (including saves from this build)
+- Puzzles 0.74: use core's BackArrow, Confetti and EndPanel; drop the Puzzles copies
+- Numbers 0.20: uses core's BackArrow and Confetti instead of its own copies
+- Rules screen: the "Colors on the table" legend only in Cards and Rummy
+- Puzzles 0.74: sounds play through core Sfx (no own SoundPool)
+- Core: every Play app in LATEST_CODES, shared BackArrow/Confetti/EndPanel, tidy <queries>
+- How to play: rules text checked against the code in every app, and Hootie wording everywhere
+- Tests: rules for Klondike, FreeCell, Pig, Shut the Box, Sumo Push, table tennis, Lot Escape and Blackjack
+- Board: house rules: tap to hurry (finishes a slide or Hootie's whole turn), no Menu button, tile color matches the icon (#425460), Board in core <queries> (core: affects every app's package visibility list)
+- Numbers 0.19: app color is #0E7AB6 everywhere (core GameTile tile color changed to match the launcher icon; affects the Numbers tile in every app's Our other games and the Hub); house-rules known gaps for Numbers cleared
+- Docs: Kids guide called out on its own, with "no way out without a grown-up" (no Mayhoo owl to the Hub) first; Board tips follow the Arimaa rename
+- Learn 0.35 (Families): the menu owl no longer opens Mayhoo Hub (which shows Casino and the tip page), and the Settings gear (every link out: Hub, sponsor) opens only after a grown-ups check, a neutral birth-year question (core Ui.FamilyApp)
+
 ## 0.73 (2026-11-30)
 - Puzzles 0.73: the board keeps its size when a puzzle is solved
 - Sort 0.26: a color with its own P garage only closes there
