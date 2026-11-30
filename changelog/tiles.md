@@ -2,6 +2,18 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.21 (2026-11-30, ad1bb1e)
+- Core: every Play app in LATEST_CODES, shared BackArrow/Confetti/EndPanel, tidy <queries>
+- How to play: rules text checked against the code in every app, and Hootie wording everywhere
+- Tiles 0.21: tap to hurry in Dominoes and Hootlands: a tap on the table while the computer players go cuts their waits to a blink until it's your turn again; Tiles now passes every house-rules check (known gaps cleared, docs regenerated)
+- Tests: rules for Klondike, FreeCell, Pig, Shut the Box, Sumo Push, table tennis, Lot Escape and Blackjack
+- Board: house rules: tap to hurry (finishes a slide or Hootie's whole turn), no Menu button, tile color matches the icon (#425460), Board in core <queries> (core: affects every app's package visibility list)
+- Numbers 0.19: app color is #0E7AB6 everywhere (core GameTile tile color changed to match the launcher icon; affects the Numbers tile in every app's Our other games and the Hub); house-rules known gaps for Numbers cleared
+- Docs: Kids guide called out on its own, with "no way out without a grown-up" (no Mayhoo owl to the Hub) first; Board tips follow the Arimaa rename
+- Learn 0.35 (Families): the menu owl no longer opens Mayhoo Hub (which shows Casino and the tip page), and the Settings gear (every link out: Hub, sponsor) opens only after a grown-ups check, a neutral birth-year question (core Ui.FamilyApp)
+- DropTest: replay the found solution for real, check the old 120 deals too, and bound careless play both ways
+- DropTest: check every level the game deals can be finished, instead of requiring a simple greedy player to win 80%
+
 ## 0.20 (2026-11-30)
 - Tiles 0.20: the board keeps its size when a game or hand ends: the big end buttons float over the bottom of the board (the Puzzles fix) instead of growing the button bar (Mahjong, Dominoes, Hootlands)
 - Sort 0.26: a color with its own P garage only closes there
