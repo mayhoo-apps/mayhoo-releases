@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.8 (2026-11-30, e784d36)
+- Arcade 0.8: ships Owl Patrol first on the menu (2230b374); 0.7 went out before it
+
 ## 0.7 (2026-11-30, b75c28b)
 - Arcade 0.7: Crowd Clash play-test 2: smoother big crowds, shots hit where they land, deep red crowds, harder
 
