@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.39 (2026-11-30, d621a8e)
+- Settings: "Your games" is just the record (core, every game app)
+- Learn 0.39: no birth-year question; instead Learn's Settings has no way out of the app (core Mayhoo.familyApp hides the Hub link, other games, sponsor/tip and update links; affects Learn only). Practice reminder: fires while the phone is idle (setAndAllowWhileIdle), Settings says when the next one comes or why it won't (notifications off, already practiced today), with a Notification settings button
+- Catalog: Arcade's blurb lists Owl Patrol first
+
 ## 0.38 (2026-11-30, 36e0438)
 - Duel 0.35: Tic-Tac-Toe gets its own background (Gemini dark teal slate table, Looks.OwnBackground), so every Duel game has its own and the table picker is off; Double Take listed in Duel's games (records)
 - Looks: apps that followed the Hub move to each game's own table
