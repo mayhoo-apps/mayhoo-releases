@@ -2,6 +2,20 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.76 (2026-11-30, f7eef32)
+- Releases also go to Play's internal track and update play-internal-versions.json and versions.json; play_daily covers Arcade and Board; Hub 0.76 (GitHub backoff, Test builds switch)
+- Play Hub: turn Test builds on by itself on an internal-track phone
+- Play Hub: "Test builds" switch shows Update for internal-track versions
+- Hub: check GitHub for updates every few hours, not every time it opens
+- Casino 0.94: payouts exact to the cent; Craps come odds and hardways off on the come-out
+- Catalog blurbs: Puzzles adds Lot Escape, Kids lists all five games
+- Core tests green again: the tip page test's stand-in tip jar no longer leaks
+- Tip page (Play builds): one full-width button per price, so $19.99 never wraps
+- Screenshot sweep: every app's ShotsTest pictures its menu and every screen off the phone; tools/shots.py makes one contact sheet
+- Sound: computer players' moves at half volume (cardui CardSounds, Sfx.COMPUTER)
+- Tests: shared plumbing (catalog vs modules and <queries>, release picking, update order, installer failure path, Settings, look sharing, tip ids) and the Hub grid
+- Tests: Pinochle meld table, bidding, must-beat play and hand scoring
+
 ## 0.75 (2026-11-30, 2de8da9)
 - release.sh builds from a clean clone of origin/main, not the shared copy; Hub 0.75 (core ad1bb1e: manifest queries, LATEST_CODES for all 15 apps)
 - Tests: Craps payout tables, and saved card games load the same table (including saves from this build)
