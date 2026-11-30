@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.10 (2026-11-30, 406cbae)
+- Arcade 0.10: Crowd Clash starts busy: +1s, a x2 flag and a small group already close
+
 ## 0.9 (2026-11-30, b41d5ab)
 - Arcade 0.9: Crowd Clash: every red person you leave standing reaches you, and the giant's club always lands
 
