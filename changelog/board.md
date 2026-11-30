@@ -2,6 +2,15 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.4 (2026-11-30, 9d6d6da)
+- Board 0.4: play the card games' cast (picture, name, traits; tap for their card), whose traits shape their play (Memory looks further ahead, Careful blunders less, Bold goes for jumps and pushing forward, Tricky surprises); a beat before they move and each jump of a chain shown in turn; kings are stacked checkers with a gold crown; pieces that must jump are ringed; Settings house rule: must jump (default on)
+- Hub 0.77: the Play Hub offers Get for apps on Play's internal track (Arcade, Board)
+- Screenshot sweep: each run writes to its own folder and moves it into build/shots/<app> in one step; the sheet skips pictures that vanish or can't be read
+- Board: ShotsTest pictures a mid-game and a finished game of Checkers, Chess and Trapdoor
+- Screenshot sweep: each game's real rules page at full length, a game in progress and its end (engine card games), no blank shared rules screen; sheet links can show one app (#cards)
+- Play Hub: turn Test builds on by itself on an internal-track phone
+- Play Hub: "Test builds" switch shows Update for internal-track versions
+
 ## 0.3 (2026-11-30, b1288d5)
 - Casino 0.94: payouts exact to the cent; Craps come odds and hardways off on the come-out
 - Catalog blurbs: Puzzles adds Lot Escape, Kids lists all five games
