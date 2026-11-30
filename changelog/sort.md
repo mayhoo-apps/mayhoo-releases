@@ -2,6 +2,12 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.23 (2026-11-30)
+- Sort 0.23: menu tiles match their drop-down colors; Car Pool engine and screen (not on the menu yet)
+- Board 0.1: new Mayhoo Board app (slate #37474F) with Checkers, Chess and Trapdoor (our push-and-pull animal game); vs Hootie Easy/Medium/Hard or 2 players, undo, Hootie hints with reasons, Gemini carved pieces, tiles, splash and pawn icon
+- Arcade 0.1: new Mayhoo Arcade app with Crowd Run and Crowd Clash
+- Sort 0.22: horns wait until their sounds have loaded instead of being skipped in the first seconds
+
 ## 0.22 (2026-11-30)
 - Sort 0.22: horns wait until their sounds have loaded instead of being skipped in the first seconds
 - Sort 0.22: Parking cars honk (CC0 horn recording) when the road is nearly full, twice when it's full
