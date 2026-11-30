@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.9 (2026-11-30, b41d5ab)
+- Arcade 0.9: Crowd Clash: every red person you leave standing reaches you, and the giant's club always lands
+
 ## 0.8 (2026-11-30, e784d36)
 - Arcade 0.8: ships Owl Patrol first on the menu (2230b374); 0.7 went out before it
 
