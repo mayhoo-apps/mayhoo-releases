@@ -2,6 +2,14 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.110 (2026-11-30, 3470889)
+- Cards 0.110: narrow-screen fixes (360dp)
+- Core RulesActivity: fix openLearning's comment (no longer strategy first)
+- Core RulesActivity: Learn's ? pages use the standard order (Quick reminder, Full rules, Strategy tips) and label; openLearning now only leaves off the card-table colors. Affects Learn only
+- Back arrow at the top of Settings, Rules and the tip page
+- Cards 0.109: each game has its own Gemini table (default "Each game's own table", core c2b6286)
+- Looks: each app keeps its own table and card back; "Each game's own table" choice
+
 ## 0.108 (2026-11-30, e718135)
 - Version bumps so every tip-jar app ships in-app updates from Play (core b9d8ff4): Cards 0.108, Rummy 0.131, Solitaire 0.50, Puzzles 0.77, Casino 0.96, Duel 0.33, Dice 0.29, Numbers 0.22, Tiles 0.25, Sort 0.32, Arcade 0.5, Board 0.5
 - Hub 0.78: Update in the Play Hub updates the game itself instead of opening its Play page
