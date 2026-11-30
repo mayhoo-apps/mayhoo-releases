@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.36 (2026-11-30, 8d03d54)
+- Puzzles 0.81: Lot Escape is now Gridlock (Duane); 'Escape the Lot' is kept for a future one-exit game
+- Sort 0.36: a Car Pool car waiting to pull out stays in its space (it was drawn sliding backwards onto its neighbour)
+
 ## 0.35 (2026-11-30, 481bc41)
 - Sort 0.35: Car Pool tidier and no cars through each other
 - Numbers 0.26: the Figures tip links the word "article" to Duane's Nerdle article instead of showing the address. Core: RulesActivity shows [word](https://…) in rules and tips as a tappable word (every app)
