@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.29 (2026-11-30, ae38cdc)
+- Small fixes and polish.
+
 ## 0.28 (2026-11-30, dba1538)
 - Puzzles 0.83: Ava's layout: tools right under the board, Start over is a broom beside the "?", hold Undo to rewind (Duane)
 
