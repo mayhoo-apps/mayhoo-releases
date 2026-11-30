@@ -2,6 +2,18 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.31 (2026-11-30)
+- Learn 0.31: the Maps menu is pictures: a world map with each region in its own color (tap a region), a US map in soft colors (tap for the states), and two picture cards for capitals (US states, Countries). Learn gets Robolectric screen shots (ShotTest -> build/learn-shots/robo_*.png)
+- Rules pages: web addresses are tappable links (Board's Arimaa notice links to www.arimaa.com)
+- Board 0.1: the animal game is Arimaa (free license from Arimaa.com, Section 3), so Board has no tips or sponsor links; About Arimaa in Settings and rules, arimaa.com button; pieces were drawn see-through (paint alpha), now solid with a contrast rim; bigger move dots; shorter level names; Arimaa buttons stay in place
+- Sort 0.23: menu tiles match their drop-down colors; Car Pool engine and screen (not on the menu yet)
+- Board 0.1: new Mayhoo Board app (slate #37474F) with Checkers, Chess and Trapdoor (our push-and-pull animal game); vs Hootie Easy/Medium/Hard or 2 players, undo, Hootie hints with reasons, Gemini carved pieces, tiles, splash and pawn icon
+- Arcade 0.1: new Mayhoo Arcade app with Crowd Run and Crowd Clash
+- Sort 0.21: a tap never crowds the road's last spot: when a group won't fit with room to spare, only enough pairs leave to keep one spot free (Duane: pull them out 2 at a time)
+- Sort 0.20: cars join the road in single file behind pairs already passing, sized from the drawn cars, so they never stack on top of each other
+- Sort 0.20: Parking locked garages (one from level 8, two from level 20) that open once enough other garages close, a red flashing road edge when the road is nearly full, and a much faster level builder
+- Learn 0.30: the whole-world map fits the screen again (its box was measured from -180 to 180, which wrapped around the map's center and pushed the Americas off the left edge)
+
 ## 0.30 (2026-11-29)
 - Learn 0.30: the whole-world map fits the screen again (its box was measured from -180 to 180, which wrapped around the map's center and pushed the Americas off the left edge)
 - Learn 0.29: release the flat world map for Pin Drop (0.28 was taken by the splash update)
