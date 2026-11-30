@@ -2,6 +2,19 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.32 (2026-11-30, cfad5e3)
+- Duel 0.32: screenshot sheet gets a mid-game and an end picture for every Duel game (ShotsTest.extraScreens); Darts shows 0 left for the winner (was minus the winning throw)
+- Screenshot sweep: each run writes to its own folder and moves it into build/shots/<app> in one step; the sheet skips pictures that vanish or can't be read
+- Screenshot sweep: each game's real rules page at full length, a game in progress and its end (engine card games), no blank shared rules screen; sheet links can show one app (#cards)
+- Play Hub: turn Test builds on by itself on an internal-track phone
+- Play Hub: "Test builds" switch shows Update for internal-track versions
+- Hub: check GitHub for updates every few hours, not every time it opens
+- Casino 0.94: payouts exact to the cent; Craps come odds and hardways off on the come-out
+- Catalog blurbs: Puzzles adds Lot Escape, Kids lists all five games
+- Core tests green again: the tip page test's stand-in tip jar no longer leaks
+- Tip page (Play builds): one full-width button per price, so $19.99 never wraps
+- Screenshot sweep: every app's ShotsTest pictures its menu and every screen off the phone; tools/shots.py makes one contact sheet
+
 ## 0.31 (2026-11-30, cdbd5e4)
 - Duel 0.31: every sound plays through core Sfx (PongSounds and the Darts/Archery SoundPools now load into the shared pool); Hootie's moves (table tennis hits, snake eating, Double Take taps) play at Sfx.COMPUTER half volume; Duel passes every house-rules check
 - Sound: computer players' moves at half volume (cardui CardSounds, Sfx.COMPUTER)
