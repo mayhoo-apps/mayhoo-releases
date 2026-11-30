@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.133 (2026-11-30, 36e0438)
+- Duel 0.35: Tic-Tac-Toe gets its own background (Gemini dark teal slate table, Looks.OwnBackground), so every Duel game has its own and the table picker is off; Double Take listed in Duel's games (records)
+- Looks: apps that followed the Hub move to each game's own table
+
 ## 0.132 (2026-11-30, 3470889)
 - Rummy 0.132: each game has its own table (style guide Backgrounds, option B)
 - Core RulesActivity: fix openLearning's comment (no longer strategy first)
