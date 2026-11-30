@@ -2,6 +2,13 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.26 (2026-11-30)
+- Sort 0.26: a color with its own P garage only closes there
+- Hub 0.74: Mayhoo Arcade in the catalog (Crowd Run, Crowd Clash, Owl Patrol)
+- Arcade 0.1: the invader game becomes Owl Patrol (owls defend the garden from bugs)
+- Arcade 0.1: Star Swarm, the invader shooter
+- Sort 0.25: Car Pool on the menu
+
 ## 0.25 (2026-11-30)
 - Sort 0.25: Car Pool on the menu
 - Board 0.1: drop-down says Easy, Medium, Hard or 2 players (fits); no link button beside Ready on the Arimaa setup (the link is on the rules page); Board listed as available in the Hub catalog
