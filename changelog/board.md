@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.5 (2026-11-30, e718135)
+- Version bumps so every tip-jar app ships in-app updates from Play (core b9d8ff4): Cards 0.108, Rummy 0.131, Solitaire 0.50, Puzzles 0.77, Casino 0.96, Duel 0.33, Dice 0.29, Numbers 0.22, Tiles 0.25, Sort 0.32, Arcade 0.5, Board 0.5
+- Hub 0.78: Update in the Play Hub updates the game itself instead of opening its Play page
+- Sort 0.31: Car Pool rebuilt from Duane's play; tube, parking and gallery fixes
+
 ## 0.4 (2026-11-30, 9d6d6da)
 - Board 0.4: play the card games' cast (picture, name, traits; tap for their card), whose traits shape their play (Memory looks further ahead, Careful blunders less, Bold goes for jumps and pushing forward, Tricky surprises); a beat before they move and each jump of a chain shown in turn; kings are stacked checkers with a gold crown; pieces that must jump are ringed; Settings house rule: must jump (default on)
 - Hub 0.77: the Play Hub offers Get for apps on Play's internal track (Arcade, Board)
