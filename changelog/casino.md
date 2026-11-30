@@ -2,6 +2,13 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.94 (2026-11-30, b1288d5)
+- Casino 0.94: payouts exact to the cent; Craps come odds and hardways off on the come-out
+- Catalog blurbs: Puzzles adds Lot Escape, Kids lists all five games
+- Core tests green again: the tip page test's stand-in tip jar no longer leaks
+- Tip page (Play builds): one full-width button per price, so $19.99 never wraps
+- Screenshot sweep: every app's ShotsTest pictures its menu and every screen off the phone; tools/shots.py makes one contact sheet
+
 ## 0.93 (2026-11-30, cdbd5e4)
 - Casino: softer win sounds (nothing jarring)
 - Casino 0.93: dealer cards at the quieter computer volume (Sfx.playComputer) in Baccarat and Blackjack; Blackjack now has card sounds (your cards at the usual volume)
