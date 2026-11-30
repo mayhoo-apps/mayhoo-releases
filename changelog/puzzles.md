@@ -2,6 +2,13 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.73 (2026-11-30)
+- Puzzles 0.73: the board keeps its size when a puzzle is solved
+- Sort 0.26: a color with its own P garage only closes there
+- Hub 0.74: Mayhoo Arcade in the catalog (Crowd Run, Crowd Clash, Owl Patrol)
+- Arcade 0.1: the invader game becomes Owl Patrol (owls defend the garden from bugs)
+- Arcade 0.1: Star Swarm, the invader shooter
+
 ## 0.72 (2026-11-30)
 - Puzzles 0.72: Lot Escape
 - Puzzles: Lot Escape (empty a packed parking lot; cones, and a grandma on the sidewalk on 7x7 and 8x8)
