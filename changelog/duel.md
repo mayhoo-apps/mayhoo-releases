@@ -2,6 +2,12 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.31 (2026-11-30, cdbd5e4)
+- Duel 0.31: every sound plays through core Sfx (PongSounds and the Darts/Archery SoundPools now load into the shared pool); Hootie's moves (table tennis hits, snake eating, Double Take taps) play at Sfx.COMPUTER half volume; Duel passes every house-rules check
+- Sound: computer players' moves at half volume (cardui CardSounds, Sfx.COMPUTER)
+- Tests: shared plumbing (catalog vs modules and <queries>, release picking, update order, installer failure path, Settings, look sharing, tip ids) and the Hub grid
+- Tests: Pinochle meld table, bidding, must-beat play and hand scoring
+
 ## 0.30 (2026-11-30, 2de8da9)
 - Tests: Craps payout tables, and saved card games load the same table (including saves from this build)
 - Kids 0.37: back arrow (round crayon ‹ in the title strip, back to the Kids menu, never the Hub), no Menu button on the end panel (Play again only), shared core confetti on a win; Kids now passes every house-rules check (known lines dropped, Kids guide updated)
