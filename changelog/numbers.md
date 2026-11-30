@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.26 (2026-11-30, 4a4228c)
+- Numbers 0.26: the Figures tip links the word "article" to Duane's Nerdle article instead of showing the address. Core: RulesActivity shows [word](https://…) in rules and tips as a tappable word (every app)
+
 ## 0.25 (2026-11-30, 96dd724)
 - Numbers 0.25: the daily puzzle is the same for everyone: its size comes from the date, picked from the easier half of the game's sizes (no longer from what you've played)
 
