@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.43 (2026-11-30, 52dda04)
+- Sort 0.43: Car Pool people walk up a footpath in small groups to join the line
+
 ## 0.42 (2026-11-30, ae38cdc)
 - Sort 0.42: Parking traffic jam (or a tap onto a full road) honks a burst of horns before the loss card
 
