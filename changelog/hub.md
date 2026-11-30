@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.78 (2026-11-30, e718135)
+- Hub 0.78: "Update all in Google Play" button when any app is behind
+- Hub 0.78: Update in the Play Hub updates the game itself instead of opening its Play page
+- Sort 0.31: Car Pool rebuilt from Duane's play; tube, parking and gallery fixes
+
 ## 0.77 (2026-11-30, 0721744)
 - Hub 0.77: the Play Hub offers Get for apps on Play's internal track (Arcade, Board)
 - Screenshot sweep: each run writes to its own folder and moves it into build/shots/<app> in one step; the sheet skips pictures that vanish or can't be read
