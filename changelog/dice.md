@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.37 (2026-11-30, afd7588)
+- Version bumps so every tip-jar app's Play build drops fragment 1.1.0 (9544d6cd)
+
 ## 0.36 (2026-11-30, 563d162)
 - Small fixes and polish.
 
