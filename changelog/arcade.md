@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.14 (2026-11-30, e1d1e7c)
+- 🎨 Smoother snow and dirt paths in Crowd Run and Crowd Clash, lined with snow piles and weeds, with no stretching at the bottom of the screen.
+
 ## 0.13 (2026-11-30, 218e533)
 - Arcade 0.13: a trampled snow path for Crowd Run and a dirt path for Crowd Clash
 
