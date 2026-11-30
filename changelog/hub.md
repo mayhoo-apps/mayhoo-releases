@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.83 (2026-11-30, dba1538)
+- Puzzles 0.83: Ava's layout: tools right under the board, Start over is a broom beside the "?", hold Undo to rewind (Duane)
+- Hub 0.83: tap the owl to check for updates now
+
 ## 0.82 (2026-11-30, 4c52c0d)
 - Core ToolBar + IconButton: puzzle tools as icons, not words (Duane); Puzzles 0.82 uses them
 - Puzzles 0.82 and Hub 0.82: ship Lot Escape's new name, Gridlock (573ee121; catalog blurb in core); Puzzles 0.81 went out before it
