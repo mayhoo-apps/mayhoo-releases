@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.27 (2026-11-30, 4c52c0d)
+- Core ToolBar + IconButton: puzzle tools as icons, not words (Duane); Puzzles 0.82 uses them
+- Numbers 0.27: the daily streak sits under the Daily Puzzle tile, with the best streak below it when that was longer, as in Puzzles (Duane)
+- Puzzles 0.81: Lot Escape is now Gridlock (Duane); 'Escape the Lot' is kept for a future one-exit game
+
 ## 0.26 (2026-11-30, 4a4228c)
 - Numbers 0.26: the Figures tip links the word "article" to Duane's Nerdle article instead of showing the address. Core: RulesActivity shows [word](https://…) in rules and tips as a tappable word (every app)
 
