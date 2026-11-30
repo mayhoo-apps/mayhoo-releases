@@ -2,6 +2,20 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.41 (2026-11-30, 36e0438)
+- Duel 0.35: Tic-Tac-Toe gets its own background (Gemini dark teal slate table, Looks.OwnBackground), so every Duel game has its own and the table picker is off; Double Take listed in Duel's games (records)
+- Looks: apps that followed the Hub move to each game's own table
+- Kids 0.41: crayon back arrow top left on Settings and How to play (Kid.backButton)
+- Core RulesActivity: fix openLearning's comment (no longer strategy first)
+- Core RulesActivity: Learn's ? pages use the standard order (Quick reminder, Full rules, Strategy tips) and label; openLearning now only leaves off the card-table colors. Affects Learn only
+- Back arrow at the top of Settings, Rules and the tip page
+- Looks: each app keeps its own table and card back; "Each game's own table" choice
+- Hub 0.78: Update in the Play Hub updates the game itself instead of opening its Play page
+- Sort 0.31: Car Pool rebuilt from Duane's play; tube, parking and gallery fixes
+- Hub 0.77: the Play Hub offers Get for apps on Play's internal track (Arcade, Board)
+- Screenshot sweep: each run writes to its own folder and moves it into build/shots/<app> in one step; the sheet skips pictures that vanish or can't be read
+- Kids shots: a mid-game and a win picture for each of the five games (ShotsTest.extraScreens)
+
 ## 0.40 (2026-11-30, b1288d5)
 - Casino 0.94: payouts exact to the cent; Craps come odds and hardways off on the come-out
 - Kids 0.40: fix Go Fish crash on open (about 1 deal in 6): a dealt pair could be shown before the table was first drawn, and Table.spot read the animal seats only onDraw fills; seats are now worked out on demand. GoFishOpenTest opens 40 new games without drawing (failed before the fix); ShotsTest no longer skips Go Fish
