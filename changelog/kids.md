@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.38 (2026-11-30, cdbd5e4)
+- Kids 0.38: nothing jarring: the win tune is just the chord and sparkles (about 1 s, 4 dB quieter); animals' move sounds play at half volume (core Sfx.COMPUTER) in Go Fish, Old Maid, Card War and Memory
+- Sound: computer players' moves at half volume (cardui CardSounds, Sfx.COMPUTER)
+- Tests: shared plumbing (catalog vs modules and <queries>, release picking, update order, installer failure path, Settings, look sharing, tip ids) and the Hub grid
+
 ## 0.37 (2026-11-30, 2de8da9)
 - Tests: Craps payout tables, and saved card games load the same table (including saves from this build)
 - Kids 0.37: back arrow (round crayon ‹ in the title strip, back to the Kids menu, never the Hub), no Menu button on the end panel (Play again only), shared core confetti on a win; Kids now passes every house-rules check (known lines dropped, Kids guide updated)
