@@ -2,6 +2,13 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.47 (2026-11-30, 94b3ae9)
+- ✨ Car Pool: cars drive round a one-way road to pickup bays, and people walk up in groups and climb in.
+- 🎨 Car Pool: buses, semis, tankers, sports cars and more, and riders of all ages.
+- 🔊 Car Pool and Parking sort: horns when a car is blocked or the road jams.
+- ✨ Parking sort: the road holds 10 cars, and one tap can fill it.
+- Improvements to Tube sort and Picture Snap.
+
 ## 0.46 (2026-11-30, afd7588)
 - Version bumps so every tip-jar app's Play build drops fragment 1.1.0 (9544d6cd)
 
