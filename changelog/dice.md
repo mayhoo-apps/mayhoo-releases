@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.36 (2026-11-30, 563d162)
+- Small fixes and polish.
+
 ## 0.34 (2026-11-30, 4c52410)
 - Dice 0.34: Farkle three 1s back to 300 (the box rules), with 1,000 as a house rule on the menu
 - Puzzles 0.83: Ava's layout: tools right under the board, Start over is a broom beside the "?", hold Undo to rewind (Duane)
