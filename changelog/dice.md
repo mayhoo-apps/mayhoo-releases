@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.31 (2026-11-30, 286e0ff)
+- Dice 0.31: each game has its own table (style guide, Backgrounds)
+
 ## 0.30 (2026-11-30, 36e0438)
 - Duel 0.35: Tic-Tac-Toe gets its own background (Gemini dark teal slate table, Looks.OwnBackground), so every Duel game has its own and the table picker is off; Double Take listed in Duel's games (records)
 - Looks: apps that followed the Hub move to each game's own table
