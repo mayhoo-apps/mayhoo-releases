@@ -2,6 +2,20 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.2 (2026-11-30, b1288d5)
+- Casino 0.94: payouts exact to the cent; Craps come odds and hardways off on the come-out
+- Catalog blurbs: Puzzles adds Lot Escape, Kids lists all five games
+- Core tests green again: the tip page test's stand-in tip jar no longer leaks
+- Tip page (Play builds): one full-width button per price, so $19.99 never wraps
+- Screenshot sweep: every app's ShotsTest pictures its menu and every screen off the phone; tools/shots.py makes one contact sheet
+- Arcade 0.2: no end-of-game Menu button (the back arrow covers it); core BackArrow/Confetti
+- Sound: computer players' moves at half volume (cardui CardSounds, Sfx.COMPUTER)
+- Tests: shared plumbing (catalog vs modules and <queries>, release picking, update order, installer failure path, Settings, look sharing, tip ids) and the Hub grid
+- Tests: Pinochle meld table, bidding, must-beat play and hand scoring
+- Tests: Crazy Eights, Spades, Pyramid and TriPeaks rules against their How to play text
+- Board 0.2: the animal game is Trapdoor (our own name and rules text; Duane 11/30), so Board has tips and Sponsor links again; Arimaa name, notices and links removed. Core: Catalog blurb and tile id (trapdoor); docs updated
+- Tests: Craps payout tables, and saved card games load the same table (including saves from this build)
+
 ## 0.1 (2026-11-30)
 - Arcade 0.1: the invader game becomes Owl Patrol (owls defend the garden from bugs)
 - Arcade 0.1: Star Swarm, the invader shooter
