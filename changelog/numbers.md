@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.28 (2026-11-30, dba1538)
+- Puzzles 0.83: Ava's layout: tools right under the board, Start over is a broom beside the "?", hold Undo to rewind (Duane)
+
 ## 0.27 (2026-11-30, 4c52c0d)
 - Core ToolBar + IconButton: puzzle tools as icons, not words (Duane); Puzzles 0.82 uses them
 - Numbers 0.27: the daily streak sits under the Daily Puzzle tile, with the best streak below it when that was longer, as in Puzzles (Duane)
