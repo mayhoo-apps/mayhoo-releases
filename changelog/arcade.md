@@ -2,6 +2,14 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.12 (2026-11-30, afd7588)
+- Version bumps so every tip-jar app's Play build drops fragment 1.1.0 (9544d6cd)
+- Sort 0.45: Parking road holds 12 cars (6 pairs) and a tap may fill it right up
+- Puzzles 0.83: Ava's layout: tools right under the board, Start over is a broom beside the "?", hold Undo to rewind (Duane)
+- Hub 0.83: tap the owl to check for updates now
+- Core ToolBar + IconButton: puzzle tools as icons, not words (Duane); Puzzles 0.82 uses them
+- Puzzles 0.81: Lot Escape is now Gridlock (Duane); 'Escape the Lot' is kept for a future one-exit game
+
 ## 0.11 (2026-11-30, 4a4228c)
 - Numbers 0.26: the Figures tip links the word "article" to Duane's Nerdle article instead of showing the address. Core: RulesActivity shows [word](https://…) in rules and tips as a tappable word (every app)
 - Arcade 0.11: a box only squishes the people in its path; the shot stream is a little wider
