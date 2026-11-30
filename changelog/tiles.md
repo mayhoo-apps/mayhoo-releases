@@ -2,6 +2,17 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.20 (2026-11-30)
+- Tiles 0.20: the board keeps its size when a game or hand ends: the big end buttons float over the bottom of the board (the Puzzles fix) instead of growing the button bar (Mahjong, Dominoes, Hootlands)
+- Sort 0.26: a color with its own P garage only closes there
+- Hub 0.74: Mayhoo Arcade in the catalog (Crowd Run, Crowd Clash, Owl Patrol)
+- Arcade 0.1: the invader game becomes Owl Patrol (owls defend the garden from bugs)
+- Arcade 0.1: Star Swarm, the invader shooter
+- Board 0.1: drop-down says Easy, Medium, Hard or 2 players (fits); no link button beside Ready on the Arimaa setup (the link is on the rules page); Board listed as available in the Hub catalog
+- Sort 0.24: house style end buttons (Next level gold, Try a harder one purple, no Menu button); button bar keeps its height
+- Tiles 0.19: the Puzzles look across Tiles
+- Rules pages: web addresses are tappable links (Board's Arimaa notice links to www.arimaa.com)
+
 ## 0.19 (2026-11-30)
 - Tiles 0.19: the Puzzles look across Tiles
 - Rules pages: web addresses are tappable links (Board's Arimaa notice links to www.arimaa.com)
