@@ -2,6 +2,20 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.37 (2026-11-30, 2de8da9)
+- Tests: Craps payout tables, and saved card games load the same table (including saves from this build)
+- Kids 0.37: back arrow (round crayon ‹ in the title strip, back to the Kids menu, never the Hub), no Menu button on the end panel (Play again only), shared core confetti on a win; Kids now passes every house-rules check (known lines dropped, Kids guide updated)
+- Rules screen: the "Colors on the table" legend only in Cards and Rummy
+- Puzzles 0.74: sounds play through core Sfx (no own SoundPool)
+- Core: every Play app in LATEST_CODES, shared BackArrow/Confetti/EndPanel, tidy <queries>
+- Kids 0.36: tap to hurry (house rule): a tap during the animals' turns (Go Fish, Old Maid, Memory) makes every wait 5x shorter and skips their lines (follow-ups still run); normal again on your turn. Drops the fixed kids lines from house_rules_known.txt
+- How to play: rules text checked against the code in every app, and Hootie wording everywhere
+- Tests: rules for Klondike, FreeCell, Pig, Shut the Box, Sumo Push, table tennis, Lot Escape and Blackjack
+- Board: house rules: tap to hurry (finishes a slide or Hootie's whole turn), no Menu button, tile color matches the icon (#425460), Board in core <queries> (core: affects every app's package visibility list)
+- Numbers 0.19: app color is #0E7AB6 everywhere (core GameTile tile color changed to match the launcher icon; affects the Numbers tile in every app's Our other games and the Hub); house-rules known gaps for Numbers cleared
+- Docs: Kids guide called out on its own, with "no way out without a grown-up" (no Mayhoo owl to the Hub) first; Board tips follow the Arimaa rename
+- Learn 0.35 (Families): the menu owl no longer opens Mayhoo Hub (which shows Casino and the tip page), and the Settings gear (every link out: Hub, sponsor) opens only after a grown-ups check, a neutral birth-year question (core Ui.FamilyApp)
+
 ## 0.35 (2026-11-30, ebe8818)
 - Kids 0.35: the menu header no longer links to Mayhoo Hub (the Hub shows Casino and the tip page; every way out of Kids is behind the grown-ups lock); the header shows Hoots instead of the grown-up owl mark
 - DropTest: replay the found solution for real, check the old 120 deals too, and bound careless play both ways
