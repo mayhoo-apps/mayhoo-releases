@@ -2,6 +2,14 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.19 (2026-12-01, c1b4867)
+- 🎉 New game: Hoot Maze. Steer Hoot round a hedge maze eating seeds while cats prowl, and chase them with a golden acorn.
+- 🎉 New game: Spiral Drop. Turn the tower so the bouncing ball drops through the gaps, and set it on fire to smash through.
+- 🎉 New game: Slice Fest. Swipe to slice the tossed fruit, go for combos, and steer clear of the bombs.
+- 🎉 New game: Hootie Dash. Run the snowy path: swipe to change lanes, jump logs, duck branches and grab acorns.
+- 🎉 New game: Flutter Owl. Tap to flap Hoot through the gaps in the trees and grab the acorns.
+- 🎉 New game: Acorn Breaker. Bat an acorn off a branch to break walls of nest bricks, with power-ups.
+
 ## 0.18 (2026-12-01, 1f48bb5)
 - ✨ Leave a level part way, with the back arrow or a swipe, and Continue picks it up right where you were.
 - A swipe from the screen edge no longer quits a game by accident: it pauses and asks whether to keep playing.
