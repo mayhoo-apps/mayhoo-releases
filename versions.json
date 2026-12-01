@@ -2,6 +2,17 @@
  {
   "assets": [
    {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261201-0720-puzzles-v0.88/mayhoo-puzzles-0.88.apk",
+    "name": "mayhoo-puzzles-0.88.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261201-0720-puzzles-v0.88"
+ },
+ {
+  "assets": [
+   {
     "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261201-0714-cards-v0.120/mayhoo-cards-0.120.apk",
     "name": "mayhoo-cards-0.120.apk"
    }
@@ -262,17 +273,6 @@
   "draft": false,
   "prerelease": false,
   "tag_name": "20261201-0459-rummy-v0.136"
- },
- {
-  "assets": [
-   {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261201-0457-puzzles-v0.85/mayhoo-puzzles-0.85.apk",
-    "name": "mayhoo-puzzles-0.85.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261201-0457-puzzles-v0.85"
  },
  {
   "assets": [
