@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.88 (2026-12-01, d8b2b29)
+- Mayhoo Board now lists its new game, Apologies.
+
 ## 0.87 (2026-12-01, 4d3c163)
 - Small improvements and fixes.
 
