@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.20 (2026-12-01, 148f0db)
+- 🎨 Apologies: carved birdhouses for Home, colored stepping stones to them, and pawns that stand on their squares.
+
 ## 0.19 (2026-12-01, 012c7dc)
 - Apologies: each nest shows who plays that color (their face and name), the card's words always fit, and Hootie's whole tip shows.
 
