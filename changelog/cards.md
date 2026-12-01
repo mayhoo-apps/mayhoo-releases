@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.115 (2026-12-01, a31038d)
+- 🎉 New game: Cribbage. Two players, a real wooden board with pegs to 121, and Hootie helps with the throw and the play.
+
 ## 0.114 (2026-12-01, 1f48bb5)
 - 🔊 A soft foghorn when the computer players win.
 
