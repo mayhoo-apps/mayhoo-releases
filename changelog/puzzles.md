@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.91 (2026-12-01, b7dcad3)
+- Escape the Lot: the red car now drives all the way out instead of popping back into the gap.
+
 ## 0.90 (2026-12-01, 53eb019)
 - 🔊 Escape the Lot: the red car revs its engine as it pulls out, and squeals its tires when you get out in the fewest moves.
 - Escape the Lot has a new parking-garage background.
