@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.13 (2026-12-01, 1f48bb5)
+- 🔊 A soft foghorn when the computer wins, in place of the win chime; Trapdoor's foghorn is softer.
+
 ## 0.12 (2026-12-01, a495893)
 - 🔊 A softer, shorter win chime.
 
