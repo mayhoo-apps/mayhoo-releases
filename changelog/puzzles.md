@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.93 (2026-12-01, 2072551)
+- Gridlock: grandma walks forward now, not backward, and the white patch under her feet is gone.
+
 ## 0.92 (2026-12-01, cbab7b8)
 - The back arrow on How to play and Settings sits on a small dark circle, so headings no longer run into it as you scroll.
 
