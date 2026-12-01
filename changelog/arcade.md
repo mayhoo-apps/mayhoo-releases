@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.18 (2026-12-01, 1f48bb5)
+- ✨ Leave a level part way, with the back arrow or a swipe, and Continue picks it up right where you were.
+- A swipe from the screen edge no longer quits a game by accident: it pauses and asks whether to keep playing.
+
 ## 0.16 (2026-12-01, a495893)
 - 🔊 A softer, shorter win chime.
 
