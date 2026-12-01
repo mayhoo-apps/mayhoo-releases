@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.44 (2026-12-01, a495893)
+- 🔊 A softer, shorter win chime.
+
 ## 0.43 (2026-12-01, 0b49011)
 - Balance now tells you the goal at the start of every puzzle.
 - Settings shows when your next practice reminder will come.
