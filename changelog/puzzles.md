@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.89 (2026-12-01, 4d3c163)
+- 🎉 New game: Escape the Lot. Slide the cars and trucks along their lanes and get the red car out through the gap.
+
 ## 0.88 (2026-12-01, 32d3729)
 - 🎨 Tracks gets cuter: a toy train with an owl conductor, a toy station at B, painted clue blocks, and little toy trees where you mark "no track here".
 
