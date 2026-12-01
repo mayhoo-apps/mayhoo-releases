@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.15 (2026-12-01, 5f7c123)
+- 🔊 Trapdoor: a gasp when your animal falls through, a little "yay" when theirs does, and a louder trapdoor creak.
+- Hootie's Trapdoor plans read as one trip per animal: "rabbit e1 to e2 to e3".
+
 ## 0.14 (2026-12-01, 4411bf2)
 - 🔊 Trapdoor: the trapdoor swings open with a whoosh and a squeak, then a foghorn if it was yours or a happy ding if it was theirs.
 - ✨ Drag a piece to move it, or tap it and then a square. Legal squares light up while you drag.
