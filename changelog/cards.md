@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.123 (2026-12-01, d49d05b)
+- Cribbage: the last card of the play and its points show before the count of the hands.
+
 ## 0.122 (2026-12-01, 2aa0f61)
 - Cribbage: after a go or 31, the cards stay on the table while the points are called out.
 
