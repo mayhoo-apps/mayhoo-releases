@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.88 (2026-12-01, 32d3729)
+- 🎨 Tracks gets cuter: a toy train with an owl conductor, a toy station at B, painted clue blocks, and little toy trees where you mark "no track here".
+
 ## 0.87 (2026-12-01, 490078d)
 - 🎨 Tracks is a wooden toy train set now: wooden track on a felt play mat, clue numbers on little wooden blocks.
 
