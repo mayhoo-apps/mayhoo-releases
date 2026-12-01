@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.16 (2026-12-01, f4c9d57)
+- The board stays put when Hootie's tip opens or closes, and in Trapdoor his plan clears once an animal falls or you go your own way.
+
 ## 0.15 (2026-12-01, 5f7c123)
 - 🔊 Trapdoor: a gasp when your animal falls through, a little "yay" when theirs does, and a louder trapdoor creak.
 - Hootie's Trapdoor plans read as one trip per animal: "rabbit e1 to e2 to e3".
