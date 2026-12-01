@@ -750,3 +750,4 @@ One line (and one commit) per release. Tags start with the UTC date and time so 
 - 2026-12-01T04:56:03Z 20261201-0456-numbers-v0.31 a495893
 - 2026-12-01T04:57:55Z 20261201-0457-puzzles-v0.85 a495893
 - 2026-12-01T04:59:41Z 20261201-0459-rummy-v0.136 a495893
+- 2026-12-01T05:01:31Z 20261201-0501-solitaire-v0.55 a495893
