@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.122 (2026-12-01, 2aa0f61)
+- Cribbage: after a go or 31, the cards stay on the table while the points are called out.
+
 ## 0.121 (2026-12-01, 8ac5c68)
 - Cribbage calls out every point pegged in the play: how many, who, and why ("+2 Fifteen").
 
