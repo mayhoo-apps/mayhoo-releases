@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.56 (2026-12-01, c6de843)
+- Parking sort: a garage with a "?" car in it can't close until you've brought that car to the front.
+- Car Pool: the cars lose the hood arrow; the headlights show which way they face.
+
 ## 0.52 (2026-12-01, a0c567b)
 - Fixes to the look of Corner Shop.
 
