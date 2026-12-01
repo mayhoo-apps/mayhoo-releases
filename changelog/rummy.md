@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.143 (2026-12-01, fc0b660)
+- Hand and Foot: when Hootie saves your 2, it says why.
+
 ## 0.142 (2026-12-01, 7559549)
 - Hand and Foot: Hootie lays out your whole turn, puts a 2 with your higher pair, and early in a round holds a lone 2 when two pairs could use it.
 
