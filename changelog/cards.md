@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.121 (2026-12-01, 8ac5c68)
+- Cribbage calls out every point pegged in the play: how many, who, and why ("+2 Fifteen").
+
 ## 0.120 (2026-12-01, da73bc8)
 - 🎨 A round carved owl at the end of the cribbage board.
 - Tap the cribbage board to see it up close.
