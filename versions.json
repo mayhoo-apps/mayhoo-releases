@@ -2,6 +2,28 @@
  {
   "assets": [
    {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261201-0708-hub-v0.86/mayhoo-hub-0.86.apk",
+    "name": "mayhoo-hub-0.86.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261201-0708-hub-v0.86"
+ },
+ {
+  "assets": [
+   {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261201-0706-sort-v0.50/mayhoo-sort-0.50.apk",
+    "name": "mayhoo-sort-0.50.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261201-0706-sort-v0.50"
+ },
+ {
+  "assets": [
+   {
     "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261201-0700-arcade-v0.19/mayhoo-arcade-0.19.apk",
     "name": "mayhoo-arcade-0.19.apk"
    }
@@ -343,17 +365,6 @@
  {
   "assets": [
    {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261130-2140-sort-v0.47/mayhoo-sort-0.47.apk",
-    "name": "mayhoo-sort-0.47.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261130-2140-sort-v0.47"
- },
- {
-  "assets": [
-   {
     "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261130-2124-rummy-v0.135/mayhoo-rummy-0.135.apk",
     "name": "mayhoo-rummy-0.135.apk"
    }
@@ -449,17 +460,6 @@
   "draft": false,
   "prerelease": false,
   "tag_name": "20261130-1931-numbers-v0.29"
- },
- {
-  "assets": [
-   {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261130-1919-hub-v0.83/mayhoo-hub-0.83.apk",
-    "name": "mayhoo-hub-0.83.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261130-1919-hub-v0.83"
  },
  {
   "assets": [
