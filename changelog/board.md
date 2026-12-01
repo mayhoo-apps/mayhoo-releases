@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.19 (2026-12-01, 012c7dc)
+- Apologies: each nest shows who plays that color (their face and name), the card's words always fit, and Hootie's whole tip shows.
+
 ## 0.18 (2026-12-01, a32414e)
 - 🎉 New game: Apologies. Draw a card, race your four pawns around the garden and home, bump rivals back to their nest, and ride the vines. Play the computer or pass the phone with 2 to 4 players.
 
