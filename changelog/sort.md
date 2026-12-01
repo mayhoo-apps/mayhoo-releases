@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.48 (2026-12-01, a495893)
+- 🔊 A softer, shorter win chime.
+
 ## 0.47 (2026-11-30, 94b3ae9)
 - ✨ Car Pool: cars drive round a one-way road to pickup bays, and people walk up in groups and climb in.
 - 🎨 Car Pool: buses, semis, tankers, sports cars and more, and riders of all ages.
