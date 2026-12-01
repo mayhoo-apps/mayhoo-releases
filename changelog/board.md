@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.18 (2026-12-01, a32414e)
+- 🎉 New game: Apologies. Draw a card, race your four pawns around the garden and home, bump rivals back to their nest, and ride the vines. Play the computer or pass the phone with 2 to 4 players.
+
 ## 0.17 (2026-12-01, 41216b3)
 - No more New button under your thumb while you play: a game in progress shows on its menu tile, and "Start a new game" is in the drop-down under it.
 
