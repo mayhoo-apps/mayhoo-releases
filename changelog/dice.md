@@ -2,6 +2,14 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.38 (2026-12-01, a495893)
+- 🔊 A softer, shorter win chime.
+- 🎨 Every game has its own table: walnut for Hootzee, felt for Farkle and Threes, a pub table for Shut the Box, a barn for Pig.
+- ✨ Bigger Roll buttons, a back arrow on every game, and confetti when you win.
+- ✨ Farkle house rules on the menu: three 1s score 1,000, and 4, 5 or 6 of a kind double.
+- Left Right Hoot: you roll your own dice each turn.
+- Computer players' dice are quieter than yours.
+
 ## 0.37 (2026-11-30, afd7588)
 - Version bumps so every tip-jar app's Play build drops fragment 1.1.0 (9544d6cd)
 
