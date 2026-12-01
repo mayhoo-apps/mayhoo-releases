@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.21 (2026-12-01, 60151b9)
+- Apologies: pawns waiting in a nest stand around the player's face, and every nest and Home has four spots, so you can count them.
+
 ## 0.20 (2026-12-01, 148f0db)
 - 🎨 Apologies: carved birdhouses for Home, colored stepping stones to them, and pawns that stand on their squares.
 
