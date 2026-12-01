@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.136 (2026-12-01, a495893)
+- 🔊 A softer, shorter win chime.
+
 ## 0.135 (2026-11-30, 69c574f)
 - 🎨 New tables for Hand and Foot and Phase Rummy.
 
