@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.45 (2026-12-01, 98329a6)
+- Small improvements and fixes.
+
 ## 0.44 (2026-12-01, a495893)
 - 🔊 A softer, shorter win chime.
 
