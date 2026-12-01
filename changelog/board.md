@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.14 (2026-12-01, 4411bf2)
+- 🔊 Trapdoor: the trapdoor swings open with a whoosh and a squeak, then a foghorn if it was yours or a happy ding if it was theirs.
+- ✨ Drag a piece to move it, or tap it and then a square. Legal squares light up while you drag.
+
 ## 0.13 (2026-12-01, 1f48bb5)
 - 🔊 A soft foghorn when the computer wins, in place of the win chime; Trapdoor's foghorn is softer.
 
