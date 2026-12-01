@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.16 (2026-12-01, a495893)
+- 🔊 A softer, shorter win chime.
+
 ## 0.15 (2026-11-30, 563d82d)
 - 🎨 The snow and dirt paths now run all the way to the horizon and fade into the distance.
 
