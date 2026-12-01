@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.86 (2026-12-01, 50a675d)
+- Arcade's description lists its nine games.
+
 ## 0.85 (2026-12-01, 0e7efc7)
 - 🎉 Mayhoo Arcade and Mayhoo Board are on Google Play: get them right from the Hub.
 
