@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.144 (2026-12-01, a32414e)
+- Hand and Foot: smarter twos. With a pair in hand, Hootie and the computer players put the 2 on the pair instead of using it to close a pile.
+
 ## 0.143 (2026-12-01, fc0b660)
 - Hand and Foot: when Hootie saves your 2, it says why.
 
