@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.49 (2026-12-01, 1f48bb5)
+- A swipe from the screen edge no longer quits a game by accident: it pauses and asks whether to keep playing.
+
 ## 0.48 (2026-12-01, a495893)
 - 🔊 A softer, shorter win chime.
 
