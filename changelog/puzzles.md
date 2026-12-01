@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.86 (2026-12-01, 1f48bb5)
+- A swipe from the screen edge no longer quits a game by accident: it pauses and asks whether to keep playing.
+- 🔊 HootDoku's wrong-owl foghorn is softer and shorter.
+- 🔊 A softer, shorter win chime.
+
 ## 0.85 (2026-12-01, a495893)
 - 🔊 A softer, shorter win chime.
 
