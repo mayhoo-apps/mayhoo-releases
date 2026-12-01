@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.120 (2026-12-01, da73bc8)
+- 🎨 A round carved owl at the end of the cribbage board.
+- Tap the cribbage board to see it up close.
+
 ## 0.117 (2026-12-01, 19a36ad)
 - 🎨 Cribbage gets a hand-carved wooden board: your lane runs right beside theirs, stained red and blue, with carved wooden pegs.
 
