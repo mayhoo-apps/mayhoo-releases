@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.39 (2026-12-01, 1f48bb5)
+- 🔊 A soft foghorn when a computer player wins.
+
 ## 0.38 (2026-12-01, a495893)
 - 🔊 A softer, shorter win chime.
 - 🎨 Every game has its own table: walnut for Hootzee, felt for Farkle and Threes, a pub table for Shut the Box, a barn for Pig.
