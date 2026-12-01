@@ -12,16 +12,16 @@ Newest first. The app shows the notes for every version newer than the one you h
 - Hand and Foot: Hootie lays out your whole turn, puts a 2 with your higher pair, and early in a round holds a lone 2 when two pairs could use it.
 
 ## 0.141 (2026-12-01, c7f77e9)
-- Small improvements and fixes.
+- Improvements to Hootie's advice in Hand and Foot.
 
 ## 0.140 (2026-12-01, 05a8648)
-- Small improvements and fixes.
+- Improvements to Hootie's advice in Hand and Foot.
 
 ## 0.139 (2026-12-01, 5f56e71)
-- Small improvements and fixes.
+- Improvements to Hootie's advice in Hand and Foot.
 
 ## 0.138 (2026-12-01, c305ce8)
-- Small improvements and fixes.
+- Improvements to Hootie's advice in Hand and Foot.
 
 ## 0.137 (2026-12-01, 1f48bb5)
 - 🔊 A soft foghorn when the computer players win.

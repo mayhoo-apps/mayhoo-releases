@@ -3,10 +3,10 @@
 Newest first. The app shows the notes for every version newer than the one you have.
 
 ## 0.52 (2026-12-01, a0c567b)
-- Small improvements and fixes.
+- Fixes to the look of Corner Shop.
 
 ## 0.51 (2026-12-01, b6d126b)
-- Small improvements and fixes.
+- Fixes to the look of Corner Shop.
 
 ## 0.50 (2026-12-01, 50a675d)
 - 🎉 New game: Corner Shop. Stock the shelves: three alike clear, and the goods behind slide forward.

@@ -3,10 +3,10 @@
 Newest first. The app shows the notes for every version newer than the one you have.
 
 ## 0.46 (2026-12-01, b967ad8)
-- Small improvements and fixes.
+- Improvements to Math Solitaire: stacked problems show their answer, and an answer card can go on top of its own stack.
 
 ## 0.45 (2026-12-01, 98329a6)
-- Small improvements and fixes.
+- 🎉 New game: Math Solitaire. Match problem cards to their answers, with three levels from adding to 10 up to times and divide.
 
 ## 0.44 (2026-12-01, a495893)
 - 🔊 A softer, shorter win chime.
