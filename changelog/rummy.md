@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.138 (2026-12-01, c305ce8)
+- Small improvements and fixes.
+
 ## 0.137 (2026-12-01, 1f48bb5)
 - 🔊 A soft foghorn when the computer players win.
 
