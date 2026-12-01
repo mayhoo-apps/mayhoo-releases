@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.17 (2026-12-01, 41216b3)
+- No more New button under your thumb while you play: a game in progress shows on its menu tile, and "Start a new game" is in the drop-down under it.
+
 ## 0.16 (2026-12-01, f4c9d57)
 - The board stays put when Hootie's tip opens or closes, and in Trapdoor his plan clears once an animal falls or you go your own way.
 
