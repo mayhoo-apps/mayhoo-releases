@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.103 (2026-12-01, c2bda0c)
+- Confetti on wins in every game: a big shower for a blackjack, a single number, four of a kind or a Tie.
+
 ## 0.102 (2026-12-01, 9bb67cc)
 - Settings no longer shows Mayhoo Hub's update options; the Hub keeps Casino up to date.
 - Tap the wheel to skip the Roulette spin, or the table to deal Baccarat at once.
