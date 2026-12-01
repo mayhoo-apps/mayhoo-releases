@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.56 (2026-12-01, e4e2e0f)
+- Tap the table to finish the auto-finish at once, or to end the win confetti.
+
 ## 0.55 (2026-12-01, a495893)
 - 🔊 A softer, shorter win chime.
 
