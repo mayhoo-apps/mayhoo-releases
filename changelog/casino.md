@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.102 (2026-12-01, 9bb67cc)
+- Settings no longer shows Mayhoo Hub's update options; the Hub keeps Casino up to date.
+- Tap the wheel to skip the Roulette spin, or the table to deal Baccarat at once.
+
 ## 0.101 (2026-12-01, a495893)
 - 🔊 A softer, shorter win chime.
 
