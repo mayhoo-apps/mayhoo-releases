@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.92 (2026-12-01, cbab7b8)
+- The back arrow on How to play and Settings sits on a small dark circle, so headings no longer run into it as you scroll.
+
 ## 0.91 (2026-12-01, b7dcad3)
 - Escape the Lot: the red car now drives all the way out instead of popping back into the gap.
 
