@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.87 (2026-12-01, 4d3c163)
+- Small improvements and fixes.
+
 ## 0.86 (2026-12-01, 50a675d)
 - Arcade's description lists its nine games.
 
