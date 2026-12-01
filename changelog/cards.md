@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.117 (2026-12-01, 19a36ad)
+- 🎨 Cribbage gets a hand-carved wooden board: your lane runs right beside theirs, stained red and blue, with carved wooden pegs.
+
 ## 0.116 (2026-12-01, 7ad3809)
 - Small improvements and fixes.
 
