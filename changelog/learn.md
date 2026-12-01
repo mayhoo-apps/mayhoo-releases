@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.43 (2026-12-01, 0b49011)
+- Balance now tells you the goal at the start of every puzzle.
+- Settings shows when your next practice reminder will come.
+- ✨ Balance opens with picture cards that show how to play, one tip at a time.
+
 ## 0.42 (2026-11-30, 493478a)
 - Small improvements and fixes.
 
