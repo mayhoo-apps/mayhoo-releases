@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.31 (2026-12-01, a495893)
+- 🔊 A softer, shorter win chime.
+
 ## 0.30 (2026-11-30, afd7588)
 - Version bumps so every tip-jar app's Play build drops fragment 1.1.0 (9544d6cd)
 - Sort 0.45: Parking road holds 12 cars (6 pairs) and a tap may fill it right up
