@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.25 (2026-12-02, 4c58b04)
+- ✨ Apologies: picture cards explain the game the first time you play, and the rules now start with the goal: all four pawns home to your birdhouse.
+- A swipe in from the screen edge asks before leaving a game, so a stray swipe doesn't end it.
+- Apologies: small wording fix when a Hoot! card has no move.
+
 ## 0.24 (2026-12-02, 6fd136e)
 - ✨ Apologies: when your pawn's moves are all in one corner, the board zooms in on them, then zooms back out after you move.
 - Apologies: the squares your pawn can move to light up gold, instead of a small dot.
