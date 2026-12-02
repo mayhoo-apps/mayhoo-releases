@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.90 (2026-12-02, 83849d0)
+- Apps that aren't on Google Play for you yet say Soon instead of opening an empty Play page.
+
 ## 0.89 (2026-12-02, 87e98c6)
 - 🎉 Mayhoo Words is here: Fourfold, Honeycomb, Hunch and Word Search.
 
