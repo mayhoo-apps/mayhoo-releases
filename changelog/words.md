@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.9 (2026-12-02, 21e55fb)
+- 🎨 How to play opens with picture cards: tap one to see it big. Every game has a few more How it works cards.
+
 ## 0.8 (2026-12-02, 93f06b9)
 - Play again: replay any finished puzzle. Your first result and streak stay as they were.
 
