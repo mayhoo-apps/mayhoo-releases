@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.57 (2026-12-02, 24b0dee)
+- 🎨 Parking sort: new car colors that are easier to tell apart (white and sky blue replace pink and aqua).
+
 ## 0.56 (2026-12-01, c6de843)
 - Parking sort: a garage with a "?" car in it can't close until you've brought that car to the front.
 - Car Pool: the cars lose the hood arrow; the headlights show which way they face.
