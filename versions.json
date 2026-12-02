@@ -2,6 +2,17 @@
  {
   "assets": [
    {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261202-2155-puzzles-v0.96/mayhoo-puzzles-0.96.apk",
+    "name": "mayhoo-puzzles-0.96.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261202-2155-puzzles-v0.96"
+ },
+ {
+  "assets": [
+   {
     "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261202-2146-duel-v0.39/mayhoo-duel-0.39.apk",
     "name": "mayhoo-duel-0.39.apk"
    }
@@ -438,17 +449,6 @@
   "draft": false,
   "prerelease": false,
   "tag_name": "20261201-2037-hub-v0.88"
- },
- {
-  "assets": [
-   {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261201-2003-puzzles-v0.93/mayhoo-puzzles-0.93.apk",
-    "name": "mayhoo-puzzles-0.93.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261201-2003-puzzles-v0.93"
  },
  {
   "assets": [
