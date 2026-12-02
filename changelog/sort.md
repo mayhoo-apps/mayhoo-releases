@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.67 (2026-12-02, c63bc00)
+- Car Pool: a vehicle that pulls out beside the pickup bays drives straight to its bay instead of going round the lot first.
+- Car Pool: back to seat dots on the roof that fill in as people climb on.
+- Parking sort: timed gates are a striped barrier arm on the driveway that swings up and down, with a countdown clock beside it.
+
 ## 0.64 (2026-12-02, 321481f)
 - Parking sort: in the zigzag towns, the middle row of garages takes turns facing the road above and the road below, with room for one more.
 - ✨ Parking sort: timed gates from level 30. A garage with a clock opens for a few seconds, then shuts for a few.
