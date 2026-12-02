@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.60 (2026-12-02, 54334a4)
+- New deal in the middle of a game now asks first, so a stray tap won't throw away your game.
+
 ## 0.59 (2026-12-02, 142debf)
 - ✨ How it works cards now have pictures, and they teach as you go: the first game shows just what you need to start, and each new rule appears the first time it comes up.
 
