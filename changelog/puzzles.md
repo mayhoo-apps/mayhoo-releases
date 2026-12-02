@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.94 (2026-12-02, 3ecc80b)
+- 🔊 Gridlock and Escape the Lot: a car that can't move gives a soft honk along with the bump.
+
 ## 0.93 (2026-12-01, 2072551)
 - Gridlock: grandma walks forward now, not backward, and the white patch under her feet is gone.
 
