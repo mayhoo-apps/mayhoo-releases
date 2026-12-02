@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.8 (2026-12-02, 93f06b9)
+- Play again: replay any finished puzzle. Your first result and streak stay as they were.
+
 ## 0.7 (2026-12-02, 52a80b4)
 - A swipe from the screen edge now asks "Leave the game?" instead of closing the game.
 - Stuck on an older day? Leave it: each day keeps its own progress, Older puzzle moves on to the next day, and the menu offers Continue for the one you left.
