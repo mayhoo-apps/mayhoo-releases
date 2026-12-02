@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.71 (2026-12-02, cc75891)
+- Parking sort: a thinner edge on the blue and black cars.
+- 🎨 Parking sort: black cars (with a light edge) join from level 60, and silver and white are never in the same level, since they look alike.
+
 ## 0.69 (2026-12-02, f21160a)
 - 🎨 Parking sort: six new car styles (sedan, pickup, SUV, sports car, beetle, van), mixed differently on every level, and blue cars get a light edge so they stand out.
 
