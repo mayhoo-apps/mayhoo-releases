@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.92 (2026-12-02, ececae2)
+- ⇅ Arrange is now right under your apps on the main page (it left Settings).
+- New starting order: Kids, Learn and Words first, Casino last.
+
 ## 0.91 (2026-12-02, de9ef7a)
 - Press and hold the owl at the top to update Mayhoo Hub itself right away.
 - ✨ Put your apps in your own order: Settings › Your apps › Arrange your apps.
