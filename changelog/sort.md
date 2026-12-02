@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.62 (2026-12-02, f9007df)
+- Car Pool: the riders on the roofs are bigger and stand upright, so you can see who got on.
+- 🎨 Parking sort: five more car colors for the big levels (tan, lime and brown from level 25, then lavender and silver from 50), up to 14 garages.
+
 ## 0.60 (2026-12-02, 8bc76d1)
 - ✨ "How it works" cards in every Sort game: a short card shows each new rule (like Parking sort's locked and P garages) the first time you reach it.
 
