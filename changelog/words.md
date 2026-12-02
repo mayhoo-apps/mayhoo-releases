@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.5 (2026-12-02, b8a486f)
+- 🎉 New game: Wordwright. Build crossing words from your letter tiles against Hootie, or pass the phone and play a friend.
+- Rude words get a gentle "not a nice word" instead of counting.
+
 ## 0.4 (2026-12-02, 6f4d364)
 - ✨ New "Older puzzle" button: step back through the days you haven't played yet.
 
