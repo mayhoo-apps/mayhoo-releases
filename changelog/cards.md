@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.126 (2026-12-02, 4c58b04)
+- ✨ How it works cards: the first time you open each game, a few short cards explain how it plays (Settings can show them again).
+- A swipe from the edge of the screen during a game no longer closes it by accident.
+
 ## 0.124 (2026-12-02, 3b3dc77)
 - ✨ A move history above the message line in every game: the last three moves, newest at the bottom.
 
