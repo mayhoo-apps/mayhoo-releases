@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.127 (2026-12-02, 3d8fb78)
+- 🎨 How it works cards now have pictures, and each one comes up when it first matters (your first bid, your first lead, the first show) instead of all at once.
+
 ## 0.126 (2026-12-02, 4c58b04)
 - ✨ How it works cards: the first time you open each game, a few short cards explain how it plays (Settings can show them again).
 - A swipe from the edge of the screen during a game no longer closes it by accident.
