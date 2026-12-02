@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.59 (2026-12-02, 76417e5)
+- 🎨 Car Pool: more kinds of vehicles: golf carts, bubble cars, jeeps, minivans, convertibles, limos, campers, fire trucks and box trucks.
+
 ## 0.58 (2026-12-02, 113ce08)
 - ✨ Car Pool is rebuilt: a jumbled pile of cars, buses and trucks at every angle, riders sitting on the roofs, and more pickup bays opening as you go (after 20, 50 and 90 people).
 
