@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.89 (2026-12-02, 87e98c6)
+- 🎉 Mayhoo Words is here: Fourfold, Honeycomb, Hunch and Word Search.
+
 ## 0.88 (2026-12-01, d8b2b29)
 - Mayhoo Board now lists its new game, Apologies.
 
