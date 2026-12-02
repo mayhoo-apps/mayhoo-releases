@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.22 (2026-12-02, 97e5595)
+- 🎨 Apologies: a new hand-painted garden board with winding stone paths to each birdhouse, little carved owl pawns, and hand-lettered names and counts.
+- 🎨 Apologies: new card designs, with leafy parchment cards, carved numbers, and an owl on the Hoot! card.
+
 ## 0.21 (2026-12-01, 60151b9)
 - Apologies: pawns waiting in a nest stand around the player's face, and every nest and Home has four spots, so you can count them.
 
