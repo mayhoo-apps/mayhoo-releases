@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.50 (2026-12-02, 769a972)
+- ✨ Math Facts, Maps and Pin Drop now have How it works cards. Each one shows the first time it matters.
+
 ## 0.49 (2026-12-02, 4c58b04)
 - A swipe from the screen edge now asks before leaving a game, so a stray swipe won't end your practice.
 
