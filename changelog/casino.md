@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.104 (2026-12-02, 641e25b)
+- ✨ Each game opens with short "how it works" cards the first time you play it.
+- ✨ Blackjack, Baccarat and Craps show your last few rounds above the message, newest at the bottom.
+
 ## 0.103 (2026-12-01, c2bda0c)
 - Confetti on wins in every game: a big shower for a blackjack, a single number, four of a kind or a Tie.
 
