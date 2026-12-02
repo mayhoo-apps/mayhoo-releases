@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.129 (2026-12-02, 3bcb6d7)
+- Clearer How it works cards for Spades (what a bag is), Pinochle (every meld and its points), Euchre (who picks up the card, which card wins, scoring) and Cribbage (points in the play and in the show), with a pointer to the full rules.
+- Euchre: Hootie treats touching cards (like the 9 and 10 of a suit) as one choice.
+- Euchre: a trump counter under the tricks shows the seven trumps (9, 10, Q, K, A, left and right bower) and grays out each one once it's played.
+
 ## 0.127 (2026-12-02, 3d8fb78)
 - 🎨 How it works cards now have pictures, and each one comes up when it first matters (your first bid, your first lead, the first show) instead of all at once.
 
