@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.45 (2026-12-02, 55d7217)
+- How to play: tap any step to see its picture card again, and Hoots reads it to you. Each card has a short title now.
+
 ## 0.44 (2026-12-02, f90a5f9)
 - ✨ The first time you play a game, picture cards show how it works, and Hoots reads each one out loud.
 
