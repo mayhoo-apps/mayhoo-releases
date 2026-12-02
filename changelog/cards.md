@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.130 (2026-12-02, 98abe4d)
+- Starting a new game from the menu while one is in progress asks first (Keep playing is the safe choice).
+
 ## 0.129 (2026-12-02, 3bcb6d7)
 - Clearer How it works cards for Spades (what a bag is), Pinochle (every meld and its points), Euchre (who picks up the card, which card wins, scoring) and Cribbage (points in the play and in the show), with a pointer to the full rules.
 - Euchre: Hootie treats touching cards (like the 9 and 10 of a suit) as one choice.
