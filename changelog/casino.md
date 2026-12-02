@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.106 (2026-12-02, 4c58b04)
+- A swipe from the screen edge asks before leaving the table, so a stray swipe won't end your game.
+
 ## 0.105 (2026-12-02, 8c19350)
 - The Craps table fits shorter screens, so the pass line always shows in full.
 - The message under the history now says what to do next instead of repeating the last round.
