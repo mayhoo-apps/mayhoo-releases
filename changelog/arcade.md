@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.20 (2026-12-02, b0eae1e)
+- ✨ How it works cards in every game: a picture of how to steer, then a card for each new thing (stairs, giants, bombs and more) when your levels first bring it in.
+
 ## 0.19 (2026-12-01, c1b4867)
 - 🎉 New game: Hoot Maze. Steer Hoot round a hedge maze eating seeds while cats prowl, and chase them with a golden acorn.
 - 🎉 New game: Spiral Drop. Turn the tower so the bouncing ball drops through the gaps, and set it on fire to smash through.
