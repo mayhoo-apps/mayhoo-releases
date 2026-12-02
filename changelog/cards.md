@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.124 (2026-12-02, 3b3dc77)
+- ✨ A move history above the message line in every game: the last three moves, newest at the bottom.
+
 ## 0.123 (2026-12-01, d49d05b)
 - Cribbage: the last card of the play and its points show before the count of the hands.
 
