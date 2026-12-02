@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.4 (2026-12-02, 6f4d364)
+- ✨ New "Older puzzle" button: step back through the days you haven't played yet.
+
 ## 0.3 (2026-12-02, 65789e2)
 - A daily puzzle for every day of the year in all four games, and an easier-to-read Skip on the How it works cards.
 
