@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.108 (2026-12-02, f9fd493)
+- How to play shows every How it works card as a picture tile; tap one to see it again.
+
 ## 0.107 (2026-12-02, 1fbc3de)
 - 🎨 How it works cards now have pictures, and each one shows the first time it matters instead of all at once.
 
