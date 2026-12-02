@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.48 (2026-12-02, 87e98c6)
+- Updates itself through Google Play, like the other Mayhoo games.
+
 ## 0.47 (2026-12-02, 76417e5)
 - ✨ How it works cards for Balance and Math Solitaire now show for everyone who hasn't seen them, one idea per card, with Back, Next and Skip. Settings has "Show tips again".
 
