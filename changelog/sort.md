@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.69 (2026-12-02, f21160a)
+- 🎨 Parking sort: six new car styles (sedan, pickup, SUV, sports car, beetle, van), mixed differently on every level, and blue cars get a light edge so they stand out.
+
 ## 0.68 (2026-12-02, 8163255)
 - Car Pool: only the bays a level can unlock are shown, and the rules no longer give the exact counts.
 
