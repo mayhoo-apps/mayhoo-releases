@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.64 (2026-12-02, 321481f)
+- Parking sort: in the zigzag towns, the middle row of garages takes turns facing the road above and the road below, with room for one more.
+- ✨ Parking sort: timed gates from level 30. A garage with a clock opens for a few seconds, then shuts for a few.
+
 ## 0.62 (2026-12-02, f9007df)
 - Car Pool: the riders on the roofs are bigger and stand upright, so you can see who got on.
 - 🎨 Parking sort: five more car colors for the big levels (tan, lime and brown from level 25, then lavender and silver from 50), up to 14 garages.
