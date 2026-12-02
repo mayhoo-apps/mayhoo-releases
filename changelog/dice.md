@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.43 (2026-12-02, 4c58b04)
+- ✨ Each game opens with a few short How it works cards the first time you play.
+- A swipe from the screen edge asks before leaving a game instead of quitting it.
+
 ## 0.40 (2026-12-02, fb3525e)
 - ✨ Farkle, Pig, Threes and Left Right Hoot show the last few turns above the message line.
 - Hootzee: the TOTAL bar fits longer names.
