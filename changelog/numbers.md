@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.34 (2026-12-02, 76416f3)
+- How to play shows each game's How it works cards as pictures you can tap to see again.
+
 ## 0.33 (2026-12-02, 4c58b04)
 - ✨ New "How it works" cards explain each game the first time you play it.
 - A swipe from the screen's edge asks before leaving a puzzle in progress.
