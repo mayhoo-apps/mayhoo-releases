@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.47 (2026-12-02, 76417e5)
+- ✨ How it works cards for Balance and Math Solitaire now show for everyone who hasn't seen them, one idea per card, with Back, Next and Skip. Settings has "Show tips again".
+
 ## 0.46 (2026-12-01, b967ad8)
 - Improvements to Math Solitaire: stacked problems show their answer, and an answer card can go on top of its own stack.
 
