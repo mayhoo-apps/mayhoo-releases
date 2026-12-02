@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.21 (2026-12-02, 0b52a0c)
+- How to play now shows every game's How it works cards as pictures. Tap one to see it again.
+
 ## 0.20 (2026-12-02, b0eae1e)
 - ✨ How it works cards in every game: a picture of how to steer, then a card for each new thing (stairs, giants, bombs and more) when your levels first bring it in.
 
