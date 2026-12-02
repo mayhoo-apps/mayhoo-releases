@@ -2,6 +2,14 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.24 (2026-12-02, 6fd136e)
+- ✨ Apologies: when your pawn's moves are all in one corner, the board zooms in on them, then zooms back out after you move.
+- Apologies: the squares your pawn can move to light up gold, instead of a small dot.
+- Apologies: when only one pawn can move (or only your nest), it's picked for you and its moves are shown.
+- ✨ Checkers, Chess and Trapdoor: the last three moves show above the message too, in plain words ("You moved your rabbit to e6", "Hank took your queen").
+- Apologies: the turn message says which card you drew and what it lets you do, then what to tap.
+- Easier to hit the small buttons at the top (Undo, ?): each has a bigger tap area, and a near miss no longer opens How to play.
+
 ## 0.23 (2026-12-02, a9d361b)
 - ✨ Apologies: pinch the board to zoom in, drag to look around, and pinch back out to see it all.
 - Apologies: with an 11 you can't move forward, you can skip the swap instead of being forced into it.
