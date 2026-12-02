@@ -1,0 +1,7 @@
+# Mayhoo Words release notes
+
+Newest first. The app shows the notes for every version newer than the one you have.
+
+## 0.1 (2026-12-02, 31051d9)
+- 🎉 Mayhoo Words is here: Fourfold (find four groups of four), Honeycomb (make words from seven letters), Hunch (find the five-letter word in six tries) and Word Search (themed words, with a hidden phrase in the leftover letters), each with a daily puzzle and numbered ones.
+
