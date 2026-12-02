@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.27 (2026-12-02, 086ed28)
+- ✨ Checkers, Chess and Trapdoor: picture cards teach as you go. The first play shows just what you need to start, and each new idea (jumps, kings, check, castling, push and pull, trapdoors...) gets its card the first time it comes up.
+
 ## 0.26 (2026-12-02, 93f06b9)
 - Apologies: Pass, Skip the swap and New game sit inside the message box, right under what to do.
 - Apologies: small wording fixes for the Hoot! card in the move history.
