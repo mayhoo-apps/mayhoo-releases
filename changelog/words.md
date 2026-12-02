@@ -2,6 +2,13 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.7 (2026-12-02, 52a80b4)
+- A swipe from the screen edge now asks "Leave the game?" instead of closing the game.
+- Stuck on an older day? Leave it: each day keeps its own progress, Older puzzle moves on to the next day, and the menu offers Continue for the one you left.
+- Word Search: the broom up top starts a puzzle over.
+- After today's puzzle: "A new puzzle comes tomorrow!"
+- Puzzles from an earlier year show the year, like "Dec 1, 2026".
+
 ## 0.6 (2026-12-02, 64d9fb2)
 - Word Search: an older day no longer opens with the hidden phrase already showing.
 - Wordwright: Hootie's hint tiles show in gray so you can tell them from your own.
