@@ -2,6 +2,13 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.23 (2026-12-02, a9d361b)
+- ✨ Apologies: pinch the board to zoom in, drag to look around, and pinch back out to see it all.
+- Apologies: with an 11 you can't move forward, you can skip the swap instead of being forced into it.
+- ✨ Apologies: the last three moves show above the message, newest in white at the bottom and older ones fading to gray as they move up.
+- ✨ Apologies: Undo moved up next to the ?, so it's not the big button at the bottom.
+- ✨ Apologies: your turn is easier to spot. The message strip turns gold, a soft tick plays, and it tells you what to tap.
+
 ## 0.22 (2026-12-02, 97e5595)
 - 🎨 Apologies: a new hand-painted garden board with winding stone paths to each birdhouse, little carved owl pawns, and hand-lettered names and counts.
 - 🎨 Apologies: new card designs, with leafy parchment cards, carved numbers, and an owl on the Hoot! card.
