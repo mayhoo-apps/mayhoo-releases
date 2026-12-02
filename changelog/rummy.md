@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.150 (2026-12-02, 5ca70e6)
+- ✨ How it works cards in all five games: short picture cards that explain each rule the first time it comes up. The Quick rules come from the same cards.
+
 ## 0.149 (2026-12-02, 4c58b04)
 - A stray swipe from the screen edge now asks before leaving the game.
 
