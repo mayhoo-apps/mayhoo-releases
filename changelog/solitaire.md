@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.59 (2026-12-02, 142debf)
+- ✨ How it works cards now have pictures, and they teach as you go: the first game shows just what you need to start, and each new rule appears the first time it comes up.
+
 ## 0.58 (2026-12-02, 4c58b04)
 - New: short How it works cards the first time you play each game. How to play lists them, and Settings can show them again.
 - A swipe from the screen edge now asks before leaving a game, so a stray swipe won't end it.
