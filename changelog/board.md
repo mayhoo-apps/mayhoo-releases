@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.26 (2026-12-02, 93f06b9)
+- Apologies: Pass, Skip the swap and New game sit inside the message box, right under what to do.
+- Apologies: small wording fixes for the Hoot! card in the move history.
+
 ## 0.25 (2026-12-02, 4c58b04)
 - ✨ Apologies: picture cards explain the game the first time you play, and the rules now start with the goal: all four pawns home to your birdhouse.
 - A swipe in from the screen edge asks before leaving a game, so a stray swipe doesn't end it.
