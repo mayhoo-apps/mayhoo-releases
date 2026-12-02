@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.96 (2026-12-02, 7652742)
+- ✨ How it works cards: every Puzzles game shows a few short picture cards the first time you play it, and a new card when a bigger board brings in something new (cones, grandma, locks). They're also the quick rules under How to play.
+
 ## 0.95 (2026-12-02, baefd4b)
 - 🔊 The car horn works now: blocked cars in Gridlock and Escape the Lot really honk (the horn sound was silent before).
 - The Start over broom and the "?" at the top are easier to tap, and only the game name and "?" open How to play.
