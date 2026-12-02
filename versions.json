@@ -2,6 +2,17 @@
  {
   "assets": [
    {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261202-0150-sort-v0.62/mayhoo-sort-0.62.apk",
+    "name": "mayhoo-sort-0.62.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261202-0150-sort-v0.62"
+ },
+ {
+  "assets": [
+   {
     "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261202-0142-puzzles-v0.94/mayhoo-puzzles-0.94.apk",
     "name": "mayhoo-puzzles-0.94.apk"
    }
@@ -42,17 +53,6 @@
   "draft": false,
   "prerelease": false,
   "tag_name": "20261202-0124-sort-v0.59"
- },
- {
-  "assets": [
-   {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261202-0116-sort-v0.58/mayhoo-sort-0.58.apk",
-    "name": "mayhoo-sort-0.58.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261202-0116-sort-v0.58"
  },
  {
   "assets": [
