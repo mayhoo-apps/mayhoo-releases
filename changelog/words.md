@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.6 (2026-12-02, 64d9fb2)
+- Word Search: an older day no longer opens with the hidden phrase already showing.
+- Wordwright: Hootie's hint tiles show in gray so you can tell them from your own.
+
 ## 0.5 (2026-12-02, b8a486f)
 - 🎉 New game: Wordwright. Build crossing words from your letter tiles against Hootie, or pass the phone and play a friend.
 - Rude words get a gentle "not a nice word" instead of counting.
