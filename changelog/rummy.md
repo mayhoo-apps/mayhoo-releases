@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.149 (2026-12-02, 4c58b04)
+- A stray swipe from the screen edge now asks before leaving the game.
+
 ## 0.148 (2026-12-02, a96e983)
 - Hand and Foot: jacks, queens and kings show their suit again.
 
