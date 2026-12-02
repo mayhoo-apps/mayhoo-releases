@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.51 (2026-12-02, a49912c)
+- ✨ How to play shows every How it works card as a picture you can tap to see again. Balance's level cards have their own titles and pictures.
+- Maps and Pin Drop zoom with a mouse wheel or touchpad on Chromebooks.
+
 ## 0.50 (2026-12-02, 769a972)
 - ✨ Math Facts, Maps and Pin Drop now have How it works cards. Each one shows the first time it matters.
 
