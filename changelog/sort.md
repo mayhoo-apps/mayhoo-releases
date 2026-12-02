@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.68 (2026-12-02, 8163255)
+- Car Pool: only the bays a level can unlock are shown, and the rules no longer give the exact counts.
+
 ## 0.67 (2026-12-02, c63bc00)
 - Car Pool: a vehicle that pulls out beside the pickup bays drives straight to its bay instead of going round the lot first.
 - Car Pool: back to seat dots on the roof that fill in as people climb on.
