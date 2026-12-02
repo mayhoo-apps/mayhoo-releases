@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.46 (2026-12-02, ca5a66e)
+- Tapping a player's picture opens that player's card (after a new game it could open someone from the last game).
+- 🎨 How it works cards have pictures, and each one appears the first time it matters instead of all at once.
+
 ## 0.44 (2026-12-02, 9271ec6)
 - Dice waiting to be rolled are ivory with a soft "?" instead of gray blanks.
 
