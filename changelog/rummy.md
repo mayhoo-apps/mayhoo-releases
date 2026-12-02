@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.152 (2026-12-02, 4939b09)
+- Starting a new game while one is going now asks first, with Keep playing as the safe choice.
+- How to play shows each game's How it works cards as pictures you can tap to see again.
+
 ## 0.150 (2026-12-02, 5ca70e6)
 - ✨ How it works cards in all five games: short picture cards that explain each rule the first time it comes up. The Quick rules come from the same cards.
 
