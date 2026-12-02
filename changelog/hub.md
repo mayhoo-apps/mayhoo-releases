@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.91 (2026-12-02, de9ef7a)
+- Press and hold the owl at the top to update Mayhoo Hub itself right away.
+- ✨ Put your apps in your own order: Settings › Your apps › Arrange your apps.
+- On tablets and Chromebooks the app tiles fit the width instead of growing huge.
+
 ## 0.90 (2026-12-02, 83849d0)
 - Apps that aren't on Google Play for you yet say Soon instead of opening an empty Play page.
 
