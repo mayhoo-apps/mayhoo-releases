@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.147 (2026-12-02, dff0846)
+- Rummy 500: your opponent goes by name in the scores, and the move history says "with two jokers" instead of showing stars.
+
 ## 0.146 (2026-12-02, 6d707cf)
 - ✨ A short history of the last few moves above the message line, in every game.
 
