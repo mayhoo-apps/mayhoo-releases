@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.39 (2026-12-02, 7cfcd03)
+- ✨ Every game now has How it works cards with pictures: the first shows how to play, and the others appear the first time they matter (a tie, a pair, a bust, the wind...).
+
 ## 0.38 (2026-12-01, d846054)
 - Small improvements and fixes.
 
