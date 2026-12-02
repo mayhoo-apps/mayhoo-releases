@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.33 (2026-12-02, 696e00d)
+- 🎨 How it works cards now have pictures, and each one shows up when its rule first comes up instead of all at the start.
+
 ## 0.32 (2026-12-02, 4c58b04)
 - ✨ New "How it works" cards walk you through each game the first time you play it.
 - Swiping in from the screen edge now asks before leaving a game, so a stray swipe won't end it.
