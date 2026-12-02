@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.28 (2026-12-02, b699eba)
+- How to play shows every picture card as a tile: tap one to see it again.
+
 ## 0.27 (2026-12-02, 086ed28)
 - ✨ Checkers, Chess and Trapdoor: picture cards teach as you go. The first play shows just what you need to start, and each new idea (jumps, kings, check, castling, push and pull, trapdoors...) gets its card the first time it comes up.
 
