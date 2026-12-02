@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.33 (2026-12-02, 4c58b04)
+- ✨ New "How it works" cards explain each game the first time you play it.
+- A swipe from the screen's edge asks before leaving a puzzle in progress.
+
 ## 0.31 (2026-12-01, a495893)
 - 🔊 A softer, shorter win chime.
 
