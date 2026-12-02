@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.58 (2026-12-02, 4c58b04)
+- New: short How it works cards the first time you play each game. How to play lists them, and Settings can show them again.
+- A swipe from the screen edge now asks before leaving a game, so a stray swipe won't end it.
+
 ## 0.56 (2026-12-01, e4e2e0f)
 - Tap the table to finish the auto-finish at once, or to end the win confetti.
 
