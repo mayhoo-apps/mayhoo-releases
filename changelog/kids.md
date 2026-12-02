@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.42 (2026-12-02, 87e98c6)
+- Updates itself through Google Play, like the other Mayhoo games.
+
 ## 0.41 (2026-11-30, 36e0438)
 - Crayon back arrow top left on Settings and How to play (Kid.backButton)
 
