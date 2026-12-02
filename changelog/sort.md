@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.60 (2026-12-02, 8bc76d1)
+- ✨ "How it works" cards in every Sort game: a short card shows each new rule (like Parking sort's locked and P garages) the first time you reach it.
+
 ## 0.59 (2026-12-02, 76417e5)
 - 🎨 Car Pool: more kinds of vehicles: golf carts, bubble cars, jeeps, minivans, convertibles, limos, campers, fire trucks and box trucks.
 
