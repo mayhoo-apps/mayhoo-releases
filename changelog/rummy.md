@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.148 (2026-12-02, a96e983)
+- Hand and Foot: jacks, queens and kings show their suit again.
+
 ## 0.147 (2026-12-02, dff0846)
 - Rummy 500: your opponent goes by name in the scores, and the move history says "with two jokers" instead of showing stars.
 
