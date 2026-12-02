@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.107 (2026-12-02, 1fbc3de)
+- 🎨 How it works cards now have pictures, and each one shows the first time it matters instead of all at once.
+
 ## 0.106 (2026-12-02, 4c58b04)
 - A swipe from the screen edge asks before leaving the table, so a stray swipe won't end your game.
 
