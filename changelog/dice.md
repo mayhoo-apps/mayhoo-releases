@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.44 (2026-12-02, 9271ec6)
+- Dice waiting to be rolled are ivory with a soft "?" instead of gray blanks.
+
 ## 0.43 (2026-12-02, 4c58b04)
 - ✨ Each game opens with a few short How it works cards the first time you play.
 - A swipe from the screen edge asks before leaving a game instead of quitting it.
