@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.95 (2026-12-02, baefd4b)
+- 🔊 The car horn works now: blocked cars in Gridlock and Escape the Lot really honk (the horn sound was silent before).
+- The Start over broom and the "?" at the top are easier to tap, and only the game name and "?" open How to play.
+
 ## 0.94 (2026-12-02, 3ecc80b)
 - 🔊 Gridlock and Escape the Lot: a car that can't move gives a soft honk along with the bump.
 
