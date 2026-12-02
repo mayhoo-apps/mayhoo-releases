@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.58 (2026-12-02, 113ce08)
+- ✨ Car Pool is rebuilt: a jumbled pile of cars, buses and trucks at every angle, riders sitting on the roofs, and more pickup bays opening as you go (after 20, 50 and 90 people).
+
 ## 0.57 (2026-12-02, 24b0dee)
 - 🎨 Parking sort: new car colors that are easier to tell apart (white and sky blue replace pink and aqua).
 
