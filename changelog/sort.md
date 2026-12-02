@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.75 (2026-12-02, cf39624)
+- 🎨 Car Pool: new chunkier vehicles that fill their spaces (bigger two-seaters, fuller buses and trucks), and the same easy-to-tell car colors as Parking sort.
+
 ## 0.74 (2026-12-02, 3db4486)
 - Picture Snap: a swipe from the screen edge asks before leaving, and every picture keeps its own progress, so starting another one never loses a puzzle.
 - 🔊 Car Pool: a louder horn when a car is blocked, and a burst of honks when the bays jam.
