@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.43 (2026-12-02, 4c58b04)
+- A swipe from the edge of the screen no longer closes a game. Hoots asks "Keep playing?" with a big green button.
+
 ## 0.42 (2026-12-02, 87e98c6)
 - Updates itself through Google Play, like the other Mayhoo games.
 
