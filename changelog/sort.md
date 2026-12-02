@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.74 (2026-12-02, 3db4486)
+- Picture Snap: a swipe from the screen edge asks before leaving, and every picture keeps its own progress, so starting another one never loses a puzzle.
+- 🔊 Car Pool: a louder horn when a car is blocked, and a burst of honks when the bays jam.
+
 ## 0.72 (2026-12-02, baefd4b)
 - 🔊 Car Pool and Parking sort: the car horns really honk now.
 - The ? button at the top is easier to tap.
