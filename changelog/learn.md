@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.49 (2026-12-02, 4c58b04)
+- A swipe from the screen edge now asks before leaving a game, so a stray swipe won't end your practice.
+
 ## 0.48 (2026-12-02, 87e98c6)
 - Updates itself through Google Play, like the other Mayhoo games.
 
