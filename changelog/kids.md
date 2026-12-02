@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.44 (2026-12-02, f90a5f9)
+- ✨ The first time you play a game, picture cards show how it works, and Hoots reads each one out loud.
+
 ## 0.43 (2026-12-02, 4c58b04)
 - A swipe from the edge of the screen no longer closes a game. Hoots asks "Keep playing?" with a big green button.
 
