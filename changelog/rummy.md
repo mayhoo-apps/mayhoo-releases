@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.146 (2026-12-02, 6d707cf)
+- ✨ A short history of the last few moves above the message line, in every game.
+
 ## 0.145 (2026-12-01, fb0de1c)
 - Hand and Foot: Hootie and the computer players put down more books first and save closing piles with 2s for later.
 
