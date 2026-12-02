@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.72 (2026-12-02, baefd4b)
+- 🔊 Car Pool and Parking sort: the car horns really honk now.
+- The ? button at the top is easier to tap.
+
 ## 0.71 (2026-12-02, cc75891)
 - Parking sort: a thinner edge on the blue and black cars.
 - 🎨 Parking sort: black cars (with a light edge) join from level 60, and silver and white are never in the same level, since they look alike.
