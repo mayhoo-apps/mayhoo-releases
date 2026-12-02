@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.105 (2026-12-02, 8c19350)
+- The Craps table fits shorter screens, so the pass line always shows in full.
+- The message under the history now says what to do next instead of repeating the last round.
+
 ## 0.104 (2026-12-02, 641e25b)
 - ✨ Each game opens with short "how it works" cards the first time you play it.
 - ✨ Blackjack, Baccarat and Craps show your last few rounds above the message, newest at the bottom.
