@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.95 (2026-12-03, 0927760)
+- ⇅ Arrange right on the main page: tap it, your apps wiggle, drag them where you want, then Done.
+
 ## 0.94 (2026-12-03, 9ebe006)
 - Small improvements and fixes.
 
