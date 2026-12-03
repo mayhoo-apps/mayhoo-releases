@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.154 (2026-12-03, 512caab)
+- Clearer rules cards: in Oklahoma Gin a spade upcard doubles the hand's points (not the knock limit), and after a knock the other player lays down their own melds before laying off. In Phase Rummy, a phase you didn't lay down is played again next round.
+
 ## 0.153 (2026-12-03, 97e17c2)
 - Keep playing on the "Start a new game?" question takes you back into your game.
 
