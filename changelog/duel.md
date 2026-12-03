@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.41 (2026-12-03, 9ebe006)
+- Clearer How it works cards: Table Tennis explains serving and how points are won, Darts shows what each ring scores, Archery mentions the shaking arms, and Sumo Push points out the time bar (now thicker).
+
 ## 0.40 (2026-12-02, 0dad9c0)
 - Snakes and Sumo Push now wait while a How it works card is up.
 
