@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.105 (2026-12-03, 7fdf893)
+- Tapping a puzzle's info line copies a link now: a friend taps it and the same puzzle opens in Mayhoo Puzzles. If they're partway through one of that game, it asks before replacing it.
+
 ## 0.104 (2026-12-03, 4e0982c)
 - Tapping a puzzle's info line copies a link now: a friend taps it and the same puzzle opens in Mayhoo Puzzles.
 - ⇅ Arrange your games: tap Arrange under the menu, the tiles wiggle, drag them where you want, then Done.
