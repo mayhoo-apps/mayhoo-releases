@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.156 (2026-12-03, 0927760)
+- A swipe from the screen edge no longer leaves a game in progress; once the game is over it takes you back as usual.
+- A swipe from the edge no longer leaves a game in progress; use the back arrow at the top left.
+
 ## 0.155 (2026-12-03, 9ebe006)
 - Small improvements and fixes.
 
