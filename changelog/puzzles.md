@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.103 (2026-12-03, f385681)
+- Stitchwork's pictures come in a set order for each size and thread count, so you won't get the same one twice in a row.
+
 ## 0.102 (2026-12-03, e126f5b)
 - Improvements and fixes to Stitchwork.
 
