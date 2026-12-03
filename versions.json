@@ -2,6 +2,17 @@
  {
   "assets": [
    {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261203-2052-words-v0.17/mayhoo-words-0.17.apk",
+    "name": "mayhoo-words-0.17.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261203-2052-words-v0.17"
+ },
+ {
+  "assets": [
+   {
     "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261203-2037-words-v0.16/mayhoo-words-0.16.apk",
     "name": "mayhoo-words-0.16.apk"
    }
@@ -20,17 +31,6 @@
   "draft": false,
   "prerelease": false,
   "tag_name": "20261203-2027-words-v0.15"
- },
- {
-  "assets": [
-   {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261203-2013-words-v0.14/mayhoo-words-0.14.apk",
-    "name": "mayhoo-words-0.14.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261203-2013-words-v0.14"
  },
  {
   "assets": [
