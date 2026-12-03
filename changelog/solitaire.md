@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.61 (2026-12-03, 22c037f)
+- FreeCell: clearer help on moving a run of cards (the game moves them one at a time for you).
+
 ## 0.60 (2026-12-02, 54334a4)
 - New deal in the middle of a game now asks first, so a stray tap won't throw away your game.
 
