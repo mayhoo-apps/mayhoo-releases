@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.29 (2026-12-03, b5fd00d)
+- Trapdoor: the strength-order picture card no longer clips the elephant and rabbit.
+
 ## 0.28 (2026-12-02, b699eba)
 - How to play shows every picture card as a tile: tap one to see it again.
 
