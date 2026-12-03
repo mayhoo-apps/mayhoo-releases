@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.12 (2026-12-03, 48cc99c)
+- Small improvements and fixes.
+
 ## 0.11 (2026-12-03, 7fe3524)
 - Honeycomb: swipe from letter to letter to spell, and lift to enter the word. Tapping still works.
 
