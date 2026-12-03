@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.22 (2026-12-03, 5c5806c)
+- Small improvements and fixes.
+
 ## 0.21 (2026-12-02, 0b52a0c)
 - How to play now shows every game's How it works cards as pictures. Tap one to see it again.
 
