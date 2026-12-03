@@ -2,6 +2,21 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.101 (2026-12-03, 9ebe006)
+- Tracks: A and B move around now. Each can be anywhere on the left or bottom edge, sometimes both on the same edge. A Tracks game you had going starts fresh.
+- Stitchwork's cloth is one continuous weave now, with no tile edges.
+- Stitchwork's 2, 3 and 4 thread modes now give you pictures with exactly that many colors.
+- 🎨 Stitchwork has 2-thread and 3-thread picture sets too: the button under the tile now cycles One thread, 2 threads, 3 threads and 4 threads, each with its own pictures.
+- Stitchwork looks like real cross-stitch: every stitch is a photo of real embroidery floss in its color, over a soft wash of that color. Dots turn squares into bare cloth, and when you solve it the rest of the chart turns to cloth too.
+- Stitchwork has all new pictures, drawn as pixel art at each size, with separate black-and-white pictures for One thread and four-color pictures for Full color.
+- Stitchwork's colors sit in a row of thread swatches you tap to pick, then Empty (for squares that stay bare cloth), with Undo at the right end. A few pictures that didn't read well are gone.
+- Stitchwork shows a little live preview of your stitches in the top corner as you fill the grid.
+- Stitchwork's 5×5 is a learning path: 20 levels in order, starting with One thread and moving on to 2 and 3 threads.
+- Stitchwork stitches look like real thread now: twisted floss with a little shading, and a soft wash of color under each stitch.
+- 🎨 Stitchwork Full color: switch the button under the tile to Full color and each clue gets its thread color. Different colors can touch, the same color needs a gap, and the picture comes out in its real colors.
+- Stitchwork comes in 10×10, 15×15 and a new 20×20 with much more detail (the tiny 5×5 is gone).
+- Stitchwork: Stitch and Dots buttons next to Undo (one is always on), so you can drag a row of dots as easily as stitches. The menu now says it's our take on Nonograms, and a finished picture shows what it is.
+
 ## 0.99 (2026-12-03, 0a53fa3)
 - 🎉 New game: Stitchwork. Use the row and column clues to stitch the right squares, and the finished cross-stitch is re-threaded in the hidden picture's colors. 5×5, 10×10 and 15×15.
 
