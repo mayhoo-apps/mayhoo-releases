@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.102 (2026-12-03, e126f5b)
+- Improvements and fixes to Stitchwork.
+
 ## 0.101 (2026-12-03, 9ebe006)
 - Tracks: A and B move around now. Each can be anywhere on the left or bottom edge, sometimes both on the same edge. A Tracks game you had going starts fresh.
 - Stitchwork's cloth is one continuous weave now, with no tile edges.
