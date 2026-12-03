@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.134 (2026-12-03, 9ebe006)
+- Clearer How it works cards: what meld is and how Pinochle scores, Crazy Eights points, the Hearts passing order, Spades bids and nil, and card values in Cribbage.
+- Each game's first How it works cards end with where to find the full rules and how to see the tutorial again.
+
 ## 0.132 (2026-12-03, 74204d8)
 - Euchre: when the other side called trump, Hootie no longer tells you to lead trump.
 
