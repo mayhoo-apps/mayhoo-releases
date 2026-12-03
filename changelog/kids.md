@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.48 (2026-12-03, 0927760)
+- A swipe from the edge does nothing during a game. Swipe a few times and Hoots shows you the back arrow. After the game, the swipe goes back to the games.
+- A swipe from the edge no longer leaves a game in progress; use the back arrow at the top left.
+
 ## 0.47 (2026-12-03, 5c5806c)
 - Small improvements and fixes.
 
