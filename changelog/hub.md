@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.93 (2026-12-03, 32657f0)
+- ⇅ Arrange shows your apps just as the Hub lays them out: hold one and drag it; a gold line shows where it will land.
+
 ## 0.92 (2026-12-02, ececae2)
 - ⇅ Arrange is now right under your apps on the main page (it left Settings).
 - New starting order: Kids, Learn and Words first, Casino last.
