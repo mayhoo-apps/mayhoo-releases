@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.51 (2026-12-03, 4e0982c)
+- ⇅ Arrange your games: tap Arrange under the menu, the tiles wiggle, drag them where you want, then Done.
+
 ## 0.50 (2026-12-03, 2505a0c)
 - A swipe from the edge no longer leaves a game in progress; use the back arrow at the top left.
 
