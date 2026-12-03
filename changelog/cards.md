@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.132 (2026-12-03, 74204d8)
+- Euchre: when the other side called trump, Hootie no longer tells you to lead trump.
+
 ## 0.131 (2026-12-03, 9820637)
 - Keep playing in the "New game?" question takes you straight back into your game.
 
