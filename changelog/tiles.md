@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.34 (2026-12-03, 03c7e32)
+- How to play now shows every How it works card as a picture you can tap to see again.
+- Starting a new game in the middle of one asks first.
+
 ## 0.33 (2026-12-02, 696e00d)
 - 🎨 How it works cards now have pictures, and each one shows up when its rule first comes up instead of all at the start.
 
