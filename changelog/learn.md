@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.53 (2026-12-03, 9ebe006)
+- Maps: the Canada, Mexico and Japan maps show just that country and fill the screen; Japan is turned to run top to bottom.
+- 🎉 Maps: find Canada's provinces, Mexico's states and Japan's prefectures, alongside the US states.
+- Maps sticks to countries big enough to see on the map: tiny islands and city-states like Samoa, Tonga, Monaco and Brunei are no longer asked.
+
 ## 0.52 (2026-12-03, 37a576f)
 - Balance's How it works pictures fit their tiles on the How to play page.
 
