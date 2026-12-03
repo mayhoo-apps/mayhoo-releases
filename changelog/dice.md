@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.49 (2026-12-03, 6f45455)
+- Small improvements and fixes.
+
 ## 0.48 (2026-12-02, efe2006)
 - "Keep playing" on the new-game question takes you back into your game.
 - Starting a new game while one is still going asks first.
