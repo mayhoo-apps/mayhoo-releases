@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.10 (2026-12-03, 5c5806c)
+- Small improvements and fixes.
+
 ## 0.9 (2026-12-02, 21e55fb)
 - 🎨 How to play opens with picture cards: tap one to see it big. Every game has a few more How it works cards.
 
