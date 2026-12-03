@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.110 (2026-12-03, 9ebe006)
+- Clearer How it works cards: Blackjack's Double and Split say you add a second bet, Roulette explains the 0-00 split, and Craps starts with the dice, the come-out and the point, explains one-roll bets and adds a Field card.
+
 ## 0.109 (2026-12-03, 001a966)
 - The Craps "Center bets" card shows the whole hardways row.
 
