@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.98 (2026-12-03, 6667a74)
+- Small improvements and fixes.
+
 ## 0.96 (2026-12-02, 7652742)
 - ✨ How it works cards: every Puzzles game shows a few short picture cards the first time you play it, and a new card when a bigger board brings in something new (cones, grandma, locks). They're also the quick rules under How to play.
 
