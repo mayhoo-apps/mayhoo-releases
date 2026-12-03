@@ -2,6 +2,28 @@
  {
   "assets": [
    {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261203-2255-learn-v0.57/mayhoo-learn-0.57.apk",
+    "name": "mayhoo-learn-0.57.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261203-2255-learn-v0.57"
+ },
+ {
+  "assets": [
+   {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261203-2253-puzzles-v0.105/mayhoo-puzzles-0.105.apk",
+    "name": "mayhoo-puzzles-0.105.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261203-2253-puzzles-v0.105"
+ },
+ {
+  "assets": [
+   {
     "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261203-2232-sort-v0.77/mayhoo-sort-0.77.apk",
     "name": "mayhoo-sort-0.77.apk"
    }
@@ -317,28 +339,6 @@
   "draft": false,
   "prerelease": false,
   "tag_name": "20261203-1641-puzzles-v0.103"
- },
- {
-  "assets": [
-   {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261203-1509-learn-v0.54/mayhoo-learn-0.54.apk",
-    "name": "mayhoo-learn-0.54.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261203-1509-learn-v0.54"
- },
- {
-  "assets": [
-   {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261203-1507-puzzles-v0.102/mayhoo-puzzles-0.102.apk",
-    "name": "mayhoo-puzzles-0.102.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261203-1507-puzzles-v0.102"
  },
  {
   "assets": [
