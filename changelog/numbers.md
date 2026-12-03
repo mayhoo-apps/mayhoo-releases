@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.37 (2026-12-03, 4e0982c)
+- ✨ Share your Figures result as green, gold and gray squares, without giving the equation away.
+- ⇅ Arrange your games: tap Arrange under the menu, the tiles wiggle, drag them where you want, then Done.
+- A swipe from the edge no longer leaves a game in progress; use the back arrow at the top left.
+
 ## 0.35 (2026-12-03, 9ebe006)
 - Clearer How it works cards for Sudoku and Figures.
 
