@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.47 (2026-12-03, 5c5806c)
+- Small improvements and fixes.
+
 ## 0.46 (2026-12-03, f7c86a2)
 - 🎨 Every How it works card has its own picture now, showing that step.
 
