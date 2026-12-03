@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.131 (2026-12-03, 9820637)
+- Keep playing in the "New game?" question takes you straight back into your game.
+
 ## 0.130 (2026-12-02, 98abe4d)
 - Starting a new game from the menu while one is in progress asks first (Keep playing is the safe choice).
 
