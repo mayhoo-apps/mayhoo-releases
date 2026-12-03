@@ -2,6 +2,160 @@
  {
   "assets": [
    {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261203-2232-sort-v0.77/mayhoo-sort-0.77.apk",
+    "name": "mayhoo-sort-0.77.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261203-2232-sort-v0.77"
+ },
+ {
+  "assets": [
+   {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261203-2230-words-v0.19/mayhoo-words-0.19.apk",
+    "name": "mayhoo-words-0.19.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261203-2230-words-v0.19"
+ },
+ {
+  "assets": [
+   {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261203-2228-tiles-v0.37/mayhoo-tiles-0.37.apk",
+    "name": "mayhoo-tiles-0.37.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261203-2228-tiles-v0.37"
+ },
+ {
+  "assets": [
+   {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261203-2226-solitaire-v0.64/mayhoo-solitaire-0.64.apk",
+    "name": "mayhoo-solitaire-0.64.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261203-2226-solitaire-v0.64"
+ },
+ {
+  "assets": [
+   {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261203-2225-rummy-v0.157/mayhoo-rummy-0.157.apk",
+    "name": "mayhoo-rummy-0.157.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261203-2225-rummy-v0.157"
+ },
+ {
+  "assets": [
+   {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261203-2223-puzzles-v0.104/mayhoo-puzzles-0.104.apk",
+    "name": "mayhoo-puzzles-0.104.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261203-2223-puzzles-v0.104"
+ },
+ {
+  "assets": [
+   {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261203-2222-numbers-v0.37/mayhoo-numbers-0.37.apk",
+    "name": "mayhoo-numbers-0.37.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261203-2222-numbers-v0.37"
+ },
+ {
+  "assets": [
+   {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261203-2220-learn-v0.56/mayhoo-learn-0.56.apk",
+    "name": "mayhoo-learn-0.56.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261203-2220-learn-v0.56"
+ },
+ {
+  "assets": [
+   {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261203-2218-duel-v0.43/mayhoo-duel-0.43.apk",
+    "name": "mayhoo-duel-0.43.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261203-2218-duel-v0.43"
+ },
+ {
+  "assets": [
+   {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261203-2216-dice-v0.51/mayhoo-dice-0.51.apk",
+    "name": "mayhoo-dice-0.51.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261203-2216-dice-v0.51"
+ },
+ {
+  "assets": [
+   {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261203-2214-casino-v0.112/mayhoo-casino-0.112.apk",
+    "name": "mayhoo-casino-0.112.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261203-2214-casino-v0.112"
+ },
+ {
+  "assets": [
+   {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261203-2212-cards-v0.137/mayhoo-cards-0.137.apk",
+    "name": "mayhoo-cards-0.137.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261203-2212-cards-v0.137"
+ },
+ {
+  "assets": [
+   {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261203-2210-board-v0.32/mayhoo-board-0.32.apk",
+    "name": "mayhoo-board-0.32.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261203-2210-board-v0.32"
+ },
+ {
+  "assets": [
+   {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261203-2207-arcade-v0.24/mayhoo-arcade-0.24.apk",
+    "name": "mayhoo-arcade-0.24.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261203-2207-arcade-v0.24"
+ },
+ {
+  "assets": [
+   {
     "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261203-2141-kids-v0.48/mayhoo-kids-0.48.apk",
     "name": "mayhoo-kids-0.48.apk"
    }
@@ -156,17 +310,6 @@
  {
   "assets": [
    {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261203-2037-words-v0.16/mayhoo-words-0.16.apk",
-    "name": "mayhoo-words-0.16.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261203-2037-words-v0.16"
- },
- {
-  "assets": [
-   {
     "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261203-1641-puzzles-v0.103/mayhoo-puzzles-0.103.apk",
     "name": "mayhoo-puzzles-0.103.apk"
    }
@@ -255,17 +398,6 @@
  {
   "assets": [
    {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261203-0809-cards-v0.134/mayhoo-cards-0.134.apk",
-    "name": "mayhoo-cards-0.134.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261203-0809-cards-v0.134"
- },
- {
-  "assets": [
-   {
     "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261203-0807-hub-v0.94/mayhoo-hub-0.94.apk",
     "name": "mayhoo-hub-0.94.apk"
    }
@@ -284,28 +416,6 @@
   "draft": false,
   "prerelease": false,
   "tag_name": "20261203-0806-sort-v0.76"
- },
- {
-  "assets": [
-   {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261203-0804-puzzles-v0.101/mayhoo-puzzles-0.101.apk",
-    "name": "mayhoo-puzzles-0.101.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261203-0804-puzzles-v0.101"
- },
- {
-  "assets": [
-   {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261203-0802-learn-v0.53/mayhoo-learn-0.53.apk",
-    "name": "mayhoo-learn-0.53.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261203-0802-learn-v0.53"
  },
  {
   "assets": [
@@ -376,39 +486,6 @@
  {
   "assets": [
    {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261203-0735-solitaire-v0.61/mayhoo-solitaire-0.61.apk",
-    "name": "mayhoo-solitaire-0.61.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261203-0735-solitaire-v0.61"
- },
- {
-  "assets": [
-   {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261203-0726-rummy-v0.154/mayhoo-rummy-0.154.apk",
-    "name": "mayhoo-rummy-0.154.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261203-0726-rummy-v0.154"
- },
- {
-  "assets": [
-   {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261203-0051-board-v0.29/mayhoo-board-0.29.apk",
-    "name": "mayhoo-board-0.29.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261203-0051-board-v0.29"
- },
- {
-  "assets": [
-   {
     "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261203-0043-hub-v0.93/mayhoo-hub-0.93.apk",
     "name": "mayhoo-hub-0.93.apk"
    }
@@ -416,17 +493,6 @@
   "draft": false,
   "prerelease": false,
   "tag_name": "20261203-0043-hub-v0.93"
- },
- {
-  "assets": [
-   {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261203-0022-casino-v0.109/mayhoo-casino-0.109.apk",
-    "name": "mayhoo-casino-0.109.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261203-0022-casino-v0.109"
  },
  {
   "assets": [
@@ -442,39 +508,6 @@
  {
   "assets": [
    {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261203-0005-tiles-v0.34/mayhoo-tiles-0.34.apk",
-    "name": "mayhoo-tiles-0.34.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261203-0005-tiles-v0.34"
- },
- {
-  "assets": [
-   {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261202-2357-dice-v0.48/mayhoo-dice-0.48.apk",
-    "name": "mayhoo-dice-0.48.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261202-2357-dice-v0.48"
- },
- {
-  "assets": [
-   {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261202-2313-duel-v0.40/mayhoo-duel-0.40.apk",
-    "name": "mayhoo-duel-0.40.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261202-2313-duel-v0.40"
- },
- {
-  "assets": [
-   {
     "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261202-2241-numbers-v0.34/mayhoo-numbers-0.34.apk",
     "name": "mayhoo-numbers-0.34.apk"
    }
@@ -486,28 +519,6 @@
  {
   "assets": [
    {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261202-2214-arcade-v0.21/mayhoo-arcade-0.21.apk",
-    "name": "mayhoo-arcade-0.21.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261202-2214-arcade-v0.21"
- },
- {
-  "assets": [
-   {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261202-1931-numbers-v0.33/mayhoo-numbers-0.33.apk",
-    "name": "mayhoo-numbers-0.33.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261202-1931-numbers-v0.33"
- },
- {
-  "assets": [
-   {
     "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261202-1704-sort-v0.75/mayhoo-sort-0.75.apk",
     "name": "mayhoo-sort-0.75.apk"
    }
@@ -515,16 +526,5 @@
   "draft": false,
   "prerelease": false,
   "tag_name": "20261202-1704-sort-v0.75"
- },
- {
-  "assets": [
-   {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261202-0524-sort-v0.74/mayhoo-sort-0.74.apk",
-    "name": "mayhoo-sort-0.74.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261202-0524-sort-v0.74"
  }
 ]
