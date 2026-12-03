@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.109 (2026-12-03, 001a966)
+- The Craps "Center bets" card shows the whole hardways row.
+
 ## 0.108 (2026-12-02, f9fd493)
 - How to play shows every How it works card as a picture tile; tap one to see it again.
 
