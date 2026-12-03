@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.99 (2026-12-03, 0a53fa3)
+- 🎉 New game: Stitchwork. Use the row and column clues to stitch the right squares, and the finished cross-stitch is re-threaded in the hidden picture's colors. 5×5, 10×10 and 15×15.
+
 ## 0.98 (2026-12-03, 6667a74)
 - Small improvements and fixes.
 
