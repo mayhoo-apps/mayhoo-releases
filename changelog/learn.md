@@ -2,6 +2,14 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.57 (2026-12-03, 7fdf893)
+- Math Flash: 0 is on by default for every sign.
+- Math Flash: the keypad stays put when Hootie's tip pops up mid-question.
+- Math Flash: a streak calendar (Streak calendar in the menu). A day counts once a whole round is finished; the menu shows the streak.
+- Math Flash: grown-ups can lock which facts are practiced, so the picker can't switch to easier ones.
+- Math Flash: grown-ups can set the time per question (5 seconds to a minute, or no timer) in Settings, For grown-ups.
+- Math Facts is now Math Flash.
+
 ## 0.56 (2026-12-03, 4e0982c)
 - ⇅ Arrange your games: tap Arrange under the menu, the tiles wiggle, drag them where you want, then Done.
 
