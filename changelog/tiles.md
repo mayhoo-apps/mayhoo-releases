@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.35 (2026-12-03, 9ebe006)
+- ✨ Dominoes: doubles now lie in line like every other tile, and each open end has a gold circle showing the number to match.
+- Block and All Fives explain how they differ from plain Dominoes the first time you play them.
+
 ## 0.34 (2026-12-03, 03c7e32)
 - How to play now shows every How it works card as a picture you can tap to see again.
 - Starting a new game in the middle of one asks first.
