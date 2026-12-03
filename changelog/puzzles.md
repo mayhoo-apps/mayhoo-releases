@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.104 (2026-12-03, 4e0982c)
+- Tapping a puzzle's info line copies a link now: a friend taps it and the same puzzle opens in Mayhoo Puzzles.
+- ⇅ Arrange your games: tap Arrange under the menu, the tiles wiggle, drag them where you want, then Done.
+- A swipe from the edge no longer leaves a game in progress; use the back arrow at the top left.
+
 ## 0.103 (2026-12-03, f385681)
 - Stitchwork's pictures come in a set order for each size and thread count, so you won't get the same one twice in a row.
 
