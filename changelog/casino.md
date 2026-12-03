@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.111 (2026-12-03, 0927760)
+- A stray edge swipe no longer leaves the table mid-round; between rounds it goes back to the menu.
+- A swipe from the edge no longer leaves a game in progress; use the back arrow at the top left.
+
 ## 0.110 (2026-12-03, 9ebe006)
 - Clearer How it works cards: Blackjack's Double and Split say you add a second bet, Roulette explains the 0-00 split, and Craps starts with the dice, the come-out and the point, explains one-roll bets and adds a Field card.
 
