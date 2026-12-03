@@ -2,6 +2,12 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.76 (2026-12-03, 9ebe006)
+- ✨ Every Sort game's "How it works" cards now have a picture from the game, and some rules wait until the level where you first need them.
+- 🔊 Parking sort: fewer honks. Cars only honk as the road gets to its last free spot or fills up.
+- 🎨 Blaster Sort and Blaster Drop: a new, cuter blaster with a cannon on its head, and its shots count on its belly.
+- 🎨 Car Pool: new vehicles drawn to fit their spaces (bigger two-seaters, real buses instead of skinny limos), plain roofs so the seat dots stand out, smaller headlights, and the same easy-to-tell car colors as Parking sort.
+
 ## 0.75 (2026-12-02, cf39624)
 - 🎨 Car Pool: new chunkier vehicles that fill their spaces (bigger two-seaters, fuller buses and trucks), and the same easy-to-tell car colors as Parking sort.
 
