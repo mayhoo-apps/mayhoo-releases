@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.18 (2026-12-03, 2505a0c)
+- A swipe from the edge no longer leaves a game in progress; use the back arrow at the top left.
+
 ## 0.17 (2026-12-03, 1da89ef)
 - Small improvements and fixes.
 
