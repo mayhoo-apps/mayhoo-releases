@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.55 (2026-12-03, 2505a0c)
+- A back swipe mid-game no longer quits; it leaves from the fact and level pickers and once a round is over (Pin Drop too).
+- A swipe from the edge no longer leaves a game in progress; use the back arrow at the top left.
+
 ## 0.54 (2026-12-03, e126f5b)
 - Small improvements and fixes.
 
