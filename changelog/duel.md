@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.42 (2026-12-03, 0927760)
+- A back swipe during a game is ignored; swipe a few times and you get a reminder to use the back arrow. After a game ends, back works as usual.
+- A swipe from the edge no longer leaves a game in progress; use the back arrow at the top left.
+
 ## 0.41 (2026-12-03, 9ebe006)
 - Clearer How it works cards: Table Tennis explains serving and how points are won, Darts shows what each ring scores, Archery mentions the shaking arms, and Sumo Push points out the time bar (now thicker).
 
