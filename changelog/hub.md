@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.94 (2026-12-03, 9ebe006)
+- Small improvements and fixes.
+
 ## 0.93 (2026-12-03, 32657f0)
 - ⇅ Arrange shows your apps just as the Hub lays them out: hold one and drag it; a gold line shows where it will land.
 
