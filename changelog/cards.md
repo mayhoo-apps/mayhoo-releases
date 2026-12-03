@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.135 (2026-12-03, 6f45455)
+- Clearer How it works cards: what meld is and how Pinochle scores, Crazy Eights points, the Hearts passing order, Spades bids and nil, and card values in Cribbage.
+- Each game's first How it works cards end with where to find the full rules and how to see the tutorial again.
+
 ## 0.134 (2026-12-03, 9ebe006)
 - Clearer How it works cards: what meld is and how Pinochle scores, Crazy Eights points, the Hearts passing order, Spades bids and nil, and card values in Cribbage.
 - Each game's first How it works cards end with where to find the full rules and how to see the tutorial again.
