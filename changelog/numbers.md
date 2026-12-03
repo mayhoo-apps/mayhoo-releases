@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.35 (2026-12-03, 9ebe006)
+- Clearer How it works cards for Sudoku and Figures.
+
 ## 0.34 (2026-12-02, 76416f3)
 - How to play shows each game's How it works cards as pictures you can tap to see again.
 
