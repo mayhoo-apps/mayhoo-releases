@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.136 (2026-12-03, 2505a0c)
+- Once a game is over, a swipe from the edge takes you back to the menu.
+- A swipe from the edge no longer leaves a game in progress; use the back arrow at the top left.
+
 ## 0.135 (2026-12-03, 6f45455)
 - Clearer How it works cards: what meld is and how Pinochle scores, Crazy Eights points, the Hearts passing order, Spades bids and nil, and card values in Cribbage.
 - Each game's first How it works cards end with where to find the full rules and how to see the tutorial again.
