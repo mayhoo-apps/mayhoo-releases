@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.77 (2026-12-03, 4e0982c)
+- ⇅ Arrange your games: tap Arrange under the menu, the tiles wiggle, drag them where you want, then Done.
+- A swipe from the edge no longer leaves a game in progress; use the back arrow at the top left.
+
 ## 0.76 (2026-12-03, 9ebe006)
 - ✨ Every Sort game's "How it works" cards now have a picture from the game, and some rules wait until the level where you first need them.
 - 🔊 Parking sort: fewer honks. Cars only honk as the road gets to its last free spot or fills up.
