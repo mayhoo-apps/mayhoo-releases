@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.153 (2026-12-03, 97e17c2)
+- Keep playing on the "Start a new game?" question takes you back into your game.
+
 ## 0.152 (2026-12-02, 4939b09)
 - Starting a new game while one is going now asks first, with Keep playing as the safe choice.
 - How to play shows each game's How it works cards as pictures you can tap to see again.
