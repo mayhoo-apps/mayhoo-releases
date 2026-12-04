@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.50 (2026-12-04, 8bac691)
+- A game you leave before making a move no longer shows up as one to continue.
+
 ## 0.49 (2026-12-04, 1715a12)
 - Small improvements and fixes.
 
