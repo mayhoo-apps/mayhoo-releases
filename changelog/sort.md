@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.85 (2026-12-04, f0d249c)
+- Pocket Change: a drop no longer finishes a merge for you. It stops at nine alike, and the tenth is your move. Only when that is the last room in the box does a drop finish one, so you never get stuck. The first box teaches it.
+- Pocket Change: tap the big slot to go back to the whole box.
+
 ## 0.84 (2026-12-04, 4901380)
 - Small improvements and fixes.
 
