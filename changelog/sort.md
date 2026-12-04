@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.78 (2026-12-04, 7a103a9)
+- 🎉 New game: Pocket Change. Stack matching coins in a wooden box with carved owl and acorn lids; ten alike become two of the next coin up. Each coin takes three levels (make 2, then 5, then 8), earning tools (hammer, swap, remove), new slots (3 to 15, bottom row first) and the next coin. Drops never deal the goal coin: you build it up. Coins turn chrome, then gold-trimmed, as values climb. Rainbow coins are wild. You can play it all without tools. Your first box is a guided one: Hootie walks you through moving, dropping and merging, step by step.
+- Corner Shop: shelves are bigger. Big levels use two columns stacked down the screen instead of three across.
+
 ## 0.77 (2026-12-03, 4e0982c)
 - ⇅ Arrange your games: tap Arrange under the menu, the tiles wiggle, drag them where you want, then Done.
 - A swipe from the edge no longer leaves a game in progress; use the back arrow at the top left.
