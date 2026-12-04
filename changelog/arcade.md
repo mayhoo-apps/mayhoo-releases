@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.25 (2026-12-04, 1715a12)
+- Small improvements and fixes.
+
 ## 0.24 (2026-12-03, 4e0982c)
 - Slice Fest: the last fruit you slice now splits open before the level ends.
 - ⇅ Arrange your games: tap Arrange under the menu, the tiles wiggle, drag them where you want, then Done.
