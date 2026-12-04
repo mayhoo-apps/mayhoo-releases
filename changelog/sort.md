@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.83 (2026-12-04, edc10ef)
+- Small improvements and fixes.
+
 ## 0.82 (2026-12-04, fcd26e4)
 - Pocket Change: goal coins already in your box count toward the goal, so five 5s on the board show 5 of 5.
 - Pocket Change: press and hold a slot to see its coins up close, press and hold empty space to zoom the whole box, or pinch to zoom. Let go and it eases back.
