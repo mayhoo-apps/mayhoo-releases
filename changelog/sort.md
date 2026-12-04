@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.80 (2026-12-04, b6d80f4)
+- Pocket Change: the box grows more slowly, to one more slot than the goal coin's number, so it stays a puzzle. Tools come sooner instead.
+
 ## 0.79 (2026-12-04, 1715a12)
 - Pocket Change: a fourth tool, the extra slot. Tap the hourglass and the next lid opens for 30 seconds.
 - Pocket Change: the guided first box glows the slot to pick up first, then the slot it goes to, and Hootie names which slots he means.
