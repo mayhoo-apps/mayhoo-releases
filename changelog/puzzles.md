@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.106 (2026-12-04, 7a103a9)
+- Small improvements and fixes.
+
 ## 0.105 (2026-12-03, 7fdf893)
 - Tapping a puzzle's info line copies a link now: a friend taps it and the same puzzle opens in Mayhoo Puzzles. If they're partway through one of that game, it asks before replacing it.
 

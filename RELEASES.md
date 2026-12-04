@@ -954,3 +954,4 @@ One line (and one commit) per release. Tags start with the UTC date and time so 
 - 2026-12-03T22:55:04Z 20261203-2255-learn-v0.57 7fdf893
 - 2026-12-03T23:00:38Z 20261203-2300-duel-v0.44 4657147
 - 2026-12-04T06:29:40Z 20261204-0629-sort-v0.78 7a103a9
+- 2026-12-04T06:31:29Z 20261204-0631-puzzles-v0.106 7a103a9
