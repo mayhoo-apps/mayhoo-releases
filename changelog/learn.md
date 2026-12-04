@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.58 (2026-12-04, 7a103a9)
+- ✨ Math Solitaire: seven levels from add and subtract to 10 up to all four signs, plus "My Math Flash facts" to play with the facts picked in Math Flash. Times and divide no longer shows big problems like 700 ÷ 9.
+
 ## 0.57 (2026-12-03, 7fdf893)
 - Math Flash: 0 is on by default for every sign.
 - Math Flash: the keypad stays put when Hootie's tip pops up mid-question.
