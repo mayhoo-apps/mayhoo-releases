@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.60 (2026-12-04, 1715a12)
+- Small improvements and fixes.
+
 ## 0.59 (2026-12-04, 3276e16)
 - Math Solitaire: My Math Flash facts is now at the top of the list, and All four has a second, harder level (to 40 and 12).
 
