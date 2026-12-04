@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.65 (2026-12-04, 562bb9b)
+- A game you leave before making a move no longer shows up as one to continue.
+
 ## 0.64 (2026-12-03, 4e0982c)
 - ⇅ Arrange your games: tap Arrange under the menu, the tiles wiggle, drag them where you want, then Done.
 
