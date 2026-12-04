@@ -2,6 +2,12 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.86 (2026-12-04, d47193c)
+- Pocket Change: Undo is gone. Go back starts the level over, or goes back to the start of either of the two levels before it, and a stuck box offers the same choice.
+- Pocket Change: drops bring a different coin from the one already in a slot most of the time, so there is more sorting to do.
+- Pocket Change: nine alike can get a tenth coin from a drop, but never a matching one.
+- Pocket Change: drops keep bringing small coins (1s and 2s) as you climb, and bigger drops as the box grows, so slots don't sit empty.
+
 ## 0.85 (2026-12-04, f0d249c)
 - Pocket Change: a drop no longer finishes a merge for you. It stops at nine alike, and the tenth is your move. Only when that is the last room in the box does a drop finish one, so you never get stuck. The first box teaches it.
 - Pocket Change: tap the big slot to go back to the whole box.
