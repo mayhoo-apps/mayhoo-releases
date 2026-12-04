@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.112 (2026-12-04, f0d249c)
+- 🎨 Stitchwork's black-and-white pictures now finish in color: the outlines are sewn in the picture's own colors, with colored French knots for eyes and other details.
+
 ## 0.111 (2026-12-04, 4901380)
 - Fixes to the look of Stitchwork.
 
