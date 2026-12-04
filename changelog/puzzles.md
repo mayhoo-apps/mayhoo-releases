@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.109 (2026-12-04, fcd26e4)
+- Improvements and fixes to Stitchwork.
+
 ## 0.108 (2026-12-04, c3f9fd1)
 - Stitchwork: the thread button is gone. The size list now reads 10×10 B&W, 10×10 Color, 15×15 B&W, and so on. The ten 5×5 How to puzzles aren't in the list: they play first, the first time you tap Stitchwork. Color mixes the 2-, 3- and 4-thread pictures, and B&W and Color keep their own best times.
 - Stitchwork: new 15×20 B&W and 15×20 Color boards, taller than wide, with pictures drawn to fit (palm tree, giraffe, rocket, grandfather clock and more).
