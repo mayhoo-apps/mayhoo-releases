@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.38 (2026-12-04, 1715a12)
+- Small improvements and fixes.
+
 ## 0.37 (2026-12-03, 4e0982c)
 - ⇅ Arrange your games: tap Arrange under the menu, the tiles wiggle, drag them where you want, then Done.
 
