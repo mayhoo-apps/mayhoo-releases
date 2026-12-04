@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.114 (2026-12-04, 8bac691)
+- Fixes to the look of Stitchwork.
+
 ## 0.113 (2026-12-04, 562bb9b)
 - A game you leave before making a move no longer shows up as one to continue.
 
