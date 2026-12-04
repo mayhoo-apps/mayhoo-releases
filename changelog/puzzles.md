@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.113 (2026-12-04, 562bb9b)
+- A game you leave before making a move no longer shows up as one to continue.
+
 ## 0.112 (2026-12-04, f0d249c)
 - 🎨 Stitchwork's black-and-white pictures now finish in color: the outlines are sewn in the picture's own colors, with colored French knots for eyes and other details.
 
