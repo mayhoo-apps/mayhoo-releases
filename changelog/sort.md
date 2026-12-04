@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.84 (2026-12-04, 4901380)
+- Small improvements and fixes.
+
 ## 0.83 (2026-12-04, edc10ef)
 - Small improvements and fixes.
 
