@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.111 (2026-12-04, 4901380)
+- Fixes to the look of Stitchwork.
+
 ## 0.110 (2026-12-04, edc10ef)
 - Improvements and fixes to Stitchwork.
 
