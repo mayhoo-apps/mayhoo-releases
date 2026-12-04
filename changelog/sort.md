@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.81 (2026-12-04, 61b87f6)
+- Pocket Change: a box from before the slot limit shrinks to fit. Empty extra slots close, and slots with coins say "Out only" until you move the coins out.
+
 ## 0.80 (2026-12-04, b6d80f4)
 - Pocket Change: the box grows more slowly, to one more slot than the goal coin's number, so it stays a puzzle. Tools come sooner instead.
 
