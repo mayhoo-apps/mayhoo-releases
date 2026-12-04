@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.108 (2026-12-04, c3f9fd1)
+- Stitchwork: the thread button is gone. The size list now reads 10×10 B&W, 10×10 Color, 15×15 B&W, and so on. The ten 5×5 How to puzzles aren't in the list: they play first, the first time you tap Stitchwork. Color mixes the 2-, 3- and 4-thread pictures, and B&W and Color keep their own best times.
+- Stitchwork: new 15×20 B&W and 15×20 Color boards, taller than wide, with pictures drawn to fit (palm tree, giraffe, rocket, grandfather clock and more).
+- Stitchwork: dark navy cloth for night and white things: a snowman, a lighthouse, a candle with its glow, and some moons, stars, light bulbs and rain clouds. B&W pictures on dark cloth stitch in white thread (the B&W star in yellow). Moons got brighter colors and the B&W moon is the right way round; the 20×20 B&W sun and three of the light bulbs are gone.
+
 ## 0.107 (2026-12-04, 1715a12)
 - Small improvements and fixes.
 
