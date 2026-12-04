@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.45 (2026-12-04, 1715a12)
+- Small improvements and fixes.
+
 ## 0.44 (2026-12-03, 4657147)
 - 🎉 Practice on your own: Darts (301 in as few darts as you can), Archery (beat your best score) and Match (find every pair in as few tries as you can). Your best is saved.
 
