@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.22 (2026-12-04, 562bb9b)
+- A game you leave before making a move no longer shows up as one to continue.
+
 ## 0.21 (2026-12-04, c3f9fd1)
 - "Play again" is now "Replay this puzzle", last as a plain navy button, so it isn't mistaken for a new puzzle.
 
