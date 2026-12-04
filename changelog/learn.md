@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.59 (2026-12-04, 3276e16)
+- Math Solitaire: My Math Flash facts is now at the top of the list, and All four has a second, harder level (to 40 and 12).
+
 ## 0.58 (2026-12-04, 7a103a9)
 - ✨ Math Solitaire: seven levels from add and subtract to 10 up to all four signs, plus "My Math Flash facts" to play with the facts picked in Math Flash. Times and divide no longer shows big problems like 700 ÷ 9.
 
