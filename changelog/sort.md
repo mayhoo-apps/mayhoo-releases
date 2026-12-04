@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.87 (2026-12-04, 562bb9b)
+- A game you leave before making a move no longer shows up as one to continue.
+
 ## 0.86 (2026-12-04, d47193c)
 - Pocket Change: Undo is gone. Go back starts the level over, or goes back to the start of either of the two levels before it, and a stuck box offers the same choice.
 - Pocket Change: drops bring a different coin from the one already in a slot most of the time, so there is more sorting to do.
