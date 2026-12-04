@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.79 (2026-12-04, 1715a12)
+- Pocket Change: a fourth tool, the extra slot. Tap the hourglass and the next lid opens for 30 seconds.
+- Pocket Change: the guided first box glows the slot to pick up first, then the slot it goes to, and Hootie names which slots he means.
+
 ## 0.78 (2026-12-04, 7a103a9)
 - 🎉 New game: Pocket Change. Stack matching coins in a wooden box with carved owl and acorn lids; ten alike become two of the next coin up. Each coin takes three levels (make 2, then 5, then 8), earning tools (hammer, swap, remove), new slots (3 to 15, bottom row first) and the next coin. Drops never deal the goal coin: you build it up. Coins turn chrome, then gold-trimmed, as values climb. Rainbow coins are wild. You can play it all without tools. Your first box is a guided one: Hootie walks you through moving, dropping and merging, step by step.
 - Corner Shop: shelves are bigger. Big levels use two columns stacked down the screen instead of three across.
