@@ -2,6 +2,12 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.117 (2026-12-05, 66b0478)
+- Improvements and fixes to Stitchwork.
+- Improvements and fixes to Escape the Lot.
+- Improvements and fixes to Gridlock.
+- Improvements and fixes to Flight.
+
 ## 0.116 (2026-12-05, 1d5a220)
 - Fixes to the look of Stitchwork.
 
