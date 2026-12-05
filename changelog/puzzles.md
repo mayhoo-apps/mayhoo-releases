@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.115 (2026-12-05, 03d28d4)
+- Improvements to Hootie's advice in Stitchwork.
+
 ## 0.114 (2026-12-04, 8bac691)
 - Fixes to the look of Stitchwork.
 
