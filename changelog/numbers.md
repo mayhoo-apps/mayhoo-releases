@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.40 (2026-12-06, 9ec582b)
+- ✨ Every numbered puzzle now shows how hard it is: Easy, Medium, Hard, Very hard or Genius.
+- Cross Sums: a fix for Hootie's hints.
+
 ## 0.39 (2026-12-04, 562bb9b)
 - A game you leave before making a move no longer shows up as one to continue.
 
