@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.118 (2026-12-06, 9ec582b)
+- ✨ Every numbered puzzle now shows how hard it is: Easy, Medium, Hard, Very hard or Genius.
+
 ## 0.117 (2026-12-05, 66b0478)
 - Improvements and fixes to Stitchwork.
 - Improvements and fixes to Escape the Lot.
