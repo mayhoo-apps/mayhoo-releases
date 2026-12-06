@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.93 (2026-12-06, 9ec582b)
+- 🎨 Potion sort: the vials look like real glass bottles, and the tall Super potions vial is a glass cylinder on a foot.
+- 🔊 Potion sort: a new pouring sound with more variety, and you can tap the next vial while a pour is still going.
+
 ## 0.92 (2026-12-06, 0d14b3f)
 - 🎨 Potion sort: potions are a little see-through.
 - 🎨 Potion sort: a corked vial now frosts over into crystal.
