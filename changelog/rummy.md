@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.163 (2026-12-06, 3a67104)
+- Rummy 500: the stock and discard pile sit in the middle of the table, like the other games.
+
 ## 0.162 (2026-12-06, 56827e8)
 - Hootie gives a short reason again when it agrees with the usual play.
 
