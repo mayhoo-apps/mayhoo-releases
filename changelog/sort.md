@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.92 (2026-12-06, 0d14b3f)
+- 🎨 Potion sort: potions are a little see-through.
+- 🎨 Potion sort: a corked vial now frosts over into crystal.
+- Pocket Change: the box stops at 14 slots so the extra slot always has a lid. Once it's full, each new coin past that zaps the 4 smallest coins out of the box, the emptied slots close, and slots reopen one per new coin. Tools stop at 4 of each, and they arrive over more levels: the hammer first, swap from level 10, remove from 20, the extra slot from 30.
+
 ## 0.91 (2026-12-06, dacb95d)
 - Pocket Change: in a big box each drop gives a slot 1 to 5 coins, mostly 2 or 3, and a drop never finishes a merge into the goal coin.
 - 🎉 Tube sort is now Potion sort: pour glowing potions between glass vials on an alchemist's shelf. A full vial boils up in bubbles, then gets a cork and a wax seal. 🔊 With pouring, bubbling and cork sounds. Super tubes is now Super potions, and your levels carry over.
