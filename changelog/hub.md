@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.96 (2026-12-06, 8892eba)
+- ✨ How it works cards for the Hub: the first time you open it, a few cards show the game tiles, Arrange, the menu owl, Hootie and the gear.
+
 ## 0.95 (2026-12-03, 0927760)
 - ⇅ Arrange right on the main page: tap it, your apps wiggle, drag them where you want, then Done.
 
