@@ -2,6 +2,12 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.28 (2026-12-06, 4ffd5fa)
+- Hunch: tap any square of the word you're typing to fix just that letter. A gold outline shows where the next letter goes.
+- Hunch: Delete is now on the left of the bottom keyboard row and Enter on the right.
+- Hunch: Share is now the usual share icon at the top. A shared result ends with a link that opens the same day's puzzle.
+- Fourfold, Honeycomb, Hunch and Word Search: once a day is finished, a small round arrow at the top replays it.
+
 ## 0.27 (2026-12-06, 56827e8)
 - Word Search: once a puzzle is solved, a small round arrow in the top corner replays it, leaving more room for the hidden phrase.
 - Word of the Day: a round arrow beside the calendar shows a random past word.
