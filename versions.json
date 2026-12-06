@@ -2,6 +2,39 @@
  {
   "assets": [
    {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261206-2150-learn-v0.62/mayhoo-learn-0.62.apk",
+    "name": "mayhoo-learn-0.62.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261206-2150-learn-v0.62"
+ },
+ {
+  "assets": [
+   {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261206-2148-kids-v0.51/mayhoo-kids-0.51.apk",
+    "name": "mayhoo-kids-0.51.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261206-2148-kids-v0.51"
+ },
+ {
+  "assets": [
+   {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261206-2146-sort-v0.96/mayhoo-sort-0.96.apk",
+    "name": "mayhoo-sort-0.96.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261206-2146-sort-v0.96"
+ },
+ {
+  "assets": [
+   {
     "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261206-2136-words-v0.27/mayhoo-words-0.27.apk",
     "name": "mayhoo-words-0.27.apk"
    }
@@ -174,17 +207,6 @@
   "draft": false,
   "prerelease": false,
   "tag_name": "20261206-1938-puzzles-v0.118"
- },
- {
-  "assets": [
-   {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261206-1936-sort-v0.93/mayhoo-sort-0.93.apk",
-    "name": "mayhoo-sort-0.93.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261206-1936-sort-v0.93"
  },
  {
   "assets": [
@@ -409,17 +431,6 @@
  {
   "assets": [
    {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261204-0653-learn-v0.59/mayhoo-learn-0.59.apk",
-    "name": "mayhoo-learn-0.59.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261204-0653-learn-v0.59"
- },
- {
-  "assets": [
-   {
     "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261203-2228-tiles-v0.37/mayhoo-tiles-0.37.apk",
     "name": "mayhoo-tiles-0.37.apk"
    }
@@ -482,17 +493,6 @@
   "draft": false,
   "prerelease": false,
   "tag_name": "20261203-2207-arcade-v0.24"
- },
- {
-  "assets": [
-   {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261203-2141-kids-v0.48/mayhoo-kids-0.48.apk",
-    "name": "mayhoo-kids-0.48.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261203-2141-kids-v0.48"
  },
  {
   "assets": [
