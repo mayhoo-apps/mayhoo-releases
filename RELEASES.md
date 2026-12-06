@@ -1026,3 +1026,4 @@ One line (and one commit) per release. Tags start with the UTC date and time so 
 - 2026-12-06T21:32:45Z 20261206-2132-cards-v0.141 56827e8
 - 2026-12-06T21:34:25Z 20261206-2134-rummy-v0.162 56827e8
 - 2026-12-06T21:36:27Z 20261206-2136-words-v0.27 56827e8
+- 2026-12-06T21:46:58Z 20261206-2146-sort-v0.96 a9f7b58

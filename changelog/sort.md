@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.96 (2026-12-06, a9f7b58)
+- 🔊 Potion sort: the pour no longer starts with a high clink.
+
 ## 0.95 (2026-12-06, 21f3774)
 - 🎨 Potion sort: the potions glow more, like a real magic brew, and one of the pouring sounds is deeper.
 
