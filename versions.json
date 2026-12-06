@@ -2,6 +2,17 @@
  {
   "assets": [
    {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261206-1737-sort-v0.89/mayhoo-sort-0.89.apk",
+    "name": "mayhoo-sort-0.89.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261206-1737-sort-v0.89"
+ },
+ {
+  "assets": [
+   {
     "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261206-0306-sort-v0.88/mayhoo-sort-0.88.apk",
     "name": "mayhoo-sort-0.88.apk"
    }
@@ -218,17 +229,6 @@
   "draft": false,
   "prerelease": false,
   "tag_name": "20261204-2307-cards-v0.139"
- },
- {
-  "assets": [
-   {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261204-2238-sort-v0.86/mayhoo-sort-0.86.apk",
-    "name": "mayhoo-sort-0.86.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261204-2238-sort-v0.86"
  },
  {
   "assets": [
