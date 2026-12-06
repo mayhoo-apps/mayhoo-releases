@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.140 (2026-12-06, 116c3b1)
+- Hootie's hints are shorter: point figures only show when one move is clearly better.
+
 ## 0.139 (2026-12-04, 562bb9b)
 - A game you leave before making a move no longer shows up as one to continue.
 
