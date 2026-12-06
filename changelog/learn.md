@@ -164,22 +164,22 @@ Newest first. The app shows the notes for every version newer than the one you h
 - Learn 0.15 (vc15; back to 0.x until production): spaced repetition tuned to research: within 3 s = fluent and moves up, slower keeps its box; forgotten facts (lapses) get shorter waits (-20% each, down to half); a first miss comes back right away, ~3 and ~7 questions later; at most 40% of a round is new facts, mixed with known ones
 - The first miss of a fact in a round is asked again right after Got it ("Now you try it!") and still comes back later; a second miss only comes back later. A fact's dot fills once no copies of it are left
 
-## 1.4 (2026-11-29)
+## 0.14 (2026-11-29)
 - The first miss of a fact in a round is asked again right after Got it ("Now you try it!") and still comes back later; a second miss only comes back later. A fact's dot fills once no copies of it are left
 - After a miss, a gold Got it button over the keypad; a lighter fill runs across it and after 15 s it moves on by itself (tap it, or any key, to go on sooner)
 
-## 1.3 (2026-11-29)
+## 0.13 (2026-11-29)
 - After a miss, a gold Got it button over the keypad; a lighter fill runs across it and after 15 s it moves on by itself (tap it, or any key, to go on sooner)
 - A missed fact pauses (4.5 s, or tap to go on) with the right answer on the card and Hootie's way to remember it (rhymes and patterns for 7×8, 3×4, 6×8, 6×6, 8×8, 4×6; think-addition / think-times with the answer)
 
-## 1.2 (2026-11-29)
+## 0.12 (2026-11-29)
 - A missed fact pauses (4.5 s, or tap to go on) with the right answer on the card and Hootie's way to remember it (rhymes and patterns for 7×8, 3×4, 6×8, 6×6, 8×8, 4×6; think-addition / think-times with the answer)
 - Gemini splash (owl eyes on berry with math signs, acorns, mystery box, little scale), also for the Play feature graphic
 
-## 1.1 (2026-11-29)
+## 0.11 (2026-11-29)
 - Gemini splash (owl eyes on berry with math signs, acorns, mystery box, little scale), also for the Play feature graphic
 
-## 1.0 (2026-11-29)
+## 0.10 (2026-11-29)
 - 0 for ÷ means 0 ÷ 1…12 (never ÷ 0); optional daily practice reminder in Settings (off by default, asks for notification permission only when turned on, skips days already practiced, says how many facts are due)
 
 ## 0.9 (2026-11-29)
