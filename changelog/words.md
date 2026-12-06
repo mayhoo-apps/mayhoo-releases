@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.27 (2026-12-06, 56827e8)
+- Word Search: once a puzzle is solved, a small round arrow in the top corner replays it, leaving more room for the hidden phrase.
+- Word of the Day: a round arrow beside the calendar shows a random past word.
+
 ## 0.26 (2026-12-06, e88ac9b)
 - Word of the Day: a little calendar in the card's top right corner shows past words back to Dec 1. Tap a day to see its word; days you've looked at are filled in.
 
