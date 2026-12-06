@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.51 (2026-12-06, a9f7b58)
+- Updated a support library Google Play flagged as out of date.
+
 ## 0.50 (2026-12-04, 8bac691)
 - A game you leave before making a move no longer shows up as one to continue.
 
