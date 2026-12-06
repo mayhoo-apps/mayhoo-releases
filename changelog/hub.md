@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.97 (2026-12-06, 21f3774)
+- The "updates ready" box now waits until the How it works cards are done, so it no longer hides the first card.
+
 ## 0.96 (2026-12-06, 8892eba)
 - ✨ How it works cards for the Hub: the first time you open it, a few cards show the game tiles, Arrange, the menu owl, Hootie and the gear.
 
