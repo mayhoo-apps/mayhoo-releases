@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.119 (2026-12-06, 116c3b1)
+- ✨ The Daily puzzle is a different game each day of the week, starting Monday, Dec 7: HootDoku on Monday, Tracks Tuesday, Acorns Wednesday, Circuits Thursday, Pipes Friday, Escape the Lot Saturday and Stitchwork Sunday. One streak covers them all, and the menu shows today's game under the Daily tile.
+- The buttons at the end of a puzzle now sit below the board in every game, as in Stitchwork, with your time, best and streak just above them.
+
 ## 0.118 (2026-12-06, 9ec582b)
 - ✨ Every numbered puzzle now shows how hard it is: Easy, Medium, Hard, Very hard or Genius.
 
