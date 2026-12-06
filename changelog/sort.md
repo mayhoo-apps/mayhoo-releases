@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.91 (2026-12-06, dacb95d)
+- Pocket Change: in a big box each drop gives a slot 1 to 5 coins, mostly 2 or 3, and a drop never finishes a merge into the goal coin.
+- 🎉 Tube sort is now Potion sort: pour glowing potions between glass vials on an alchemist's shelf. A full vial boils up in bubbles, then gets a cork and a wax seal. 🔊 With pouring, bubbling and cork sounds. Super tubes is now Super potions, and your levels carry over.
+
 ## 0.90 (2026-12-06, 4cb11a3)
 - 🎨 Tube sort: when a tube seals, its balls dissolve into frost of their color under the gold cap.
 
