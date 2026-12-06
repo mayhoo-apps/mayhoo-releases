@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.95 (2026-12-06, 21f3774)
+- 🎨 Potion sort: the potions glow more, like a real magic brew, and one of the pouring sounds is deeper.
+
 ## 0.94 (2026-12-06, 8892eba)
 - 🎨 Potion sort: the bottles look even more like real glass, with a new frost when a vial is corked.
 - 🔊 Potion sort: a new pouring sound.
