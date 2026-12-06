@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.24 (2026-12-06, bfbb6c5)
+- Small improvements and fixes.
+
 ## 0.23 (2026-12-06, 6d11a4d)
 - Word Search: the word list reads down each column first, then across (Duane, 12/5). Same on the web Hub.
 - Word Search: once solved, the hidden phrase moves up just above the end buttons (the crossed-off list and Hint go), instead of sitting under them (Duane, 12/5). Web Hub too.
