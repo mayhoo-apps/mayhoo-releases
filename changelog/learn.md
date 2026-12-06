@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.62 (2026-12-06, a9f7b58)
+- Updated a support library Google Play flagged as out of date.
+
 ## 0.61 (2026-12-05, 1d5a220)
 - Math Flash: your streak shows on the Math Flash tile.
 
