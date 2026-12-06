@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.25 (2026-12-06, 8892eba)
+- 🎉 Word of the Day: a new line at the top of the menu. Tap it to see how to say the word, what it means and two examples, and hear it with Say it or Slowly.
+
 ## 0.24 (2026-12-06, bfbb6c5)
 - Small improvements and fixes.
 
