@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.90 (2026-12-06, 4cb11a3)
+- 🎨 Tube sort: when a tube seals, its balls dissolve into frost of their color under the gold cap.
+
 ## 0.89 (2026-12-06, 48c9c38)
 - ✨ Super tubes, rebuilt: a tall tube in the middle holds 12 balls, with small tubes on each side (3 a side at first, up to 9 a side). Colors fill several tubes, and the tall tube takes 12 of one color.
 - Tube sort: Mystery tubes is now part of Classic. Every third level from level 7 has "?" balls.
