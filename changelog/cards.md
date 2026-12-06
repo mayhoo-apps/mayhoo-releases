@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.141 (2026-12-06, 56827e8)
+- Hootie gives a short reason again when it agrees with the usual play ("lead the A♦: it's the highest card left in its suit"). Euchre players lead off-suit aces more often.
+
 ## 0.140 (2026-12-06, 116c3b1)
 - Hootie's hints are shorter: point figures only show when one move is clearly better.
 
