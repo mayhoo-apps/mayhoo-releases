@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.88 (2026-12-06, 4db374c)
+- Picture Snap: Mix keeps joined pieces together and moves them as one, and pieces already in place stay put.
+- Picture Snap: a single piece dropped where it would split joined pieces doesn't go: the joined pieces flash red instead. A group you move pushes joined pieces aside, still joined, with loose pieces making room.
+- Picture Snap: when joined pieces block your drop twice in a row, the game suggests Mix.
+
 ## 0.87 (2026-12-04, 562bb9b)
 - A game you leave before making a move no longer shows up as one to continue.
 
