@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.160 (2026-12-06, 5dc6ebb)
+- Hand and Foot: our books and their books each show the total points on the table.
+
 ## 0.158 (2026-12-04, 562bb9b)
 - A game you leave before making a move no longer shows up as one to continue.
 
