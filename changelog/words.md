@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.26 (2026-12-06, e88ac9b)
+- Word of the Day: a little calendar in the card's top right corner shows past words back to Dec 1. Tap a day to see its word; days you've looked at are filled in.
+
 ## 0.25 (2026-12-06, 8892eba)
 - 🎉 Word of the Day: a new line at the top of the menu. Tap it to see how to say the word, what it means and two examples, and hear it with Say it or Slowly.
 
