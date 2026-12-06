@@ -2,6 +2,13 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.89 (2026-12-06, 48c9c38)
+- ✨ Super tubes, rebuilt: a tall tube in the middle holds 12 balls, with small tubes on each side (3 a side at first, up to 9 a side). Colors fill several tubes, and the tall tube takes 12 of one color.
+- Tube sort: Mystery tubes is now part of Classic. Every third level from level 7 has "?" balls.
+- Tube sort: from level 20, some colors fill two tubes, so levels keep growing.
+- 🎨 Tube sort: a finished tube gets a gold cap and frosted glass, and is sealed: nothing goes in or out.
+- Pocket Change is harder: from the 9s on the box has one slot per coin in play, with no spare. Drops bring every coin from 1 up again, about equally often, into all but a slot or two. Now and then a drop finishes a merge for you.
+
 ## 0.88 (2026-12-06, 4db374c)
 - Picture Snap: Mix keeps joined pieces together and moves them as one, and pieces already in place stay put.
 - Picture Snap: a single piece dropped where it would split joined pieces doesn't go: the joined pieces flash red instead. A group you move pushes joined pieces aside, still joined, with loose pieces making room.
