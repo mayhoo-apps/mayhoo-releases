@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.122 (2026-12-07, 4cba3fc)
+- Circuits is easier to read: the circuit-board picture is dimmer, the words above the board sit on a soft dark panel, and the gold lines in the grid are fainter.
+
 ## 0.121 (2026-12-07, 8050787)
 - Circuits: the board now sits on a full circuit board, with faint gold traces, solder pads and little chips from top to bottom.
 
