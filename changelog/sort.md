@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.97 (2026-12-07, a78d6c6)
+- Potion Sort: a hidden potion is now a swirling rainbow with a dark "?" that's easy to see.
+- Potion Sort: each bottle has its own frost and bubbles, so no two look alike.
+
 ## 0.96 (2026-12-06, a9f7b58)
 - 🔊 Potion sort: the pour no longer starts with a high clink.
 
