@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.121 (2026-12-07, 8050787)
+- Circuits: the board now sits on a full circuit board, with faint gold traces, solder pads and little chips from top to bottom.
+
 ## 0.120 (2026-12-06, e88ac9b)
 - Sunday's Daily Stitchwork is a quick 10×10 picture instead of 15×15, so a long puzzle doesn't put your streak at risk.
 
