@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.113 (2026-12-08, 71032e9)
+- The tip jar now asks now and then, like the other Mayhoo apps. If you have tipped, you get a thank-you instead.
+
 ## 0.112 (2026-12-03, 4e0982c)
 - ⇅ Arrange your games: tap Arrange under the menu, the tiles wiggle, drag them where you want, then Done.
 
