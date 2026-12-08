@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.124 (2026-12-08, a52d267)
+- If you have tipped, the occasional tip reminder is now a thank-you instead.
+
 ## 0.123 (2026-12-08, 38841c6)
 - Loose Ends: the ribbons now look like real shoelaces, with plastic tips and metal eyelets.
 
