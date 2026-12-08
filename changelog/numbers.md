@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.43 (2026-12-08, 3577a11)
+- If you've tipped before, the thank-you note has new words, and a small "Tip again" link sits off to the side so it never looks required.
+
 ## 0.42 (2026-12-08, b2e0a3f)
 - If you have tipped, the occasional tip reminder is now a thank-you instead.
 
