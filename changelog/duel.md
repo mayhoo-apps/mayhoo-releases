@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.48 (2026-12-08, 71032e9)
+- The tip jar now asks now and then, like the other Mayhoo apps. If you have tipped, you get a thank-you instead.
+
 ## 0.47 (2026-12-04, 8bac691)
 - A game you leave before making a move no longer shows up as one to continue.
 
