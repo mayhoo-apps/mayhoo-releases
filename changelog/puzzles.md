@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.126 (2026-12-08, 6432378)
+- If you've tipped before, the thank-you note has new words, and a small "Tip again" link sits off to the side so it never looks required.
+
 ## 0.125 (2026-12-08, a3c2a6c)
 - Loose Ends now comes right after Escape the Lot in the menu (unless you've arranged your own order).
 - Loose Ends: a lace you pull now lifts off the block and flies away.
