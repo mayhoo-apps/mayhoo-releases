@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.67 (2026-12-08, 252b3e1)
+- If you have tipped, the occasional tip reminder is now a thank-you instead.
+
 ## 0.66 (2026-12-06, 8892eba)
 - Small updates to the How it works cards.
 
