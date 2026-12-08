@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.164 (2026-12-08, 252b3e1)
+- If you have tipped, the occasional tip reminder is now a thank-you instead.
+
 ## 0.163 (2026-12-06, 3a67104)
 - Rummy 500: the stock and discard pile sit in the middle of the table, like the other games.
 
