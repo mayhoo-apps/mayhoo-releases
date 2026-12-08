@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.29 (2026-12-08, b2e0a3f)
+- If you have tipped, the occasional tip reminder is now a thank-you instead.
+
 ## 0.28 (2026-12-06, 4ffd5fa)
 - Hunch: tap any square of the word you're typing to fix just that letter. A gold outline shows where the next letter goes.
 - Hunch: Delete is now on the left of the bottom keyboard row and Enter on the right.
