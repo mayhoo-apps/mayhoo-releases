@@ -2,6 +2,12 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.37 (2026-12-08, 4fe2c9d)
+- Reversi: your opponent's picture at the top wears their disc color, and yours shows under the board.
+- Chinese checkers: Undo is the small circular arrow by the ?, and Hootie speaks up on his own when you have him on.
+- Chinese checkers: each player's name sits on a dark tag with their face, so it's easy to read, and the orange marbles lost their white edge.
+- If you've tipped before, the thank-you note has new words, and a small "Tip again" link sits off to the side so it never looks required.
+
 ## 0.36 (2026-12-08, a28666e)
 - 🎉 Go: the real game on 9×9, 13×13 or the full 19×19 board, against the cast or a friend. Pinch to zoom, and the app counts the score at the end.
 - 🎉 Reversi: flip your opponent's discs on an emerald board.
