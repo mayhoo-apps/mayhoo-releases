@@ -2,6 +2,50 @@
  {
   "assets": [
    {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261208-1959-words-v0.30/mayhoo-words-0.30.apk",
+    "name": "mayhoo-words-0.30.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261208-1959-words-v0.30"
+ },
+ {
+  "assets": [
+   {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261208-1957-sort-v0.99/mayhoo-sort-0.99.apk",
+    "name": "mayhoo-sort-0.99.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261208-1957-sort-v0.99"
+ },
+ {
+  "assets": [
+   {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261208-1955-numbers-v0.43/mayhoo-numbers-0.43.apk",
+    "name": "mayhoo-numbers-0.43.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261208-1955-numbers-v0.43"
+ },
+ {
+  "assets": [
+   {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261208-1953-tiles-v0.41/mayhoo-tiles-0.41.apk",
+    "name": "mayhoo-tiles-0.41.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261208-1953-tiles-v0.41"
+ },
+ {
+  "assets": [
+   {
     "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261208-1943-dice-v0.56/mayhoo-dice-0.56.apk",
     "name": "mayhoo-dice-0.56.apk"
    }
@@ -321,28 +365,6 @@
  {
   "assets": [
    {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261206-2146-sort-v0.96/mayhoo-sort-0.96.apk",
-    "name": "mayhoo-sort-0.96.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261206-2146-sort-v0.96"
- },
- {
-  "assets": [
-   {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261206-2136-words-v0.27/mayhoo-words-0.27.apk",
-    "name": "mayhoo-words-0.27.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261206-2136-words-v0.27"
- },
- {
-  "assets": [
-   {
     "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261206-2055-hub-v0.97/mayhoo-hub-0.97.apk",
     "name": "mayhoo-hub-0.97.apk"
    }
@@ -361,17 +383,6 @@
   "draft": false,
   "prerelease": false,
   "tag_name": "20261206-2021-hub-v0.96"
- },
- {
-  "assets": [
-   {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261206-1939-numbers-v0.40/mayhoo-numbers-0.40.apk",
-    "name": "mayhoo-numbers-0.40.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261206-1939-numbers-v0.40"
  },
  {
   "assets": [
@@ -460,17 +471,6 @@
   "draft": false,
   "prerelease": false,
   "tag_name": "20261204-0728-arcade-v0.25"
- },
- {
-  "assets": [
-   {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261204-0718-tiles-v0.38/mayhoo-tiles-0.38.apk",
-    "name": "mayhoo-tiles-0.38.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261204-0718-tiles-v0.38"
  },
  {
   "assets": [
