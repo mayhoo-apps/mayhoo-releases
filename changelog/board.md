@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.36 (2026-12-08, a28666e)
+- 🎉 Go: the real game on 9×9, 13×13 or the full 19×19 board, against the cast or a friend. Pinch to zoom, and the app counts the score at the end.
+- 🎉 Reversi: flip your opponent's discs on an emerald board.
+- 🎉 Chinese checkers: race your ten marbles across the star, against 1, 2 or 5 of the cast, or 2 to 6 people.
+
 ## 0.35 (2026-12-08, 71032e9)
 - If you have tipped, the occasional tip reminder is now a thank-you instead.
 
