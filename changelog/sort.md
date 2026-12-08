@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.98 (2026-12-08, b2e0a3f)
+- If you have tipped, the occasional tip reminder is now a thank-you instead.
+
 ## 0.97 (2026-12-07, a78d6c6)
 - Potion Sort: a hidden potion is now a swirling rainbow with a dark "?" that's easy to see.
 - Potion Sort: each bottle has its own frost and bubbles, so no two look alike.
