@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.125 (2026-12-08, a3c2a6c)
+- Loose Ends now comes right after Escape the Lot in the menu (unless you've arranged your own order).
+- Loose Ends: a lace you pull now lifts off the block and flies away.
+- Loose Ends: the cube now comes first, at level 9, and the pyramids come after the 4×4 cubes, at levels 14 to 17.
+
 ## 0.124 (2026-12-08, a52d267)
 - If you have tipped, the occasional tip reminder is now a thank-you instead.
 
