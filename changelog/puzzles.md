@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.123 (2026-12-08, 38841c6)
+- Loose Ends: the ribbons now look like real shoelaces, with plastic tips and metal eyelets.
+
 ## 0.122 (2026-12-07, 4cba3fc)
 - Circuits is easier to read: the circuit-board picture is dimmer, the words above the board sit on a soft dark panel, and the gold lines in the grid are fainter.
 
