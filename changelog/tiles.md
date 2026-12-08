@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.40 (2026-12-08, b2e0a3f)
+- If you have tipped, the occasional tip reminder is now a thank-you instead.
+
 ## 0.39 (2026-12-04, 562bb9b)
 - A game you leave before making a move no longer shows up as one to continue.
 
