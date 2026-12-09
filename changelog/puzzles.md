@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.128 (2026-12-09, a5294c8)
+- ✨ Loose Ends: brass studs from level 34. A lace stops when its tip reaches one; tap it again to send it on. A giant, tightly packed cube at level 55 and about every 25 levels after that.
+
 ## 0.127 (2026-12-09, 221b484)
 - Every puzzle board sits higher on the screen and reaches closer to the sides, so puzzles get bigger squares. Stitchwork's clue numbers sit a little tighter so the picture gets more of the width.
 - The level, size and timer now sit just under the game's name at the top, so the name isn't shown twice and the puzzle has more room. Tap that line to copy the puzzle for a friend.
