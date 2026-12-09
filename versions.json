@@ -2,6 +2,17 @@
  {
   "assets": [
    {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261209-2035-puzzles-v0.128/mayhoo-puzzles-0.128.apk",
+    "name": "mayhoo-puzzles-0.128.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261209-2035-puzzles-v0.128"
+ },
+ {
+  "assets": [
+   {
     "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261209-0609-words-v0.32/mayhoo-words-0.32.apk",
     "name": "mayhoo-words-0.32.apk"
    }
@@ -207,17 +218,6 @@
   "draft": false,
   "prerelease": false,
   "tag_name": "20261208-1938-cards-v0.144"
- },
- {
-  "assets": [
-   {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261208-1556-puzzles-v0.125/mayhoo-puzzles-0.125.apk",
-    "name": "mayhoo-puzzles-0.125.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261208-1556-puzzles-v0.125"
  },
  {
   "assets": [
