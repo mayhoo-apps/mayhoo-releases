@@ -2,6 +2,12 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.127 (2026-12-09, 221b484)
+- Every puzzle board sits higher on the screen and reaches closer to the sides, so puzzles get bigger squares. Stitchwork's clue numbers sit a little tighter so the picture gets more of the width.
+- The level, size and timer now sit just under the game's name at the top, so the name isn't shown twice and the puzzle has more room. Tap that line to copy the puzzle for a friend.
+- ✨ Loose Ends: pinch with two fingers to make the block bigger, and slide it around to see every lace up close.
+- The "More help" card at the end of each game's tips now shows only once per app.
+
 ## 0.126 (2026-12-08, 6432378)
 - If you've tipped before, the thank-you note has new words, and a small "Tip again" link sits off to the side so it never looks required.
 
