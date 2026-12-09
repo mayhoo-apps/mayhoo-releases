@@ -2,6 +2,12 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.31 (2026-12-09, 40d1ddc)
+- Word Search: a word that starts at the right or left edge of the board circles on the first try, instead of the screen trying to go back.
+- Honeycomb shows how much of the day's points you have next to your score, and it turns green with a check once you reach 30% and the day counts.
+- ✨ Word Search: every Sunday from Dec 20 brings a bigger board with 14 words and a longer hidden phrase.
+- The "More help" card at the end of each game's tips now shows only once per app.
+
 ## 0.30 (2026-12-08, 3577a11)
 - If you've tipped before, the thank-you note has new words, and a small "Tip again" link sits off to the side so it never looks required.
 
