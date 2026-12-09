@@ -2,6 +2,12 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.32 (2026-12-09, d37bb83)
+- ✨ Word Search goes back to Oct 1: 61 new puzzles to play from the calendar or "Older puzzle" right away.
+- Word Search: no rude words hiding in any grid where the letters cross; 70 boards were remade with the same words and phrase.
+- Honeycomb: the found-words box is bigger and shows your words in columns, A to Z, with the seven-letter ones in gold.
+- Honeycomb and Hunch no longer call "spices", "escorts" or "snatched" not nice.
+
 ## 0.31 (2026-12-09, 40d1ddc)
 - Word Search: a word that starts at the right or left edge of the board circles on the first try, instead of the screen trying to go back.
 - Honeycomb shows how much of the day's points you have next to your score, and it turns green with a check once you reach 30% and the day counts.
