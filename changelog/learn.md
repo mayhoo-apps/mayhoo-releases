@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.65 (2026-12-09, 61f477f)
+- Balance Level 7: Hootie's words now talk about bags, not boxes.
+
 ## 0.64 (2026-12-09, 53c0643)
 - ✨ Balance Level 9, Take a scale away: take a whole scale off the other one to make the bags disappear.
 
