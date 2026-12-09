@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.64 (2026-12-09, 53c0643)
+- ✨ Balance Level 9, Take a scale away: take a whole scale off the other one to make the bags disappear.
+
 ## 0.63 (2026-12-09, c0e78a5)
 - ✨ Balance has two new levels with a second mystery, the bag: Boxes and bags, and Two scales, where you find a bag on one scale and swap it into the other.
 - The "More help" card at the end of each game's tips now shows only once per app.
