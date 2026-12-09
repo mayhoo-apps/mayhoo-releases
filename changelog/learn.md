@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.63 (2026-12-09, c0e78a5)
+- ✨ Balance has two new levels with a second mystery, the bag: Boxes and bags, and Two scales, where you find a bag on one scale and swap it into the other.
+- The "More help" card at the end of each game's tips now shows only once per app.
+
 ## 0.62 (2026-12-06, a9f7b58)
 - Updated a support library Google Play flagged as out of date.
 
