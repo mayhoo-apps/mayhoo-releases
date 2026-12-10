@@ -2,6 +2,17 @@
  {
   "assets": [
    {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261210-1835-sports-v0.2/mayhoo-sports-0.2.apk",
+    "name": "mayhoo-sports-0.2.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261210-1835-sports-v0.2"
+ },
+ {
+  "assets": [
+   {
     "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261210-1804-hub-v0.98/mayhoo-hub-0.98.apk",
     "name": "mayhoo-hub-0.98.apk"
    }
