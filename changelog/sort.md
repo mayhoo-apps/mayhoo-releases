@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.102 (2026-12-10, 73f8123)
+- Acorn Pop: the first levels now start with acorns.
+
 ## 0.101 (2026-12-10, 58311d5)
 - Acorn Pop: the two ways to play are now called Counted moves and Infinite moves.
 
