@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.9 (2026-12-10, 3985066)
+- Bowling, Cornhole and Disc Golf (swing play): a power meter at the side fills as you swing, and a white line holds your best. In Cornhole a green stretch shows the power that lands on the board.
+- Cornhole: when a bag lands on the board, the picture cuts to straight overhead in slow motion so you can watch it slide, catch the rim and drop in. A bag sliding over the hole's edge now tips toward it.
+
 ## 0.8 (2026-12-10, 4ca66e3)
 - Bowling, Cornhole and Disc Golf: sliding your finger to aim and lifting it no longer throws. It takes a real swing.
 - 🎉 Pool: 8-ball on a felt table. Aim from above, then the view drops in behind the cue ball: put your finger where you want to hit it and poke the phone like a cue. Click, clack, drop. Play Hootie, a friend, or clear the table on your own.
