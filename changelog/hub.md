@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.99 (2026-12-10, 8aef35d)
+- Mayhoo Sports now has five games, with Driving Range and Phone Putt (mini golf).
+
 ## 0.98 (2026-12-10, c872b54)
 - 🎉 New app: Mayhoo Sports, with Mini Golf, Bowling, Cornhole and Sixer. Swing your phone to play, or play on the screen.
 - The "More help" card at the end of each game's tips now shows only once per app.
