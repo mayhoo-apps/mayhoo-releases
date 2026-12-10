@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.101 (2026-12-10, 4ca66e3)
+- Mayhoo Sports now has Pool.
+
 ## 0.100 (2026-12-10, 28c16cc)
 - Mayhoo Sports now has Disc Golf.
 
