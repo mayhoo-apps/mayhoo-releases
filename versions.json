@@ -2,6 +2,17 @@
  {
   "assets": [
    {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261210-0048-sort-v0.101/mayhoo-sort-0.101.apk",
+    "name": "mayhoo-sort-0.101.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261210-0048-sort-v0.101"
+ },
+ {
+  "assets": [
+   {
     "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261210-0029-sort-v0.100/mayhoo-sort-0.100.apk",
     "name": "mayhoo-sort-0.100.apk"
    }
@@ -328,17 +339,6 @@
   "draft": false,
   "prerelease": false,
   "tag_name": "20261208-0856-board-v0.35"
- },
- {
-  "assets": [
-   {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261208-0841-sort-v0.98/mayhoo-sort-0.98.apk",
-    "name": "mayhoo-sort-0.98.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261208-0841-sort-v0.98"
  },
  {
   "assets": [
