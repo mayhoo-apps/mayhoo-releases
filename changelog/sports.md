@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.7 (2026-12-10, 55915d5)
+- The home bar hides while you play, so a thumb sliding off the bottom of the screen mid-swing no longer leaves the game. Swipe up twice to go home.
+- Sixer (cricket): your swing now counts without a big backswing. Before, many swings never hit.
+- Phone Putt: match your swing to the dot. A dot far out wants a big swing, a dot close in just a little tap.
+
 ## 0.6 (2026-12-10, b5cc60b)
 - ✨ Sixer (cricket) is a tempo game now: two beats, then hit the ball on the third, the same gap again. Hootie mixes slower and quicker balls, so the beat changes.
 
