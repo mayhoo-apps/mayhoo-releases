@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.67 (2026-12-10, 3ed8b93)
+- Balance: the Swap buttons show pictures of the box, bag and acorns.
+
 ## 0.66 (2026-12-10, 9afd7d9)
 - Balance: the Swap buttons now say what they do, like "Swap each box for 3 acorns".
 
