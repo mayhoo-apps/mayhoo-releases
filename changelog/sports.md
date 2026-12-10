@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.4 (2026-12-10, 28c16cc)
+- 🎉 Disc Golf: throw a disc through a pine park at the chains. Let go early and it turns left, late and it turns right. Fewest throws wins.
+
 ## 0.3 (2026-12-10, 8aef35d)
 - 🎨 New pictures show how to hold the phone for each game, and the safety reminder shows the grip: thumb on the screen, then lift only your thumb.
 - The "Don't throw your phone" reminder now shows every time you open the app.
