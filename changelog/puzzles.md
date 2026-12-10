@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.130 (2026-12-10, 06a1a41)
+- Loose Ends: laces fly off a little quicker.
+- Acorns is now called "Acorns (and Leaves)" in the rules and descriptions, and its tile says "and Leaves" in small letters under the name.
+
 ## 0.129 (2026-12-10, b256209)
 - Loose Ends: a lace that stops on a brass stud now lines up neatly with the rest of the lace.
 
