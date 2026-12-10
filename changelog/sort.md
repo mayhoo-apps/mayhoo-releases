@@ -2,6 +2,13 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.100 (2026-12-10, 76af4bb)
+- 🎉 New game: Acorn Pop, a match-3 in the woods. Swap neighbours to line up three, with charged pieces, bursts, owls and lucky clovers, moss and shaped boards, and a mouse the owl catches. Levels 1 to 30, plus Just play with no move limit.
+- Pocket Change: tools come later in the game: the hammer from the start, the extra slot from level 20, swap from level 40 and remove from level 60.
+- Blaster sort: blasters come in shapes by how many shots they start with, from a squirt pistol (5 or fewer) and a teardrop (10 or fewer) up to a cannon on a base (21 to 40) and a turret on wheels (more than 40), and the middle ones turn at three different angles, so the rows don't all look alike. Hidden ? blasters keep the plain shape.
+- ⚡ Pocket Change: when a full box retires its smallest coins, lightning zaps them: a little bolt strikes each one, crackling, until they're all gone.
+- The "More help" card at the end of each game's tips now shows only once per app.
+
 ## 0.99 (2026-12-08, 3577a11)
 - If you've tipped before, the thank-you note has new words, and a small "Tip again" link sits off to the side so it never looks required.
 
