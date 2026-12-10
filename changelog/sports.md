@@ -2,6 +2,14 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.3 (2026-12-10, 8aef35d)
+- 🎨 New pictures show how to hold the phone for each game, and the safety reminder shows the grip: thumb on the screen, then lift only your thumb.
+- The "Don't throw your phone" reminder now shows every time you open the app.
+- Bowling and Cornhole: grip the phone with your thumb on the screen, and lift only your thumb to let go.
+- The back arrow asks before leaving a game, so a thumb near the top of the screen can't quit by accident.
+- 🎉 Driving Range: three drives each down a sunny range. Swing the phone like a club, or pull back on the screen. Longest total wins; stay inside the white stakes.
+- Mini Golf is now called Phone Putt.
+
 ## 0.2 (2026-12-10, 66bb662)
 - Fixed a crash that could close the app mid-swing.
 - ✨ Bowling and Cornhole: hold your finger anywhere on the screen while you swing, then lift it to let go. No more pad.
