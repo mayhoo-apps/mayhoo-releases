@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.8 (2026-12-10, 4ca66e3)
+- Bowling, Cornhole and Disc Golf: sliding your finger to aim and lifting it no longer throws. It takes a real swing.
+- 🎉 Pool: 8-ball on a felt table. Aim from above, then the view drops in behind the cue ball: put your finger where you want to hit it and poke the phone like a cue. Click, clack, drop. Play Hootie, a friend, or clear the table on your own.
+- Sixer (cricket) speaks plainly now: runs, outs and balls instead of "0 for 3 off 1.1 overs", and a game on your own no longer cheers a score of 0.
+
 ## 0.7 (2026-12-10, 55915d5)
 - The home bar hides while you play, so a thumb sliding off the bottom of the screen mid-swing no longer leaves the game. Swipe up twice to go home.
 - Sixer (cricket): your swing now counts without a big backswing. Before, many swings never hit.
