@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.129 (2026-12-10, b256209)
+- Loose Ends: a lace that stops on a brass stud now lines up neatly with the rest of the lace.
+
 ## 0.128 (2026-12-09, a5294c8)
 - ✨ Loose Ends: brass studs from level 34. A lace stops when its tip reaches one; tap it again to send it on. A giant, tightly packed cube at level 55 and about every 25 levels after that.
 
