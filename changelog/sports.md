@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.10 (2026-12-10, 7b19d80)
+- ✨ Sixer (cricket): a hit now cracks off the bat, then the view cuts overhead to watch it fly. Owl fielders chase the ball down and throw it back, or run under it for a catch. A six sails over the rope before the call, with a cheer. Every hit goes somewhere different. 🔊 New bat, catch, stumps and crowd sounds.
+- Driving Range (swing play): the curve now comes from rolling your wrists through the swing, and a swing with steady wrists flies straight. Before, every drive pulled left.
+- Disc Golf: three discs. A driver goes far, a midrange in between, a putter only a short way. The game hands you the one that suits the distance, and you can tap to change it, so a soft throw close in no longer sails past the basket.
+
 ## 0.9 (2026-12-10, 3985066)
 - Bowling, Cornhole and Disc Golf (swing play): a power meter at the side fills as you swing, and a white line holds your best. In Cornhole a green stretch shows the power that lands on the board.
 - Cornhole: when a bag lands on the board, the picture cuts to straight overhead in slow motion so you can watch it slide, catch the rim and drop in. A bag sliding over the hole's edge now tips toward it.
