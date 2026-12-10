@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.5 (2026-12-10, 6d70da2)
+- Bowling and Cornhole: a swing now counts even if you lift your thumb a moment after your arm slows down. Before, many swings did nothing.
+- Cornhole: an easy underhand toss now reaches the board instead of flying long. A bag that misses gets a little flag, and the line says where it went, like "Long, 5 ft past the board".
+
 ## 0.4 (2026-12-10, 28c16cc)
 - 🎉 Disc Golf: throw a disc through a pine park at the chains. Let go early and it turns left, late and it turns right. Fewest throws wins.
 
