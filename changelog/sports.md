@@ -2,6 +2,14 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.11 (2026-12-10, 20e6760)
+- ✨ Pool: hold the phone flat, top edge forward, thumb on the cue ball, and push it straight forward like a cue. Lifting the phone or pulling it back no longer shoots. New picture showing the hold.
+- Pool: the balls you've potted sit in a tray under the table, solids on the left and stripes on the right, with your group marked. A ball that just went in glows. The ball clicks are shorter and softer, less like clinking bottles.
+- Pool: in the view from behind the cue ball, a ball sitting behind the cue ball no longer shows up out in front of it.
+- Sixer (cricket): "SIX!" now comes only after you see the ball clear the rope, "FOUR!" as it reaches the rope, and "CAUGHT!" just after the owl takes it.
+- Sixer (cricket): the calls use the real cricket words with a plain explanation under them, like "Left: you didn't swing" and "Swing and a miss". Sixer on your own is now Batting practice. How to play lists what each word means.
+- Disc Golf: a disc that hits a tree now knocks back off the trunk and tumbles to the ground while the tree shakes. A pull on the screen reaches full power wherever your finger starts. Within 18 m of the basket, swing play suggests the screen, which is easier for soft throws.
+
 ## 0.10 (2026-12-10, 7b19d80)
 - ✨ Sixer (cricket): a hit now cracks off the bat, then the view cuts overhead to watch it fly. Owl fielders chase the ball down and throw it back, or run under it for a catch. A six sails over the rope before the call, with a cheer. Every hit goes somewhere different. 🔊 New bat, catch, stumps and crowd sounds.
 - Driving Range (swing play): the curve now comes from rolling your wrists through the swing, and a swing with steady wrists flies straight. Before, every drive pulled left.
