@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.98 (2026-12-10, c872b54)
+- 🎉 New app: Mayhoo Sports, with Mini Golf, Bowling, Cornhole and Sixer. Swing your phone to play, or play on the screen.
+- The "More help" card at the end of each game's tips now shows only once per app.
+
 ## 0.97 (2026-12-06, 21f3774)
 - The "updates ready" box now waits until the How it works cards are done, so it no longer hides the first card.
 
