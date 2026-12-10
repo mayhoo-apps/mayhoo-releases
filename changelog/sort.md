@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.101 (2026-12-10, 58311d5)
+- Acorn Pop: the two ways to play are now called Counted moves and Infinite moves.
+
 ## 0.100 (2026-12-10, 76af4bb)
 - 🎉 New game: Acorn Pop, a match-3 in the woods. Swap neighbours to line up three, with charged pieces, bursts, owls and lucky clovers, moss and shaped boards, and a mouse the owl catches. Levels 1 to 30, plus Just play with no move limit.
 - Pocket Change: tools come later in the game: the hammer from the start, the extra slot from level 20, swap from level 40 and remove from level 60.
