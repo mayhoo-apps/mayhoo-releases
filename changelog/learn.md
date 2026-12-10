@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.66 (2026-12-10, 9afd7d9)
+- Balance: the Swap buttons now say what they do, like "Swap each box for 3 acorns".
+
 ## 0.65 (2026-12-09, 61f477f)
 - Balance Level 7: Hootie's words now talk about bags, not boxes.
 
