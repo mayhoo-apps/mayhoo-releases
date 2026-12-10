@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.6 (2026-12-10, b5cc60b)
+- ✨ Sixer (cricket) is a tempo game now: two beats, then hit the ball on the third, the same gap again. Hootie mixes slower and quicker balls, so the beat changes.
+
 ## 0.5 (2026-12-10, 6d70da2)
 - Bowling and Cornhole: a swing now counts even if you lift your thumb a moment after your arm slows down. Before, many swings did nothing.
 - Cornhole: an easy underhand toss now reaches the board instead of flying long. A bag that misses gets a little flag, and the line says where it went, like "Long, 5 ft past the board".
