@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.12 (2026-12-10, 710d42f)
+- 🔊 Bowling: STRIKE! and SPARE! pop up in big letters the moment the last pin falls, with sparks and a cheer, and the screen jolts when the ball hits the pins. New bowling sounds: the ball set down, a rolling rumble, the pin crash, single pin knocks and a gutter clunk.
+
 ## 0.11 (2026-12-10, 20e6760)
 - ✨ Pool: hold the phone flat, top edge forward, thumb on the cue ball, and push it straight forward like a cue. Lifting the phone or pulling it back no longer shoots. New picture showing the hold.
 - Pool: the balls you've potted sit in a tray under the table, solids on the left and stripes on the right, with your group marked. A ball that just went in glows. The ball clicks are shorter and softer, less like clinking bottles.
