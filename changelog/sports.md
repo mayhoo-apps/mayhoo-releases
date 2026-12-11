@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.32 (2026-12-11, d9bcb6c)
+- Owl Lake: missing the bite twice no longer leaves you on an empty lake. The cast ends and you can cast again. You also get two seconds to set the hook, up from one and a half.
+
 ## 0.31 (2026-12-11, 9e6e46b)
 - 🎉 New game: Owl Lake. Go fishing at eight places round the lake, from the dock, a rowboat, a pontoon and the shore. Touch the water to cast, wait for the bobber to go under, tap to set the hook, then spin the reel to wind it in. Ease off when the fish runs or the line snaps. The phone taps on a nibble, buzzes on the bite and rumbles as you wind. Five or ten casts, heaviest catch wins. Practice, play Hootie, or pass the phone among 2 to 6. Somewhere out there is Bassbiter.
 - Disc Golf: when you let go now really matters. Lift your thumb before your arm is at its fastest and the disc turns left; after, and it turns right. Before, most throws flew straight whatever you did.
