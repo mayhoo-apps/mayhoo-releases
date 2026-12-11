@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.132 (2026-12-11, a8bfdfb)
+- Slots: five spins count as one play for the occasional tip-jar reminder, so it comes up far less often on Hootie's Cherry Bell, Gem Nudge and Midnight Owl.
+
 ## 0.131 (2026-12-11, f03d089)
 - Texas Hold'em: Hootie names a straight or flush draw: how many cards make it, how many are still to come and your chance to hit.
 - Texas Hold'em: at a showdown, each player still in shows what they had under their name.
