@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.133 (2026-12-11, a437c31)
+- Video Poker: three hands count as one play for the tip-jar reminder.
+
 ## 0.132 (2026-12-11, a8bfdfb)
 - Slots: five spins count as one play for the occasional tip-jar reminder, so it comes up far less often on Hootie's Cherry Bell, Gem Nudge and Midnight Owl.
 
