@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.131 (2026-12-11, a8db777)
+- Loose Ends: zooming in and out is smooth on the giant cubes.
+
 ## 0.130 (2026-12-10, 06a1a41)
 - Loose Ends: laces fly off a little quicker.
 - Acorns is now called "Acorns (and Leaves)" in the rules and descriptions, and its tile says "and Leaves" in small letters under the name.
