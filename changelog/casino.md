@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.124 (2026-12-11, 6669151)
+- Hootie's Cherry Bell: the ? button no longer covers the sign.
+
 ## 0.123 (2026-12-11, 89c40e7)
 - Menu: table games first, then the slot machines.
 - ✨ Slots has a new name: Hootie's Cherry Bell.
