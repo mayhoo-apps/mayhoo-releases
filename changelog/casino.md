@@ -2,6 +2,13 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.119 (2026-12-11, 46402e3)
+- Texas Hold'em: when nobody has bet you get just Check and Bet; Fold shows up once there's a bet to call, and always folds.
+- Texas Hold'em: pick your bet from $0 with chips, so tapping $25 bets $25; your bet shows as you build it.
+- Texas Hold'em: your chips shown big, three full-width buttons, and what you put into a hand stays after you fold.
+- Texas Hold'em: "folded" and "out" stay on the seats until the next hand; bets no longer hide under cards; a card explains the blinds.
+- Texas Hold'em: players with a good memory notice how you play: fold a lot and they'll bluff you more, raise a lot and they'll call you down.
+
 ## 0.118 (2026-12-11, 5e96dac)
 - 🔊 Slots: win dings ring slower and longer, so a big win rings a good while.
 - 🔊 Gem Nudge: the nudge now ratchets and sparkles as the gem slides onto the line.
