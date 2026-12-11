@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.126 (2026-12-11, ae24548)
+- Texas Hold'em: no big "Meet the players" button when you sit down; tap a player's picture between hands to read about them.
+
 ## 0.125 (2026-12-11, 64c434e)
 - Midnight Owl: see where the lines go. Picking 1, 5, 10 or 20 lines draws them on the reels, and tapping the line count shows a chart of all 20.
 
