@@ -2,6 +2,23 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.30 (2026-12-11, 63fa640)
+- The phone button is now explained on a How it works card, the first time you open Sports and in every game's rules. The little yellow note is gone.
+- If you swing the phone a few times while screen controls are on, the game asks whether you want to switch to motion controls.
+- Every game now starts from the same card: Practice, vs Hootie or Multiplayer, then Start. Cornhole's four player team game is under Multiplayer.
+- Pool: the rules say "sink" a ball instead of "pot".
+- ✨ Disc Golf: the course is 24 holes now and every round draws a fresh set. Woods line both sides of each fairway, some holes have a creek to throw over or a river down one side (land in it and it costs a throw), and two bend round a stand of trees. Two white cones mark the tee, and each hole opens at the basket and flies back to the tee.
+- Disc Golf: only beating par gets the big call and confetti now.
+- Phone Putt: each round draws its holes at random. Sand slows the ball much more and kicks up a spray. On the windmill hole the view stays wide when you line up, so you can time the blades. 🔊 A real ball-in-the-cup sound.
+- Cornhole: the scores hang on wooden signs at the sides of the fence, lettered by hand.
+- Sixer: a four now arcs, lands with a puff, bounces twice and rolls to the rope with an owl chasing after it.
+- Pool: how hard you poke the phone now changes the shot. Before, almost any poke counted as full strength.
+- ✨ Hoops: shoot from anywhere out to half court. The court is wood now, the words sit over the top of the court so nothing jumps about, and a bigger wooden map shows where to pick your spot.
+- Hoops: shoot with two hands. Hold the phone like a ball with your other hand on its side, and keep it square: turning the phone as you push sends the shot left or right. The new picture in the rules shows the hold.
+- Hoops: a made shot now says SWISH! or GOOD! on the court, and a letter says whose it is. On Hootie's turn he stands at the spot and the ball stays out of sight until he shoots.
+- Hoops: Owl and Acorn on your own now count your misses as letters, and you can change game from the chip above the score without going back to the menu. 🔊 A real swish.
+- "Send swing log" is now "Send motion log".
+
 ## 0.29 (2026-12-11, 8af3dfc)
 - The note under the phone button now names the right controls, waits for the How it works cards to close, and is smaller so it hides less of the score.
 
