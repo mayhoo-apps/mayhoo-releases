@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.125 (2026-12-11, 64c434e)
+- Midnight Owl: see where the lines go. Picking 1, 5, 10 or 20 lines draws them on the reels, and tapping the line count shows a chart of all 20.
+
 ## 0.124 (2026-12-11, 6669151)
 - Hootie's Cherry Bell: the ? button no longer covers the sign.
 
