@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.42 (2026-12-11, a0518b1)
+- 🎉 New game: Mosaic. Take glazed tiles from the pottery trays and fill your stained-glass window, against 1 to 3 players.
+- 🎉 New game: Sunfield. Lay carved river stones on the garden board, matching color or picture on every side, and earn sun for extra moves. Play 1 to 3 others; first to play every tile wins.
+- The "More help" card at the end of each game's tips now shows only once per app.
+
 ## 0.41 (2026-12-08, 3577a11)
 - If you've tipped before, the thank-you note has new words, and a small "Tip again" link sits off to the side so it never looks required.
 
