@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.31 (2026-12-11, 9e6e46b)
+- 🎉 New game: Owl Lake. Go fishing at eight places round the lake, from the dock, a rowboat, a pontoon and the shore. Touch the water to cast, wait for the bobber to go under, tap to set the hook, then spin the reel to wind it in. Ease off when the fish runs or the line snaps. The phone taps on a nibble, buzzes on the bite and rumbles as you wind. Five or ten casts, heaviest catch wins. Practice, play Hootie, or pass the phone among 2 to 6. Somewhere out there is Bassbiter.
+- Disc Golf: when you let go now really matters. Lift your thumb before your arm is at its fastest and the disc turns left; after, and it turns right. Before, most throws flew straight whatever you did.
+
 ## 0.30 (2026-12-11, 63fa640)
 - The phone button is now explained on a How it works card, the first time you open Sports and in every game's rules. The little yellow note is gone.
 - If you swing the phone a few times while screen controls are on, the game asks whether you want to switch to motion controls.
