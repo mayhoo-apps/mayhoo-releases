@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.123 (2026-12-11, 89c40e7)
+- Menu: table games first, then the slot machines.
+- ✨ Slots has a new name: Hootie's Cherry Bell.
+
 ## 0.122 (2026-12-11, 38f5cc7)
 - 🎉 New slot machine: Midnight Owl. Five reels, three rows, up to 20 lines, wild owls and free spins.
 
