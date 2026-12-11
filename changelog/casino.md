@@ -2,6 +2,16 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.118 (2026-12-11, 5e96dac)
+- 🔊 Slots: win dings ring slower and longer, so a big win rings a good while.
+- 🔊 Gem Nudge: the nudge now ratchets and sparkles as the gem slides onto the line.
+- Gem Nudge: twice as many gems on the reels, so you'll see gems and nudges much more often (wins rebalanced to keep the same payback).
+- 🔊 Both slot machines play a little tune while the reels spin, ring a bell as each reel lands, and ring louder for a win.
+- Texas Hold'em: Fold, Check or Call, and Bet or Raise, which lets you pick any amount with chips (or ½ pot, Pot, All in).
+- Texas Hold'em: see who won, with their cards shown big in the middle, and what everyone still in had; your folded cards stay in view, dimmed.
+- Texas Hold'em: blinds are marked, and you can see how much you've put in this hand.
+- Slots: the pop-up shows what a spin did to your bank again.
+
 ## 0.117 (2026-12-11, 49300a4)
 - Mayhoo Slots: one cherry anywhere on the line now gets your coins back, and wins come more often.
 - Both slot machines pay back more (about 96%), and a win now shows the whole payout instead of the payout less your bet.
