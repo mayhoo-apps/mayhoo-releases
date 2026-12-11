@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.122 (2026-12-11, 38f5cc7)
+- 🎉 New slot machine: Midnight Owl. Five reels, three rows, up to 20 lines, wild owls and free spins.
+
 ## 0.121 (2026-12-11, 088f554)
 - Texas Hold'em: after you bet or raise, your next turn opens on Fold / Call / Raise again, not the bet picker.
 
