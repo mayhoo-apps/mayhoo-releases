@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.15 (2026-12-11, 3689db7)
+- Pool: in poke play, a thumb that slides sideways on the ball as you push pulls the shot off line, so a steady hand matters.
+- Pool: the game listens for your push as soon as you tap Ready, and a push counts with the phone held sideways too. If a push won't take, drag your thumb down from the ball and let go to shoot as on the screen.
+
 ## 0.14 (2026-12-11, a13a786)
 - Disc Golf: a quick wrist flick no longer counts as a full throw, so soft throws land short instead of sailing past the basket. Each throw now says how far it went.
 - Pool: the push works with the phone flat (top edge forward) or held upright facing you. A gentler push is enough, and your thumb can leave the screen just before the push. Ready sits in the middle under your thumb. Dots after SOLIDS and STRIPES show balls made, and the status says which balls are yours.
