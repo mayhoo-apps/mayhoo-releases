@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.120 (2026-12-11, 4ace07a)
+- Casino menu: your bank and "play money only" share one line, so the games start higher.
+- 🔊 Slots: a crisp ding, ding, ding, ding when you win; machines start at the $1 coin.
+- Texas Hold'em: the winner's picture shows in the win banner, and when a hand has a side pot the banner says which pot each player won. Chips nobody could match just go back to their owner (no more odd small "wins").
+
 ## 0.119 (2026-12-11, 46402e3)
 - Texas Hold'em: when nobody has bet you get just Check and Bet; Fold shows up once there's a bet to call, and always folds.
 - Texas Hold'em: pick your bet from $0 with chips, so tapping $25 bets $25; your bet shows as you build it.
