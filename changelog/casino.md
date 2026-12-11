@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.116 (2026-12-11, 35dedab)
+- 🎉 New game: Texas Hold'em. Buy in from your bank and play no-limit against five of the house players, each with their own style: bold ones raise, careful ones wait for a real hand, tricky ones bluff. Ask Hootie for your odds.
+
 ## 0.115 (2026-12-11, 4c12dc8)
 - 🎉 New slot machine: Gem Nudge. Wild gems double your win, and a gem that stops just above or below the line nudges onto it. Find it under Slots.
 - The "More help" card at the end of each game's tips now shows only once per app.
