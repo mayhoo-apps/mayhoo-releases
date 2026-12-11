@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.26 (2026-12-11, d58a839)
+- "Send swing log" moved out of every game's menu into Settings, under Motion play.
+- 🎉 Phone Putt: the course got its mini golf toys. A turning windmill to time, a pipe that shoots your ball across the garden, a pond, sand bunkers, a hill and an owl that paces the green. Holes 1 and 4 are new, and four more gained a twist.
+- Phone Putt and Disc Golf: the line at the top no longer runs off the sides of the screen; scores sit on their own line.
+
 ## 0.25 (2026-12-11, dd6a78b)
 - 🎉 Phone Putt: a course of nine holes. Putt round owls standing on the green, through a field of bumper posts, past a fountain and down a zigzag. Play a round of 3 or 9 with a scorecard between holes.
 - ✨ New setup card for Bowling, Disc Golf and Phone Putt: pick how long, then practice, vs Hootie or multiplayer for 2 to 6 players before you start.
