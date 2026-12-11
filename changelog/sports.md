@@ -2,6 +2,12 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.24 (2026-12-11, fbc2778)
+- Pool: the balls you've made fill in from the outer end in the order they dropped, with how many are left beside each side's name. The ones from your last shot keep a glow.
+- Pool: the cue draws back on the screen as you draw the phone back.
+- Pool: pulling back no longer sets off a weak shot before your real push.
+- Sixer: sixes are back for a hard swing, and a lofted four now drops short, bounces twice and runs to the rope.
+
 ## 0.23 (2026-12-11, 2a36677)
 - Phone Putt: moved the phone after the ready buzz? Hold still again and it buzzes again, ready from there. No more swings that do nothing.
 - Phone Putt: a putt hit too hard skips over the hole more often.
