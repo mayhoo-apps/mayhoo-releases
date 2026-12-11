@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.102 (2026-12-11, 35dedab)
+- Casino has a new game, Texas Hold'em, with its own tile.
+
 ## 0.101 (2026-12-10, 4ca66e3)
 - Mayhoo Sports now has Pool.
 
