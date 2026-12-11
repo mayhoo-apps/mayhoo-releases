@@ -2,6 +2,16 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.21 (2026-12-11, b5ca877)
+- Cornhole: Teams, 4 players. Players 1 and 3 against Players 2 and 4, a partner at each board. Players 1 and 2 throw a bag each in turn, then Players 3 and 4 throw them back the next round.
+- Phone Putt, Bowling, Cornhole and Disc Golf: Ready and Play again sit a quarter of the way up the screen, like Sixer and Driving Range. Pool keeps its buttons under the table so they never cover a ball.
+- Sending the swing log takes what it sends off the log, so each send is new. After a long session, send again for the part before.
+- Disc Golf has wind: most rounds have a breeze, shown top right as an arrow and its strength. It carries a long throw sideways and hardly moves a putt.
+- The How it works cards only move on when you tap Next or Got it. A thumb resting on the card no longer closes them while you read.
+- Disc Golf: holing out calls it across the screen in big letters, BIRDIE! with "One under par" under it (also ace, eagle, par and bogey).
+- The swing log names the game on every line, with a header each time you change games.
+- Pool: what the last shot came to (a foul, who takes solids) stays on screen above the next instruction, instead of vanishing while you read it.
+
 ## 0.20 (2026-12-11, e8dcfc5)
 - Sixer: a six is harder to come by. Only a swing right on the beat clears the rope every time; a little off and it is more often a four.
 - Sixer: a lofted four now comes down inside the rope and bounces on to it, so it no longer looks like a six or a catch.
