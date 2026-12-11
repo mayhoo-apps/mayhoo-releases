@@ -2,6 +2,28 @@
  {
   "assets": [
    {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261211-0309-hub-v0.103/mayhoo-hub-0.103.apk",
+    "name": "mayhoo-hub-0.103.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261211-0309-hub-v0.103"
+ },
+ {
+  "assets": [
+   {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261211-0307-casino-v0.117/mayhoo-casino-0.117.apk",
+    "name": "mayhoo-casino-0.117.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261211-0307-casino-v0.117"
+ },
+ {
+  "assets": [
+   {
     "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261211-0249-sports-v0.16/mayhoo-sports-0.16.apk",
     "name": "mayhoo-sports-0.16.apk"
    }
@@ -75,17 +97,6 @@
   "draft": false,
   "prerelease": false,
   "tag_name": "20261210-2144-hub-v0.101"
- },
- {
-  "assets": [
-   {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261210-2034-hub-v0.100/mayhoo-hub-0.100.apk",
-    "name": "mayhoo-hub-0.100.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261210-2034-hub-v0.100"
  },
  {
   "assets": [
@@ -207,17 +218,6 @@
   "draft": false,
   "prerelease": false,
   "tag_name": "20261209-0427-learn-v0.65"
- },
- {
-  "assets": [
-   {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261208-2024-casino-v0.114/mayhoo-casino-0.114.apk",
-    "name": "mayhoo-casino-0.114.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261208-2024-casino-v0.114"
  },
  {
   "assets": [
