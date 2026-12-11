@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.132 (2026-12-11, 738a32b)
+- Hoot's hoots are cleaner: the hiss behind them is gone.
+
 ## 0.131 (2026-12-11, a8db777)
 - Loose Ends: zooming in and out is smooth on the giant cubes.
 
