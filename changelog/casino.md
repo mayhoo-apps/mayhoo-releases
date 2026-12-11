@@ -2,6 +2,13 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.117 (2026-12-11, 49300a4)
+- Mayhoo Slots: one cherry anywhere on the line now gets your coins back, and wins come more often.
+- Both slot machines pay back more (about 96%), and a win now shows the whole payout instead of the payout less your bet.
+- Gem Nudge has its own picture on the Casino menu, and the space above both slot machines is plain again.
+- Texas Hold'em: everyone at the table plays at the same pace.
+- Texas Hold'em: Meet the players before you sit down, and tap anyone's picture between hands to read about them.
+
 ## 0.116 (2026-12-11, 35dedab)
 - 🎉 New game: Texas Hold'em. Buy in from your bank and play no-limit against five of the house players, each with their own style: bold ones raise, careful ones wait for a real hand, tricky ones bluff. Ask Hootie for your odds.
 
