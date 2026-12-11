@@ -2,6 +2,14 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.20 (2026-12-11, e8dcfc5)
+- Sixer: a six is harder to come by. Only a swing right on the beat clears the rope every time; a little off and it is more often a four.
+- Sixer: a lofted four now comes down inside the rope and bounces on to it, so it no longer looks like a six or a catch.
+- Driving Range reads the swing like Phone Putt now: take the club back, and the ball goes when the club comes back down to it. A twist or a wobble at the top no longer hits it.
+- Sixer and Driving Range: Take guard and Ready sit in the middle of the screen, under your thumb.
+- Pool: every ball has a gray spot under SOLIDS and STRIPES that fills in with the ball when it's made, so you can see what's left. Ready sits under the table again instead of over it.
+- Bowling: strikes happen now. A ball into the pocket beside the head pin carries all ten, because falling pins sweep their neighbours.
+
 ## 0.19 (2026-12-11, d98d580)
 - Phone Putt reads the swing a new way: take the putter back, and the ball is hit when the putter comes back to it. Small wobbles, a pause at the top, or setting the phone down no longer tap the ball.
 - Cornhole: everyone throws at the same board, so a bag can knock another on, off or in. Passing the phone, each player throws all four bags, then passes. Scores are on the back fence, Player 1 in blue and Player 2 in red.
