@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.29 (2026-12-11, 8af3dfc)
+- The note under the phone button now names the right controls, waits for the How it works cards to close, and is smaller so it hides less of the score.
+
 ## 0.28 (2026-12-11, 97eba84)
 - The phone button at the top of each game switches between swinging the phone and playing on the screen. A note under it now says so when a game opens, until you have used it. The Controls line on the main menu is gone.
 - Bowling: strikes are harder. The pocket that carries all ten is about half as wide as it was, a swing no longer always reads as full power, and the ball lands a touch differently each time.
