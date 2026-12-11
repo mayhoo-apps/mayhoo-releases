@@ -2,6 +2,13 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.13 (2026-12-11, 1dd7c7e)
+- Bowling: the ball's hook now eases in closer to the pins and is gentler, and a small wrist turn in your swing counts as straight, so the ball no longer swerves away at the end.
+- Cornhole: swing power is less touchy, so a normal toss lands on the board more easily.
+- Phone Putt: in swing play the putter draws back as you swing the phone back and comes through with you.
+- Driving Range: a hitch in your backswing no longer fires the shot early.
+- Sixer: the big word is the real cricket term (BOWLED!, CAUGHT!, SIX!, FOUR!, SINGLE, DOT BALL, BEATEN!, LEFT, EDGED) with what it means in smaller writing under it. A swing and a miss is now BEATEN!.
+
 ## 0.12 (2026-12-10, 710d42f)
 - 🔊 Bowling: STRIKE! and SPARE! pop up in big letters the moment the last pin falls, with sparks and a cheer, and the screen jolts when the ball hits the pins. New bowling sounds: the ball set down, a rolling rumble, the pin crash, single pin knocks and a gutter clunk.
 
