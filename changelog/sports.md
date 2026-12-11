@@ -2,6 +2,12 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.22 (2026-12-11, c3fe843)
+- Pool: pushes register now. On some phones the motion sensor drifted, so real pushes went unseen and then a stray shot fired at full power.
+- Sixer: how hard you swing matters. Only a really hard swing lofts the ball; an easier one keeps it along the ground.
+- 🔊 Bowling has real pin sounds: a proper crash when three or more pins go, a single wooden knock for one pin, and two knocks for two.
+- Disc Golf: BIRDIE! bursts on to the screen the way STRIKE! does in Bowling, with rays and sparks.
+
 ## 0.21 (2026-12-11, b5ca877)
 - Cornhole: Teams, 4 players. Players 1 and 3 against Players 2 and 4, a partner at each board. Players 1 and 2 throw a bag each in turn, then Players 3 and 4 throw them back the next round.
 - Phone Putt, Bowling, Cornhole and Disc Golf: Ready and Play again sit a quarter of the way up the screen, like Sixer and Driving Range. Pool keeps its buttons under the table so they never cover a ball.
