@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.43 (2026-12-11, b93d29d)
+- ✨ Mosaic: pick your window before each game. Classic, Surprise (a new pattern every game), Open (you choose each tile's spot), Gilded (gold spots score double) and Keystones (bigger bonuses). The pattern is easier to see.
+- Sunfield: six colors that are easy to tell apart, and wind tiles you can see.
+
 ## 0.42 (2026-12-11, a0518b1)
 - 🎉 New game: Mosaic. Take glazed tiles from the pottery trays and fill your stained-glass window, against 1 to 3 players.
 - 🎉 New game: Sunfield. Lay carved river stones on the garden board, matching color or picture on every side, and earn sun for extra moves. Play 1 to 3 others; first to play every tile wins.
