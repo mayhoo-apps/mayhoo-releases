@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.130 (2026-12-11, cb6a1ac)
+- Texas Hold'em: Hootie is less gloomy. For a cheap call he counts what you can win later, so he stops telling you to fold most hands before the flop.
+- Texas Hold'em: winning every chip at the table is a real moment now: a big gold banner over the table with your chips and the players you beat, a fanfare and two bursts of confetti.
+
 ## 0.129 (2026-12-11, 67b6fc5)
 - Texas Hold'em: if Hootie was showing when you tapped Raise, Back brings him back.
 - Hootie: shorter tips in Texas Hold'em, Craps and Baccarat so none get cut off, and closing his box no longer moves the line above it.
