@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.27 (2026-12-11, 388fb43)
+- 🎉 New game: Hoops. Shoot Free Throws for the most out of ten, or play Owl and Acorn: pick any spot on the court, and if your shot drops everyone else has to make it from there or take a letter. Spell O-W-L (short) or A-C-O-R-N (long) and you're out. Push the phone up like a shot or flick on the screen. Practice, play Hootie, or pass the phone among 2 to 6.
+
 ## 0.26 (2026-12-11, d58a839)
 - "Send swing log" moved out of every game's menu into Settings, under Motion play.
 - 🎉 Phone Putt: the course got its mini golf toys. A turning windmill to time, a pipe that shoots your ball across the garden, a pond, sand bunkers, a hill and an owl that paces the green. Holes 1 and 4 are new, and four more gained a twist.
