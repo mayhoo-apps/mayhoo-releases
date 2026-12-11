@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.28 (2026-12-11, 97eba84)
+- The phone button at the top of each game switches between swinging the phone and playing on the screen. A note under it now says so when a game opens, until you have used it. The Controls line on the main menu is gone.
+- Bowling: strikes are harder. The pocket that carries all ten is about half as wide as it was, a swing no longer always reads as full power, and the ball lands a touch differently each time.
+- Bowling: the score sheet looks like a real one, with a little square for each ball and three squares in the last frame, in the five frame game too.
+
 ## 0.27 (2026-12-11, 388fb43)
 - 🎉 New game: Hoops. Shoot Free Throws for the most out of ten, or play Owl and Acorn: pick any spot on the court, and if your shot drops everyone else has to make it from there or take a letter. Spell O-W-L (short) or A-C-O-R-N (long) and you're out. Push the phone up like a shot or flick on the screen. Practice, play Hootie, or pass the phone among 2 to 6.
 
