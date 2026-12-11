@@ -2,6 +2,13 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.19 (2026-12-11, d98d580)
+- Phone Putt reads the swing a new way: take the putter back, and the ball is hit when the putter comes back to it. Small wobbles, a pause at the top, or setting the phone down no longer tap the ball.
+- Cornhole: everyone throws at the same board, so a bag can knock another on, off or in. Passing the phone, each player throws all four bags, then passes. Scores are on the back fence, Player 1 in blue and Player 2 in red.
+- Ready, Take guard and Play again are big buttons over the bottom of the game, and the game runs to the bottom of the screen.
+- Menu: Practice, Vs Hootie or Pass and play; picking one starts it with no "Keep playing?" question. The back arrow works while "Player 2 up" is showing.
+- Send swing log sends only the newest swings, so a long log isn't cut off.
+
 ## 0.18 (2026-12-11, 0704396)
 - Simpler game menu: Continue (if a game is going), Practice, Vs Hootie or 2 players. Picking the same players as the game in progress just carries on with it. Motion controls are the default; switch to on-screen with Controls at the top of the Sports menu, or the phone icon next to the ? in any game. No more buttons under the game, and no owl button (the ? has the rules). Start a new game from the menu. How to play is the ? in each game.
 - Two players: when it's time to pass the phone, a gold "Player 1 up" or "Player 2 up" button covers half the screen; tap it once the next player has the phone (all the games).
