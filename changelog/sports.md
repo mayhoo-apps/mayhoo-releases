@@ -2,6 +2,12 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.23 (2026-12-11, 2a36677)
+- Phone Putt: moved the phone after the ready buzz? Hold still again and it buzzes again, ready from there. No more swings that do nothing.
+- Phone Putt: a putt hit too hard skips over the hole more often.
+- Driving Range: take as long as you like at the top of your swing. Waiting there used to lose the swing.
+- Driving Range: a drive far off the fairway stays on the screen with its yards, and an out of bounds ball shows where it stopped.
+
 ## 0.22 (2026-12-11, c3fe843)
 - Pool: pushes register now. On some phones the motion sensor drifted, so real pushes went unseen and then a stray shot fired at full power.
 - Sixer: how hard you swing matters. Only a really hard swing lofts the ball; an easier one keeps it along the ground.
