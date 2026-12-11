@@ -2,6 +2,15 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.14 (2026-12-11, a13a786)
+- Disc Golf: a quick wrist flick no longer counts as a full throw, so soft throws land short instead of sailing past the basket. Each throw now says how far it went.
+- Pool: the push works with the phone flat (top edge forward) or held upright facing you. A gentler push is enough, and your thumb can leave the screen just before the push. Ready sits in the middle under your thumb. Dots after SOLIDS and STRIPES show balls made, and the status says which balls are yours.
+- Phone Putt and Driving Range: after Ready, hold the phone still a moment until it buzzes before you swing, so setting it down or lowering it to the ball no longer counts as a stroke. Ready sits in the middle.
+- ✨ Driving Range: a buzz at the top of your backswing, and stronger swings now go farther instead of all landing at the same distance. Each ball has its own wind, shown at the top left. Drag across the range to aim left or right, with an aim line.
+- Cornhole: light tosses no longer land past the board, and each swung toss drifts a little, like a real throw.
+- 🔊 Bowling: a heavier thud when the ball lands, with a bounce or two on a hard throw. The pins now clack like wood instead of ringing like wind chimes.
+- Sixer: an out says "out 1 of 3" and that the innings ends at the third. Runs explain that the running is done for you. The swing is described as down and through like a golf club, and the how-it-works card shows again.
+
 ## 0.13 (2026-12-11, 1dd7c7e)
 - Bowling: the ball's hook now eases in closer to the pins and is gentler, and a small wrist turn in your swing counts as straight, so the ball no longer swerves away at the end.
 - Cornhole: swing power is less touchy, so a normal toss lands on the board more easily.
