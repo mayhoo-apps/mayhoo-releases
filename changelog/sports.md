@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.17 (2026-12-11, 24c8d8e)
+- Two players: when it's time to pass the phone, a big "Player 2 up" button fills the middle of the screen; tap it once the next player has the phone (all the games).
+- Disc Golf: pick your disc from the three peeking up at the bottom (putter, midrange, driver), each showing the distance it's for, with yours raised. How far you are from the basket shows at the top.
+
 ## 0.16 (2026-12-11, d65b86d)
 - ✨ Phone Putt and Driving Range read swings again: a small wobble no longer sends you back to "hold still", whose buzz shook the phone into another wobble. Driving Range no longer needs the downswing to beat the backswing, and a full swing now goes about 300 yards.
 - Pool: a push only counts with your thumb on the ball (or just lifted), and the game knows whether the phone is flat or upright, so setting the phone down no longer takes a shot. The drag-down shot is gone. "Keep playing" from the menu now opens the game in progress (all the games).
