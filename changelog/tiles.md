@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.44 (2026-12-11, fc8d2c7)
+- 🎉 New game: Jewelers. Take gems, buy cards that make the next ones cheaper, and win visits from the elder owls. First to 15 points ends the round. 2 to 4 players, with Hootie's help.
+
 ## 0.43 (2026-12-11, b93d29d)
 - ✨ Mosaic: pick your window before each game. Classic, Surprise (a new pattern every game), Open (you choose each tile's spot), Gilded (gold spots score double) and Keystones (bigger bonuses). The pattern is easier to see.
 - Sunfield: six colors that are easy to tell apart, and wind tiles you can see.
