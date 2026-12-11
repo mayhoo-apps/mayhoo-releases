@@ -2,6 +2,12 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.127 (2026-12-11, 9964ad6)
+- Hootie: his advice now shows under the line about your hand instead of covering it, and tapping his box closes it.
+- Hootie: with him always on, he now gives his advice on his own in Texas Hold'em, Craps and Baccarat too.
+- Texas Hold'em: while you choose, the round log steps aside so the table can be bigger; it comes back after your move.
+- Every game: the table stays the same size when buttons come and go (no more jumping when you tap Raise or the dealer takes over).
+
 ## 0.126 (2026-12-11, ae24548)
 - Texas Hold'em: no big "Meet the players" button when you sit down; tap a player's picture between hands to read about them.
 
