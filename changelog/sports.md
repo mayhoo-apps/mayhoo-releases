@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.18 (2026-12-11, 0704396)
+- Simpler game menu: Continue (if a game is going), Practice, Vs Hootie or 2 players. Picking the same players as the game in progress just carries on with it. Motion controls are the default; switch to on-screen with Controls at the top of the Sports menu, or the phone icon next to the ? in any game. No more buttons under the game, and no owl button (the ? has the rules). Start a new game from the menu. How to play is the ? in each game.
+- Two players: when it's time to pass the phone, a gold "Player 1 up" or "Player 2 up" button covers half the screen; tap it once the next player has the phone (all the games).
+
 ## 0.17 (2026-12-11, 24c8d8e)
 - Two players: when it's time to pass the phone, a big "Player 2 up" button fills the middle of the screen; tap it once the next player has the phone (all the games).
 - Disc Golf: pick your disc from the three peeking up at the bottom (putter, midrange, driver), each showing the distance it's for, with yours raised. How far you are from the basket shows at the top.
