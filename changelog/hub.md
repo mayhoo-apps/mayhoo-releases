@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.103 (2026-12-11, 49300a4)
+- Gem Nudge, Casino's new slot machine, has its own tile.
+
 ## 0.102 (2026-12-11, 35dedab)
 - Casino has a new game, Texas Hold'em, with its own tile.
 
