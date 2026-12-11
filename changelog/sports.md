@@ -2,6 +2,14 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.16 (2026-12-11, d65b86d)
+- ✨ Phone Putt and Driving Range read swings again: a small wobble no longer sends you back to "hold still", whose buzz shook the phone into another wobble. Driving Range no longer needs the downswing to beat the backswing, and a full swing now goes about 300 yards.
+- Pool: a push only counts with your thumb on the ball (or just lifted), and the game knows whether the phone is flat or upright, so setting the phone down no longer takes a shot. The drag-down shot is gone. "Keep playing" from the menu now opens the game in progress (all the games).
+- Buttons sit right under the game, above the words, so Ready and Take guard are in thumb reach.
+- 🔊 Bowling: the pins lost their echoing howl; a ball that misses everything thunks into the back of the lane; a gutter ball clunks into the gutter.
+- Cornhole: a score card at the end of each round shows what each player's bags were worth and who scored, and which round is next. Little bags in the bottom corners show how many each player has left.
+- Each game's menu has "Send swing log": it shares what the phone read on your last swings, so swings can be tuned to real ones.
+
 ## 0.15 (2026-12-11, 3689db7)
 - Pool: in poke play, a thumb that slides sideways on the ball as you push pulls the shot off line, so a steady hand matters.
 - Pool: the game listens for your push as soon as you tap Ready, and a push counts with the phone held sideways too. If a push won't take, drag your thumb down from the ball and let go to shoot as on the screen.
