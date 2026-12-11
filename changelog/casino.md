@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.121 (2026-12-11, 088f554)
+- Texas Hold'em: after you bet or raise, your next turn opens on Fold / Call / Raise again, not the bet picker.
+
 ## 0.120 (2026-12-11, 4ace07a)
 - Casino menu: your bank and "play money only" share one line, so the games start higher.
 - 🔊 Slots: a crisp ding, ding, ding, ding when you win; machines start at the $1 coin.
