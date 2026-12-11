@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.104 (2026-12-11, a0518b1)
+- The Tiles listing now mentions its two new games: Mosaic and Sunfield.
+
 ## 0.103 (2026-12-11, 49300a4)
 - Gem Nudge, Casino's new slot machine, has its own tile.
 
