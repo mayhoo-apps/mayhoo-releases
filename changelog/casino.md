@@ -2,6 +2,15 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.128 (2026-12-11, 24cc64f)
+- Texas Hold'em: a bigger table with no empty bands under it. The round log stays up while you pick Fold, Call or Raise and steps aside only while you build a bet.
+- Tap the round history above the message to read further back (the last 40 lines).
+- Hootie: his advice now shows under the line about your hand instead of covering it, and tapping his box closes it.
+- Texas Hold'em: Hootie starts with what you hold ("You have a pair, which wins about 38%...").
+- Hootie: with him always on, he now gives his advice on his own in Texas Hold'em, Craps and Baccarat too.
+- Texas Hold'em: while you choose, the round log steps aside so the table can be bigger; it comes back after your move.
+- Every game: the table stays the same size when buttons come and go (no more jumping when you tap Raise or the dealer takes over).
+
 ## 0.127 (2026-12-11, 9964ad6)
 - Hootie: his advice now shows under the line about your hand instead of covering it, and tapping his box closes it.
 - Hootie: with him always on, he now gives his advice on his own in Texas Hold'em, Craps and Baccarat too.
