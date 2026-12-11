@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.45 (2026-12-11, da6f483)
+- Jewelers: every player's gems now sit right above the cards they own, color by color, so you can see what you can afford at a glance. Saved cards get their own spot at the bottom.
+- ✨ Mosaic: watch each round get scored. Tiles slide from your rows into the window with their points, then the floor takes its toll. Tap to skip.
+- New games first in the menu: Jewelers, Mosaic and Sunfield lead the list.
+
 ## 0.44 (2026-12-11, fc8d2c7)
 - 🎉 New game: Jewelers. Take gems, buy cards that make the next ones cheaper, and win visits from the elder owls. First to 15 points ends the round. 2 to 4 players, with Hootie's help.
 
