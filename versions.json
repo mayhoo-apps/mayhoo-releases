@@ -2,6 +2,17 @@
  {
   "assets": [
    {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261211-0353-casino-v0.118/mayhoo-casino-0.118.apk",
+    "name": "mayhoo-casino-0.118.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261211-0353-casino-v0.118"
+ },
+ {
+  "assets": [
+   {
     "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261211-0342-sports-v0.18/mayhoo-sports-0.18.apk",
     "name": "mayhoo-sports-0.18.apk"
    }
@@ -75,17 +86,6 @@
   "draft": false,
   "prerelease": false,
   "tag_name": "20261211-0233-casino-v0.116"
- },
- {
-  "assets": [
-   {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261211-0219-casino-v0.115/mayhoo-casino-0.115.apk",
-    "name": "mayhoo-casino-0.115.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261211-0219-casino-v0.115"
  },
  {
   "assets": [
