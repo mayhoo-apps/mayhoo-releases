@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.133 (2026-12-11, 880c911)
+- Loose Ends: a thin dark crease runs along every block edge, so the sides of big blocks are easy to see.
+
 ## 0.132 (2026-12-11, 738a32b)
 - Hoot's hoots are cleaner: the hiss behind them is gone.
 
