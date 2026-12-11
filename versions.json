@@ -112,17 +112,6 @@
  {
   "assets": [
    {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261211-0654-sports-v0.23/mayhoo-sports-0.23.apk",
-    "name": "mayhoo-sports-0.23.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261211-0654-sports-v0.23"
- },
- {
-  "assets": [
-   {
     "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261211-0603-puzzles-v0.132/mayhoo-puzzles-0.132.apk",
     "name": "mayhoo-puzzles-0.132.apk"
    }
