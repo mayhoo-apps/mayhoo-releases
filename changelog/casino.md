@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.131 (2026-12-11, f03d089)
+- Texas Hold'em: Hootie names a straight or flush draw: how many cards make it, how many are still to come and your chance to hit.
+- Texas Hold'em: at a showdown, each player still in shows what they had under their name.
+- Texas Hold'em: Hootie's box takes the place of the line about your hand; close him and the line comes back.
+
 ## 0.130 (2026-12-11, cb6a1ac)
 - Texas Hold'em: Hootie is less gloomy. For a cheap call he counts what you can win later, so he stops telling you to fold most hands before the flop.
 - Texas Hold'em: winning every chip at the table is a real moment now: a big gold banner over the table with your chips and the players you beat, a fanfare and two bursts of confetti.
