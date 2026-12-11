@@ -2,6 +2,14 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.25 (2026-12-11, dd6a78b)
+- 🎉 Phone Putt: a course of nine holes. Putt round owls standing on the green, through a field of bumper posts, past a fountain and down a zigzag. Play a round of 3 or 9 with a scorecard between holes.
+- ✨ New setup card for Bowling, Disc Golf and Phone Putt: pick how long, then practice, vs Hootie or multiplayer for 2 to 6 players before you start.
+- ✨ Disc Golf: a full course of 18 holes. Play a round of 3, 9 or 18, with a scorecard between holes. Plenty of them are open lawn.
+- Bowling: a half game of five frames for a quick one.
+- Disc Golf: the disc you throw is the color of the one you picked: red driver, yellow midrange, blue putter.
+- Phone Putt and Driving Range: how to play now says to hold still until the phone buzzes, then swing.
+
 ## 0.24 (2026-12-11, fbc2778)
 - Pool: the balls you've made fill in from the outer end in the order they dropped, with how many are left beside each side's name. The ones from your last shot keep a glow.
 - Pool: the cue draws back on the screen as you draw the phone back.
