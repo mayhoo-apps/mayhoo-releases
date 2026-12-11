@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.129 (2026-12-11, 67b6fc5)
+- Texas Hold'em: if Hootie was showing when you tapped Raise, Back brings him back.
+- Hootie: shorter tips in Texas Hold'em, Craps and Baccarat so none get cut off, and closing his box no longer moves the line above it.
+
 ## 0.128 (2026-12-11, 24cc64f)
 - Texas Hold'em: a bigger table with no empty bands under it. The round log stays up while you pick Fold, Call or Raise and steps aside only while you build a bet.
 - Tap the round history above the message to read further back (the last 40 lines).
