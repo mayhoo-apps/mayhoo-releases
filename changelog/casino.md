@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.115 (2026-12-11, 4c12dc8)
+- 🎉 New slot machine: Gem Nudge. Wild gems double your win, and a gem that stops just above or below the line nudges onto it. Find it under Slots.
+- The "More help" card at the end of each game's tips now shows only once per app.
+
 ## 0.114 (2026-12-08, 4fe2c9d)
 - If you've tipped before, the thank-you note has new words, and a small "Tip again" link sits off to the side so it never looks required.
 
