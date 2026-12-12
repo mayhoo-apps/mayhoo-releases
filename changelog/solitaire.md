@@ -2,6 +2,14 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.70 (2026-12-12, 145e705)
+- 🎨 Klondike and FreeCell: covered cards sit farther apart, so you can see every card's suit, even in a long column.
+- 🎨 TriPeaks: bigger cards.
+- New deal moved off the bar, so it can't be tapped by mistake. Tap the game on the menu to start a new one, or use the button that appears when you're stuck or done.
+- The how-to line goes away after your first few moves.
+- The "More help" card at the end of each game's tips now shows only once per app.
+- The back arrow is bigger and easier to hit, and Hootie's hint button moved up to the top bar, next to the "?", so he no longer covers the game.
+
 ## 0.69 (2026-12-08, 17c8e2a)
 - If you've tipped before, the thank-you note has new words, and a small "Tip again" link sits off to the side so it never looks required.
 
