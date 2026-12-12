@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.68 (2026-12-12, 2ce631f)
+- 🎨 A new look for the menu: one big picture with a Play button for the game you're in the middle of (or played last), and every game below it. Settings has real switches now.
+- The back arrow is bigger and easier to hit, and Hootie's hint button moved up to the top bar, next to the "?", so he no longer covers the game.
+
 ## 0.67 (2026-12-10, 3ed8b93)
 - Balance: the Swap buttons show pictures of the box, bag and acorns.
 
