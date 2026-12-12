@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.58 (2026-12-12, 81c7523)
+- 🎨 A new look for the menu: one big picture with a Play button for the game you're in the middle of (or played last), and every game below it. Settings has real switches now.
+- The table stays put when a message is longer or Hootie speaks.
+- Farkle, Threes and Shut the Box: "Tap a scoring die first" and the like no longer look like buttons.
+
 ## 0.57 (2026-12-12, ec18456)
 - 🎉 Pass and play: 2 to 4 people can share one phone in every dice game (3 or 4 in Left Right Hoot). It says "Pass to Player 2" when the turn changes.
 - ✨ Hootzee: the dice are right above the Roll button, totals are on the player tiles, and a bar shows how close you are to the bonus. Press and hold a box to see what it scores.
