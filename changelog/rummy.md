@@ -2,6 +2,12 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.168 (2026-12-12, 06cfa36)
+- The table stays still when Hootie speaks or a button appears.
+- Phase Rummy: the deck and discard pile stay clear of the table when all four players lay down.
+- Hand and Foot: the buttons fit on one line each, and Hootie only says to ask to go out when you really can.
+- Hootie says "joker", keeps a card's number and suit together, and stops repeating himself.
+
 ## 0.167 (2026-12-12, 145e705)
 - The "More help" card at the end of each game's tips now shows only once per app.
 - The back arrow is bigger and easier to hit, and Hootie's hint button moved up to the top bar, next to the "?", so he no longer covers the game.
