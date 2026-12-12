@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.171 (2026-12-12, 81c7523)
+- 🎨 A new look for the menu: one big picture with a Play button for the game you're in the middle of (or played last), and every game below it. Settings has real switches now.
+
 ## 0.170 (2026-12-12, ec18456)
 - Hootie's tips stay whole when there's a message above them. If a tip ever ends in "…", tap it to read the rest.
 
