@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.71 (2026-12-12, a0a68ce)
+- Starting a new deal from the menu asks once, not twice.
+
 ## 0.70 (2026-12-12, 145e705)
 - 🎨 Klondike and FreeCell: covered cards sit farther apart, so you can see every card's suit, even in a long column.
 - 🎨 TriPeaks: bigger cards.
