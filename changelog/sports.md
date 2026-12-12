@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.40 (2026-12-12, 10c91d9)
+- Phone Putt: the yellow dot now stays on the green where your line banks off a rail close by.
+
 ## 0.39 (2026-12-12, d0318d7)
 - Phone Putt: the yellow dot now stays on the screen. On Owl Patrol the line banks off the rail and its dot was out of sight.
 - Phone Putt: where the ball sits low on the screen, Ready slims down to fit under it and stays off your line.
