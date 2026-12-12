@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.52 (2026-12-12, a022e89)
+- Fixed: tapping while the others were still moving could let the computer play your turn. Sunfield, Jewelers, Mosaic, Up North, Hootlands and dominoes.
+
 ## 0.51 (2026-12-12, 145e705)
 - ✨ Mosaic, Sunfield, Hootlands, Up North and Jewelers have a layout for one, two or three rivals. The fewer you play, the more you see of each, and your own score now sits on your own area.
 - Jewelers: three rivals each get a full-width line, with bigger gems and numbers.
