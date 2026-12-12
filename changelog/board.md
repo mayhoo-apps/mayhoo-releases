@@ -2,6 +2,17 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.38 (2026-12-12, 8a2aced)
+- ✨ Every board sits lower, closer to your thumb, with one slim bar of words and buttons under it. What just happened, and Hootie's advice, moved above the board.
+- ✨ Checkers, Chess, Reversi, Go and Trapdoor: each player has a bar with their picture, name and color, and a gold ring on whoever is to move. It also shows who's ahead: pieces taken, discs on the board, stones captured, or steps left.
+- ✨ Apologies: bigger pawns with clear colored edges, a panel for each player showing which pawns are in the nest, on the path and home, and every move as a button at the bottom. Hold a button to see where it goes.
+- Two players with the phone flat between you? Tap the top player's bar to turn it, and their pieces, to face them.
+- Chinese checkers: name tags count marbles home (3/10), your marbles light up on your turn, and each color has its own little mark.
+- Go: pinch to zoom makes the board fill the screen. On the big 19×19 board the first tap shows your stone and the second places it. Pass sits apart from Undo and checks with you early in the game.
+- Trapdoor: frozen animals turn frosty with a snowflake, and End turn sits beside your steps.
+- The "More help" card at the end of each game's tips now shows only once per app.
+- The back arrow is bigger and easier to hit, and Hootie's hint button moved up to the top bar, next to the "?", so he no longer covers the game.
+
 ## 0.37 (2026-12-08, 4fe2c9d)
 - Reversi: your opponent's picture at the top wears their disc color, and yours shows under the board.
 - Chinese checkers: Undo is the small circular arrow by the ?, and Hootie speaks up on his own when you have him on.
