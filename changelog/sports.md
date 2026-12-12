@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.41 (2026-12-12, 4f08c07)
+- Driving Range: a full-power drive now takes a harder swing, so real swings no longer all come out the same length.
+
 ## 0.40 (2026-12-12, 10c91d9)
 - Phone Putt: the yellow dot now stays on the green where your line banks off a rail close by.
 
