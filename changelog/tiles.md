@@ -2,6 +2,13 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.47 (2026-12-12, 2ac1c6c)
+- Mosaic: tap a player to see their window (the Rivals' windows button is gone), and tiles you've set stand out clearly from the faded pattern.
+- Up North: pinch to zoom into your land and drag to look around.
+- Mosaic: bigger trays; emptied trays slide off to the side and the middle grows. Your window sits right above the floor, Hootie moved up by the ?, and the title is easier to read.
+- Up North moves to fourth in the menu, after Sunfield.
+- Jewelers: four players now sit two to a row; tap any player to see them up close, and tap the elders to see every one big with how close you are. Gems are easier to tell apart, the card you pick stands out, the decks tuck in at the edge to give the cards more room, saved cards take less space, Hootie sits up by the ? and gives steadier advice.
+
 ## 0.46 (2026-12-12, 3611913)
 - 🎉 New game: Up North. Grow your own corner of northern Michigan one hex tile at a time: forests, fields, marshes, rivers and lakes, with black bears, whitetail deer, brook trout, great horned owls and red foxes. Score by the five animal cards and your biggest habitats. Play solo or against up to 3.
 
