@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.147 (2026-12-12, ec18456)
+- When Hootie has more to say than fits, tap the tip to read all of it.
+- Starting a new game from the menu asks only once.
+- Small fixes: a long tip no longer cuts a line of recent moves in half, and Euchre clears Hootie's tip when it's the others' turn.
+
 ## 0.146 (2026-12-12, 06cfa36)
 - The card table stays still when Hootie gives a tip or a button comes and goes.
 - Crazy Eights: sliding a card onto the stock no longer draws by accident.
