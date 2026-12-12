@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.38 (2026-12-12, 409d285)
+- Owl Lake: on the map you can tap a place's name as well as its red dot.
+- Phone Putt: Ready no longer hides the bumpers and ponds between your ball and the cup. It sits under the ball when it can.
+
 ## 0.37 (2026-12-12, 1011149)
 - ✨ Owl Lake: an old map of the lake. It is the first box where you pick a place: open it, then tap a red dot to read about that place and fish there.
 
