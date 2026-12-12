@@ -2,6 +2,16 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.167 (2026-12-12, 145e705)
+- The "More help" card at the end of each game's tips now shows only once per app.
+- The back arrow is bigger and easier to hit, and Hootie's hint button moved up to the top bar, next to the "?", so he no longer covers the game.
+- 🎨 Your cards grow as your hand gets smaller, in every game.
+- Oklahoma Gin: your deadwood sits next to the knock limit, the same size, and turns green when you can knock.
+- Rummy 500: melds are spread out and labeled with whose they are, and a long discard pile wraps so you can read every card.
+- Hand and Foot: the other players have name tiles with their cards under them, and every book shows if it is clean or mixed.
+- Phase Rummy: each player's last turn shows on their tile. Tap a tile to see the earlier moves.
+- Sorting your hand is now a switch right above your cards.
+
 ## 0.166 (2026-12-08, 17c8e2a)
 - If you've tipped before, the thank-you note has new words, and a small "Tip again" link sits off to the side so it never looks required.
 
