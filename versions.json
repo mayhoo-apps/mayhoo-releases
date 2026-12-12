@@ -2,6 +2,50 @@
  {
   "assets": [
    {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261212-2158-words-v0.33/mayhoo-words-0.33.apk",
+    "name": "mayhoo-words-0.33.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261212-2158-words-v0.33"
+ },
+ {
+  "assets": [
+   {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261212-2156-puzzles-v0.134/mayhoo-puzzles-0.134.apk",
+    "name": "mayhoo-puzzles-0.134.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261212-2156-puzzles-v0.134"
+ },
+ {
+  "assets": [
+   {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261212-2154-solitaire-v0.72/mayhoo-solitaire-0.72.apk",
+    "name": "mayhoo-solitaire-0.72.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261212-2154-solitaire-v0.72"
+ },
+ {
+  "assets": [
+   {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261212-2146-hub-v0.105/mayhoo-hub-0.105.apk",
+    "name": "mayhoo-hub-0.105.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261212-2146-hub-v0.105"
+ },
+ {
+  "assets": [
+   {
     "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261212-2108-board-v0.38/mayhoo-board-0.38.apk",
     "name": "mayhoo-board-0.38.apk"
    }
@@ -244,17 +288,6 @@
  {
   "assets": [
    {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261211-0511-puzzles-v0.131/mayhoo-puzzles-0.131.apk",
-    "name": "mayhoo-puzzles-0.131.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261211-0511-puzzles-v0.131"
- },
- {
-  "assets": [
-   {
     "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261211-0309-hub-v0.103/mayhoo-hub-0.103.apk",
     "name": "mayhoo-hub-0.103.apk"
    }
@@ -262,17 +295,6 @@
   "draft": false,
   "prerelease": false,
   "tag_name": "20261211-0309-hub-v0.103"
- },
- {
-  "assets": [
-   {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261211-0235-hub-v0.102/mayhoo-hub-0.102.apk",
-    "name": "mayhoo-hub-0.102.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261211-0235-hub-v0.102"
  },
  {
   "assets": [
@@ -398,17 +420,6 @@
  {
   "assets": [
    {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261208-1959-words-v0.30/mayhoo-words-0.30.apk",
-    "name": "mayhoo-words-0.30.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261208-1959-words-v0.30"
- },
- {
-  "assets": [
-   {
     "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261208-1955-numbers-v0.43/mayhoo-numbers-0.43.apk",
     "name": "mayhoo-numbers-0.43.apk"
    }
@@ -427,17 +438,6 @@
   "draft": false,
   "prerelease": false,
   "tag_name": "20261208-1943-dice-v0.56"
- },
- {
-  "assets": [
-   {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261208-1942-solitaire-v0.69/mayhoo-solitaire-0.69.apk",
-    "name": "mayhoo-solitaire-0.69.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261208-1942-solitaire-v0.69"
  },
  {
   "assets": [
