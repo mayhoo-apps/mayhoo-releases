@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.50 (2026-12-12, d80b430)
+- 🎨 A new look for the menu: one big picture with a Play button for the game you're in the middle of (or played last), and every game below it. Settings has real switches now.
+- The "More help" card at the end of each game's tips now shows only once per app.
+- The back arrow is bigger and easier to hit, and it no longer reaches into the game.
+
 ## 0.49 (2026-12-08, 4fe2c9d)
 - If you've tipped before, the thank-you note has new words, and a small "Tip again" link sits off to the side so it never looks required.
 
