@@ -2,6 +2,15 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.36 (2026-12-12, 25346de)
+- Owl Lake: the game now tells you that a quick tug up on the phone sets the hook. A tap still works.
+- Hoops: the how-to-hold picture now shows the phone up over your head, the way you shoot.
+- Phone Putt: Ready now moves out of the way when the ball, its aim line or the dot would be under it.
+- Phone Putt: after a hole, the next hole is on the screen behind its button, not the one you just finished.
+- Owl Lake: the card about a new place now has "Pick another place" beside "Fish here", so you can change your mind.
+- Hoops: the game now learns the small turn your own grip gives the phone, so only an unusual turn sends the shot wide. Before, sideways misses nearly all went the same way.
+- Owl Lake: lines snapped too easily. When a fish runs you now get a moment to ease off the reel before the line is in danger, and the game says EASE OFF! when it starts. Keep winding against a run and it still snaps.
+
 ## 0.35 (2026-12-12, 206351f)
 - 🎉 Owl Lake: five more places to fish. The Old Bridge where the river comes in, a quiet Beaver Pond, the Narrows between two islands from a canoe, the Boathouse on a rainy day, and the Old Mill with its water wheel.
 - Hoops: when Hootie shoots you now see him from behind, facing the hoop, and the hoop's post no longer cuts across him.
