@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.72 (2026-12-12, bf803cb)
+- 🎨 A new look for the menu: one big picture with a Play button for the game you're in the middle of (or played last), and every game below it. Settings has real switches now.
+
 ## 0.71 (2026-12-12, a0a68ce)
 - Starting a new deal from the menu asks once, not twice.
 
