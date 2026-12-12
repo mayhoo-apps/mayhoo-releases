@@ -2,6 +2,14 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.145 (2026-12-12, 145e705)
+- ✨ A new card table for every game: the other players sit around the top with their cards in front of them, and each card lands in front of the player who played it.
+- Bigger cards. Your hand grows as you play it down, and you can slide a finger along it to pick a card.
+- A badge by the trick shows trump, bids and tricks taken. Tap the score to see the whole game, hand by hand.
+- Cribbage: bigger pegs that hop hole by hole, and both scores on the board.
+- The "More help" card at the end of each game's tips now shows only once per app.
+- The back arrow is bigger and easier to hit, and Hootie's hint button moved up to the top bar, next to the "?", so he no longer covers the game.
+
 ## 0.144 (2026-12-08, 17c8e2a)
 - If you've tipped before, the thank-you note has new words, and a small "Tip again" link sits off to the side so it never looks required.
 
