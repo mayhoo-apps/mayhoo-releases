@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.169 (2026-12-12, 004f935)
+- Hootie's tips are shorter, so a long turn in Hand and Foot is never cut off.
+- Starting a new game from the menu asks only once.
+- Each new round starts with a clean list of moves. Tap the list to see the earlier ones.
+
 ## 0.168 (2026-12-12, 06cfa36)
 - The table stays still when Hootie speaks or a button appears.
 - Phase Rummy: the deck and discard pile stay clear of the table when all four players lay down.
