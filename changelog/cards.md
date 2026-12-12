@@ -2,6 +2,12 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.146 (2026-12-12, 06cfa36)
+- The card table stays still when Hootie gives a tip or a button comes and goes.
+- Crazy Eights: sliding a card onto the stock no longer draws by accident.
+- Cribbage: both scores sit at the end of the board, clear of the pegs.
+- Screen readers can find the score and the buttons at the end of a hand.
+
 ## 0.145 (2026-12-12, 145e705)
 - ✨ A new card table for every game: the other players sit around the top with their cards in front of them, and each card lands in front of the player who played it.
 - Bigger cards. Your hand grows as you play it down, and you can slide a finger along it to pick a card.
