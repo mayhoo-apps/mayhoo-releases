@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.42 (2026-12-12, d80b430)
+- 🎨 A new look for the menu: one big picture with a Play button for the game you're in the middle of (or played last), and every game below it. Settings has real switches now.
+- The back arrow is bigger and easier to hit, and it no longer reaches into the game.
+
 ## 0.41 (2026-12-12, 4f08c07)
 - Driving Range: a full-power drive now takes a harder swing, so real swings no longer all come out the same length.
 
