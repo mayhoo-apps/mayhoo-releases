@@ -2,6 +2,12 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.35 (2026-12-12, 206351f)
+- 🎉 Owl Lake: five more places to fish. The Old Bridge where the river comes in, a quiet Beaver Pond, the Narrows between two islands from a canoe, the Boathouse on a rainy day, and the Old Mill with its water wheel.
+- Hoops: when Hootie shoots you now see him from behind, facing the hoop, and the hoop's post no longer cuts across him.
+- Hoops: the how-to-hold picture now shows it the way you see it: both hands round the phone, screen facing you, your thumb on the ball.
+- Owl Lake: a tap on the bank now casts to the water right beside it, not out across the lake.
+
 ## 0.34 (2026-12-12, ef581b7)
 - 🎉 Owl Lake: sixteen more fish to catch, for twenty-four in all. Brook, brown and lake trout, Chinook salmon out in the Deep, smallmouth and rock bass off Rocky Point, pumpkinseed and green sunfish by the dock, carp, bowfin and longnose gar in the weeds, bullhead and drum at night, and a muskie lurking in the reeds. Every fish now goes by its proper name, so it's a rainbow trout, a yellow perch and a largemouth bass.
 - 🎨 The bluegill is bluer, like the real ones.
