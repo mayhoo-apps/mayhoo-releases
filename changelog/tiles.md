@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.48 (2026-12-12, 3bf427b)
+- The back arrow now sits on a dark circle, so you can see it on every table.
+- Jewelers: your gems and cards now sit right under the bank, each rival shows what they just did (and changed cards say NEW), and picked gems wait for a Take button.
+
 ## 0.47 (2026-12-12, 2ac1c6c)
 - Mosaic: tap a player to see their window (the Rivals' windows button is gone), and tiles you've set stand out clearly from the faded pattern.
 - Up North: pinch to zoom into your land and drag to look around.
