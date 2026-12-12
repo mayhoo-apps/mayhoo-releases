@@ -2,6 +2,16 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.57 (2026-12-12, ec18456)
+- 🎉 Pass and play: 2 to 4 people can share one phone in every dice game (3 or 4 in Left Right Hoot). It says "Pass to Player 2" when the turn changes.
+- ✨ Hootzee: the dice are right above the Roll button, totals are on the player tiles, and a bar shows how close you are to the bonus. Press and hold a box to see what it scores.
+- ✨ Farkle: the dice you set aside have their own place, and the scoring table lights up what your roll can score.
+- Pig: each score is a big number on the player's tile, with unbanked points beside it.
+- Shut the Box: every tile that can help make your roll is raised and lit.
+- Threes: every 3 wears a "0". Left Right Hoot: bigger dice, and a count beside everyone's acorns.
+- The "More help" card at the end of each game's tips now shows only once per app.
+- The back arrow is bigger and easier to hit, and Hootie's hint button moved up to the top bar, next to the "?", so he no longer covers the game.
+
 ## 0.56 (2026-12-08, 17c8e2a)
 - If you've tipped before, the thank-you note has new words, and a small "Tip again" link sits off to the side so it never looks required.
 
