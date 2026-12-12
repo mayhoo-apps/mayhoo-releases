@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.46 (2026-12-12, 3611913)
+- 🎉 New game: Up North. Grow your own corner of northern Michigan one hex tile at a time: forests, fields, marshes, rivers and lakes, with black bears, whitetail deer, brook trout, great horned owls and red foxes. Score by the five animal cards and your biggest habitats. Play solo or against up to 3.
+
 ## 0.45 (2026-12-11, da6f483)
 - Jewelers: every player's gems now sit right above the cards they own, color by color, so you can see what you can afford at a glance. Saved cards get their own spot at the bottom.
 - ✨ Mosaic: watch each round get scored. Tiles slide from your rows into the window with their points, then the floor takes its toll. Tap to skip.
