@@ -2,6 +2,15 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.49 (2026-12-12, a737c03)
+- ✨ A slimmer message bar in Jewelers, Mosaic, Up North, Sunfield and Hootlands, so the table gets more of your screen. What each rival just did is easier to see, too.
+- Hootlands: gold acorn badges with a count, numbers on tabs above the dominoes, and no more buttons you don't need during play.
+- Sunfield: how many tiles everyone has left is the big number, the squares are bigger, and rivals' new tiles have a gold ring until you move.
+- Mosaic: see everyone's window at a glance, bigger tiles at the start of a big game, and a preview of where your pick lands and what falls to the floor.
+- Up North: each animal has its own rim color, matching edges light up as you place, the scoring cards show your points so far, and tapping a habitat shows your largest patch.
+- Jewelers: bigger prices on wider cards, a roomier elders strip, and no empty gap beside the third rival.
+- Jewelers: the "too many gems" message now points to your tray at the bottom.
+
 ## 0.48 (2026-12-12, 3bf427b)
 - The back arrow now sits on a dark circle, so you can see it on every table.
 - Jewelers: your gems and cards now sit right under the bank, each rival shows what they just did (and changed cards say NEW), and picked gems wait for a Take button.
