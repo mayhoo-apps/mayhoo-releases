@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.50 (2026-12-12, 3ecfaf2)
+- Up North: animals you've placed stand out from the faded dots that show who a tile accepts.
+- Hootlands: your land glides to its new size as it grows, and names and scores are easier to read.
+- Sunfield: Pass now asks about passing, not about starting a new game.
+
 ## 0.49 (2026-12-12, a737c03)
 - ✨ A slimmer message bar in Jewelers, Mosaic, Up North, Sunfield and Hootlands, so the table gets more of your screen. What each rival just did is easier to see, too.
 - Hootlands: gold acorn badges with a count, numbers on tabs above the dominoes, and no more buttons you don't need during play.
