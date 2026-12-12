@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.105 (2026-12-12, bf803cb)
+- 🎨 A new look, the same one every Mayhoo app's menu is getting: the app you opened last is the big picture at the top, and the rest are below it.
+- Settings has real switches now.
+- The How it works card about Hootie says where his button is now: at the top of the game, next to the question mark.
+
 ## 0.104 (2026-12-11, a0518b1)
 - The Tiles listing now mentions its two new games: Mosaic and Sunfield.
 
