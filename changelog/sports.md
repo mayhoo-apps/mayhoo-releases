@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.33 (2026-12-12, 26b5350)
+- Owl Lake: a full-power cast now takes a harder flick, so an everyday flick lands part way out and you can pick the distance. Lifting your thumb a little late no longer turns a good flick into a short cast.
+
 ## 0.32 (2026-12-11, d9bcb6c)
 - Owl Lake: missing the bite twice no longer leaves you on an empty lake. The cast ends and you can cast again. You also get two seconds to set the hook, up from one and a half.
 
