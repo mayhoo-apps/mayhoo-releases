@@ -2,6 +2,13 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.134 (2026-12-12, bf803cb)
+- 🎨 A new look for the menu: one big picture with a Play button for the game you're in the middle of (or played last), and every game below it. Settings has real switches now.
+- Acorns: Hootie's hints now say why, like "two acorns sit side by side next to it, so it's a leaf" or "its row already has its 3 acorns", so you learn the rules as you go.
+- In games where Undo is the only tool, it's a small button at the bottom left now instead of a big one in the middle.
+- Tracks, Pipes, Circuits and Flight: Hootie's hints say why too, like "its row already has all its track, so the track can't go up" or "it's the only square next to the owl that hasn't been flown through yet".
+- The back arrow is bigger and easier to hit, and Hootie's hint button moved up to the top bar, next to the "?", so he no longer covers the game.
+
 ## 0.133 (2026-12-11, 880c911)
 - Loose Ends: a thin dark crease runs along every block edge, so the sides of big blocks are easy to see.
 
