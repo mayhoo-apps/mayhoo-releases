@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.39 (2026-12-12, d0318d7)
+- Phone Putt: the yellow dot now stays on the screen. On Owl Patrol the line banks off the rail and its dot was out of sight.
+- Phone Putt: where the ball sits low on the screen, Ready slims down to fit under it and stays off your line.
+
 ## 0.38 (2026-12-12, 409d285)
 - Owl Lake: on the map you can tap a place's name as well as its red dot.
 - Phone Putt: Ready no longer hides the bumpers and ponds between your ball and the cup. It sits under the ball when it can.
