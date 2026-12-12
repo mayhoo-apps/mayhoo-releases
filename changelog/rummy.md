@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.170 (2026-12-12, ec18456)
+- Hootie's tips stay whole when there's a message above them. If a tip ever ends in "…", tap it to read the rest.
+
 ## 0.169 (2026-12-12, 004f935)
 - Hootie's tips are shorter, so a long turn in Hand and Foot is never cut off.
 - Starting a new game from the menu asks only once.
