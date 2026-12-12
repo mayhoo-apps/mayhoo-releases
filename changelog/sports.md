@@ -2,6 +2,13 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.34 (2026-12-12, ef581b7)
+- 🎉 Owl Lake: sixteen more fish to catch, for twenty-four in all. Brook, brown and lake trout, Chinook salmon out in the Deep, smallmouth and rock bass off Rocky Point, pumpkinseed and green sunfish by the dock, carp, bowfin and longnose gar in the weeds, bullhead and drum at night, and a muskie lurking in the reeds. Every fish now goes by its proper name, so it's a rainbow trout, a yellow perch and a largemouth bass.
+- 🎨 The bluegill is bluer, like the real ones.
+- Owl Lake: tap a fish you've caught to read about it, how big it gets and where it lives.
+- Owl Lake: the first time you move to a place, a card tells you what swims there, how big the fish run and how likely your line is to snap. The place picker shows it in a few words, and a long press brings the card back.
+- Owl Lake: your line, the bobber and the ripples now stay on the water. They used to wander over the creek bank, the reeds and the shore.
+
 ## 0.33 (2026-12-12, 26b5350)
 - Owl Lake: a full-power cast now takes a harder flick, so an everyday flick lands part way out and you can pick the distance. Lifting your thumb a little late no longer turns a good flick into a short cast.
 
