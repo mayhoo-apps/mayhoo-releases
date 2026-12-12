@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.33 (2026-12-12, bf803cb)
+- 🎨 A new look for the menu: one big picture with a Play button for the game you're in the middle of (or played last), and every game below it. Settings has real switches now.
+- The back arrow is bigger and easier to hit, and Hootie's hint button moved up to the top bar, next to the "?", so he no longer covers the game.
+
 ## 0.32 (2026-12-09, d37bb83)
 - ✨ Word Search goes back to Oct 1: 61 new puzzles to play from the calendar or "Older puzzle" right away.
 - Word Search: no rude words hiding in any grid where the letters cross; 70 boards were remade with the same words and phrase.
