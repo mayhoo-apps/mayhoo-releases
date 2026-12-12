@@ -2,6 +2,12 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.51 (2026-12-12, 145e705)
+- ✨ Mosaic, Sunfield, Hootlands, Up North and Jewelers have a layout for one, two or three rivals. The fewer you play, the more you see of each, and your own score now sits on your own area.
+- Jewelers: three rivals each get a full-width line, with bigger gems and numbers.
+- Mosaic: thin bars beside your window show how close each row and column is to its end bonus, and a full row shows what its tile will score.
+- The back arrow is bigger and easier to hit, and Hootie's hint button moved up to the top bar, next to the "?", so he no longer covers the game.
+
 ## 0.50 (2026-12-12, 3ecfaf2)
 - Up North: animals you've placed stand out from the faded dots that show who a tile accepts.
 - Hootlands: your land glides to its new size as it grows, and names and scores are easier to read.
