@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.37 (2026-12-12, 1011149)
+- ✨ Owl Lake: an old map of the lake. It is the first box where you pick a place: open it, then tap a red dot to read about that place and fish there.
+
 ## 0.36 (2026-12-12, 25346de)
 - Owl Lake: the game now tells you that a quick tug up on the phone sets the hook. A tap still works.
 - Hoops: the how-to-hold picture now shows the phone up over your head, the way you shoot.
