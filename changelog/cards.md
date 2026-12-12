@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.148 (2026-12-12, 81c7523)
+- 🎨 A new look for the menu: one big picture with a Play button for the game you're in the middle of (or played last), and every game below it. Settings has real switches now.
+- Euchre clears Hootie's tip after the last card of a hand too.
+
 ## 0.147 (2026-12-12, ec18456)
 - When Hootie has more to say than fits, tap the tip to read all of it.
 - Starting a new game from the menu asks only once.
