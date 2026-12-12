@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.39 (2026-12-12, d15a824)
+- 🎨 A new look for the menu: one big picture with a Play button for the game you're in the middle of (or played last), and every game below it. Settings has real switches now.
+- Chess and the other board games: dark pieces on the player bars have a light edge, so you can see what's been taken.
+
 ## 0.38 (2026-12-12, 8a2aced)
 - ✨ Every board sits lower, closer to your thumb, with one slim bar of words and buttons under it. What just happened, and Hootie's advice, moved above the board.
 - ✨ Checkers, Chess, Reversi, Go and Trapdoor: each player has a bar with their picture, name and color, and a gold ring on whoever is to move. It also shows who's ahead: pieces taken, discs on the board, stones captured, or steps left.
