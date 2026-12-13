@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.49 (2026-12-13, 425d0a5)
+- The game in the big picture at the top now keeps its own spot in the grid too, so your tiles stay where you put them. The picture says Continue when you have a game in progress, and Play again when you don't.
+- The Daily tile shows when you have today's puzzle in progress.
+
 ## 0.48 (2026-12-13, 84e70be)
 - Hootie's "Only 5 fits here" hints now count only the numbers on your board, so you can always check them yourself.
 - A Sudoku you pick as Easy or Medium now says so, instead of sometimes showing Hard.
