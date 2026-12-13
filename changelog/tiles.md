@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.56 (2026-12-13, 82b1819)
+- If you open the app while your phone is still restoring your saved games, it now waits for them. Before, it could crash and lose them.
+
 ## 0.55 (2026-12-13, 13c80d9)
 - The back arrow sits in the middle of its circle now.
 
