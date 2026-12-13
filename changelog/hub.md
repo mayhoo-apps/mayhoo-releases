@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.110 (2026-12-13, 425d0a5)
+- If you test some Mayhoo apps and have the public version of others, Update shows only on the ones you can really update.
+
 ## 0.109 (2026-12-13, 489999b)
 - The app in the big picture at the top now keeps its own spot in the grid too, so your tiles stay where you put them. The picture says Play again.
 - Get and Update now show only what Google Play can give you.
