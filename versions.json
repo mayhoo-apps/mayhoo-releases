@@ -2,6 +2,50 @@
  {
   "assets": [
    {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261213-2045-rummy-v0.173/mayhoo-rummy-0.173.apk",
+    "name": "mayhoo-rummy-0.173.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261213-2045-rummy-v0.173"
+ },
+ {
+  "assets": [
+   {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261213-2043-cards-v0.150/mayhoo-cards-0.150.apk",
+    "name": "mayhoo-cards-0.150.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261213-2043-cards-v0.150"
+ },
+ {
+  "assets": [
+   {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261213-2040-dice-v0.60/mayhoo-dice-0.60.apk",
+    "name": "mayhoo-dice-0.60.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261213-2040-dice-v0.60"
+ },
+ {
+  "assets": [
+   {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261213-2038-casino-v0.138/mayhoo-casino-0.138.apk",
+    "name": "mayhoo-casino-0.138.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261213-2038-casino-v0.138"
+ },
+ {
+  "assets": [
+   {
     "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261213-2021-arcade-v0.31/mayhoo-arcade-0.31.apk",
     "name": "mayhoo-arcade-0.31.apk"
    }
@@ -277,17 +321,6 @@
  {
   "assets": [
    {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261213-0115-casino-v0.135/mayhoo-casino-0.135.apk",
-    "name": "mayhoo-casino-0.135.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261213-0115-casino-v0.135"
- },
- {
-  "assets": [
-   {
     "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261213-0059-arcade-v0.30/mayhoo-arcade-0.30.apk",
     "name": "mayhoo-arcade-0.30.apk"
    }
@@ -504,39 +537,6 @@
   "draft": false,
   "prerelease": false,
   "tag_name": "20261212-2108-board-v0.38"
- },
- {
-  "assets": [
-   {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261212-2029-rummy-v0.170/mayhoo-rummy-0.170.apk",
-    "name": "mayhoo-rummy-0.170.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261212-2029-rummy-v0.170"
- },
- {
-  "assets": [
-   {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261212-2027-cards-v0.147/mayhoo-cards-0.147.apk",
-    "name": "mayhoo-cards-0.147.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261212-2027-cards-v0.147"
- },
- {
-  "assets": [
-   {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261212-2024-dice-v0.57/mayhoo-dice-0.57.apk",
-    "name": "mayhoo-dice-0.57.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261212-2024-dice-v0.57"
  },
  {
   "assets": [
