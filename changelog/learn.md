@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.69 (2026-12-13, 074d04c)
+- Small fixes to the new menu: the clock stays readable when you scroll, and lists and pop-ups match the rest.
+- The back arrow sits in the middle of its circle now.
+
 ## 0.68 (2026-12-12, 2ce631f)
 - 🎨 A new look for the menu: one big picture with a Play button for the game you're in the middle of (or played last), and every game below it. Settings has real switches now.
 - The back arrow is bigger and easier to hit, and Hootie's hint button moved up to the top bar, next to the "?", so he no longer covers the game.
