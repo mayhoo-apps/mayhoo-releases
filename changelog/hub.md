@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.108 (2026-12-13, 9c58852)
+- If you open the app while your phone is still restoring your saved games, it now waits for them. Before, it could crash and lose them.
+
 ## 0.107 (2026-12-13, a8c6567)
 - In countries where Google Play doesn't offer Mayhoo Casino, the Hub no longer lists it.
 
