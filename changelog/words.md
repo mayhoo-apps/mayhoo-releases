@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.38 (2026-12-13, 425d0a5)
+- The game in the big picture at the top now keeps its own spot in the grid too, so your tiles stay where you put them. The picture says Continue when you have a game in progress, and Play again when you don't.
+
 ## 0.37 (2026-12-13, 9c58852)
 - If you open the app while your phone is still restoring your saved games, it now waits for them. Before, it could crash and lose them.
 - Word Search's letters are bigger on small phones.
