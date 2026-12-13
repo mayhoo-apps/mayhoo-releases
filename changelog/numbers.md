@@ -2,6 +2,12 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.48 (2026-12-13, 84e70be)
+- Hootie's "Only 5 fits here" hints now count only the numbers on your board, so you can always check them yourself.
+- A Sudoku you pick as Easy or Medium now says so, instead of sometimes showing Hard.
+- The size on the menu and the tool names stay whole at the largest text sizes.
+- If you open the app while your phone is still restoring your saved games, it now waits for them. Before, it could crash and lose them.
+
 ## 0.47 (2026-12-13, f6f1e2f)
 - Auto pencil now counts the totals too: in Killer Sudoku, Kakuro and Calcudoku it only pencils in numbers that can still make the cage or run add up.
 
