@@ -2,6 +2,15 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.46 (2026-12-13, 427c30f)
+- 🎨 The grid puzzles fit your phone better: a bigger board with a thinner wooden rim, sitting right above the tools and number keys.
+- ✨ Killer Sudoku cage totals and Kakuro clues are much easier to read. Tap a square and its cage or runs light up, with what's left to add shown above the tools.
+- Each number key shows how many of that number are still to place.
+- Bigger, flatter tool buttons, and pencil marks that stay clear of the cage lines.
+- Futoshiki signs are bolder, and one turns red when two numbers break it.
+- Figures: the keys moved down to your thumb, and the top line says which guess you're on.
+- The big picture on the menu is today's puzzle until you solve it.
+
 ## 0.45 (2026-12-13, 074d04c)
 - Small fixes to the new menu: the clock stays readable when you scroll, and lists and pop-ups match the rest.
 - The back arrow sits in the middle of its circle now.
