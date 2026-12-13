@@ -2,6 +2,16 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.35 (2026-12-13, 427c30f)
+- 🎨 All five games now sit lower on the screen, in thumb reach, with the game's name easier to read and calmer buttons when you finish.
+- ✨ Wordwright zooms in when you place your first tile, so the squares are big enough to tap. Drag to move around, pinch any time, and Play or Recall zooms back out. Both players' scores are in big numbers above the board, and a tap on the last word played shows it up close.
+- Word of the Day is a slim card under the big picture, with the word and how to say it. Tap it for the meaning.
+- Word Search puts the hidden phrase and the word list on top and the grid below. A word you find lights up in the color of its circle.
+- Fourfold's words are bigger.
+- Honeycomb's letters rest right on the buttons, and the "All" button is easier to hit.
+- Hunch pops up each letter as you press it and counts your guesses.
+- The big picture on the menu is a daily puzzle you haven't solved yet: the one you started last, or the next one. Once they're all done, it's your game in progress or the last one you played.
+
 ## 0.34 (2026-12-13, 30d5e10)
 - Small fixes to the new menu: the clock stays readable when you scroll, and lists and pop-ups match the rest.
 - The back arrow sits in the middle of its circle now.
