@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.109 (2026-12-13, 489999b)
+- The app in the big picture at the top now keeps its own spot in the grid too, so your tiles stay where you put them. The picture says Play again.
+- Get and Update now show only what Google Play can give you.
+- When Google Play says a player is under 18, the Hub leaves out Mayhoo Casino.
+
 ## 0.108 (2026-12-13, 9c58852)
 - If you open the app while your phone is still restoring your saved games, it now waits for them. Before, it could crash and lose them.
 
