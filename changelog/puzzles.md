@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.136 (2026-12-13, 427c30f)
+- The big picture on the menu is today's puzzle until you solve it.
+
 ## 0.135 (2026-12-13, 30d5e10)
 - Small fixes to the new menu: the clock stays readable when you scroll, and lists and pop-ups match the rest.
 - The back arrow sits in the middle of its circle now.
