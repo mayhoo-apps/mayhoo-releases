@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.73 (2026-12-13, f18a778)
+- Small fixes to the new menu: the clock stays readable when you scroll, and lists and pop-ups match the rest.
+- The back arrow sits in the middle of its circle now.
+
 ## 0.72 (2026-12-12, bf803cb)
 - 🎨 A new look for the menu: one big picture with a Play button for the game you're in the middle of (or played last), and every game below it. Settings has real switches now.
 
