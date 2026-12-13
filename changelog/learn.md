@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.70 (2026-12-13, a8c6567)
+- The Hub button at the top of the menu takes you back to Mayhoo Hub, like in our other apps.
+
 ## 0.69 (2026-12-13, 074d04c)
 - Small fixes to the new menu: the clock stays readable when you scroll, and lists and pop-ups match the rest.
 - The back arrow sits in the middle of its circle now.
