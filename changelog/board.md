@@ -2,6 +2,12 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.42 (2026-12-13, 975da59)
+- The game in the big picture at the top now keeps its own spot in the grid too, so your tiles stay where you put them. The picture says Continue when you have a game in progress, and Play again when you don't.
+- Chinese Checkers: a game you open and leave without a move no longer counts as in progress.
+- On a new phone, or after a reinstall, the app now waits a moment for your saved games to come back. Before, opening it too soon could crash it and lose them.
+- Arrange: rest your finger on a tile for a moment, then drag it any way you like, straight up and down too. Drag to the top or bottom edge and the page moves with you.
+
 ## 0.41 (2026-12-13, 82b1819)
 - If you open the app while your phone is still restoring your saved games, it now waits for them. Before, it could crash and lose them.
 
