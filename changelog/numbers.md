@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.47 (2026-12-13, f6f1e2f)
+- Auto pencil now counts the totals too: in Killer Sudoku, Kakuro and Calcudoku it only pencils in numbers that can still make the cage or run add up.
+
 ## 0.46 (2026-12-13, 427c30f)
 - 🎨 The grid puzzles fit your phone better: a bigger board with a thinner wooden rim, sitting right above the tools and number keys.
 - ✨ Killer Sudoku cage totals and Kakuro clues are much easier to read. Tap a square and its cage or runs light up, with what's left to add shown above the tools.
