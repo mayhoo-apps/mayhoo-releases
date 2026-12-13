@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.107 (2026-12-13, a8c6567)
+- In countries where Google Play doesn't offer Mayhoo Casino, the Hub no longer lists it.
+
 ## 0.106 (2026-12-13, 30d5e10)
 - Small fixes to the new menu: the clock stays readable when you scroll, and lists and pop-ups match the rest.
 
