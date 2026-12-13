@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.149 (2026-12-13, 6e7ad15)
+- The back arrow sits in the middle of its circle now.
+
 ## 0.148 (2026-12-12, 81c7523)
 - 🎨 A new look for the menu: one big picture with a Play button for the game you're in the middle of (or played last), and every game below it. Settings has real switches now.
 - Euchre clears Hootie's tip after the last card of a hand too.
