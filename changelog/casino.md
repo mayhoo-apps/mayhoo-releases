@@ -2,6 +2,16 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.136 (2026-12-13, 4335f2d)
+- ✨ Bigger tables: Craps and Roulette now fill the width of the screen, with the same printed felt, so the bets are easier to read and tap. In Blackjack, Baccarat and Video Poker your cards and bets sit low, near your thumb.
+- 🎨 Simpler buttons, always in one row at the bottom, with one line for your bank and your bet just above the chips.
+- Craps: the ON marker no longer covers the number, the point shows beside the dice, and every bet shows its amount.
+- Roulette: your last four results sit beside the newest one, the number under your finger shows large before you let go, and Hootie explains the bet you placed.
+- Blackjack: Hit and Stand never move between cards, and after a hand "Same bet" is the big button. Baccarat has it too.
+- Video Poker: kept cards say HELD above them, with a gold edge.
+- Texas Hold'em: larger names, bets and markers, and folded players are easier to see.
+- Slots: bigger coins, and a speaker button beside the "?" turns the sound on or off.
+
 ## 0.135 (2026-12-13, 6e7ad15)
 - The back arrow sits in the middle of its circle now.
 
