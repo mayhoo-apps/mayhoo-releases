@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.74 (2026-12-13, 56bdfc0)
+- If you open the app while your phone is still restoring your saved games, it now waits for them. Before, it could crash and lose them.
+
 ## 0.73 (2026-12-13, f18a778)
 - Small fixes to the new menu: the clock stays readable when you scroll, and lists and pop-ups match the rest.
 - The back arrow sits in the middle of its circle now.
