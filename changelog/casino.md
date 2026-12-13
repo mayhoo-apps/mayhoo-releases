@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.138 (2026-12-13, fdd2ae4)
+- If you open the app while your phone is still restoring your saved games, it now waits for them. Before, it could crash and lose them.
+
 ## 0.137 (2026-12-13, 4c967e1)
 - Texas Hold'em: with less than $50 in the bank, you can sit down with $20.
 - Midnight Owl: the chosen line count no longer runs onto a second line.
