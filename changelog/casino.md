@@ -2,6 +2,12 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.137 (2026-12-13, 4c967e1)
+- Texas Hold'em: with less than $50 in the bank, you can sit down with $20.
+- Midnight Owl: the chosen line count no longer runs onto a second line.
+- Craps: the dice from your last roll are still there when you come back, and Hootie's tip no longer covers the bottom of the Pass Line.
+- The tip request waits until you have read any How it works cards.
+
 ## 0.136 (2026-12-13, 4335f2d)
 - ✨ Bigger tables: Craps and Roulette now fill the width of the screen, with the same printed felt, so the bets are easier to read and tap. In Blackjack, Baccarat and Video Poker your cards and bets sit low, near your thumb.
 - 🎨 Simpler buttons, always in one row at the bottom, with one line for your bank and your bet just above the chips.
