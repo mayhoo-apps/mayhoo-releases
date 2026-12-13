@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.71 (2026-12-13, 2035268)
+- If you open the app while your phone is still restoring your saved games, it now waits for them. Before, it could crash and lose them.
+
 ## 0.70 (2026-12-13, a8c6567)
 - The Hub button at the top of the menu takes you back to Mayhoo Hub, like in our other apps.
 
