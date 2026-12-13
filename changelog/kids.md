@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.53 (2026-12-13, 9c58852)
+- If you open the app while your phone is still restoring your saved games, it now waits for them. Before, it could crash and lose them.
+
 ## 0.52 (2026-12-13, 30d5e10)
 - The "More help" card at the end of each game's tips now shows only once per app.
 - The back arrow sits in the middle of its circle now.
