@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.37 (2026-12-13, 9c58852)
+- If you open the app while your phone is still restoring your saved games, it now waits for them. Before, it could crash and lose them.
+- Word Search's letters are bigger on small phones.
+
 ## 0.36 (2026-12-13, f6f1e2f)
 - Word Search's grid stays put when you finish.
 - The "Older puzzle" button shows its whole date, and Wordwright's messages are no longer cut off at the top.
