@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.36 (2026-12-13, f6f1e2f)
+- Word Search's grid stays put when you finish.
+- The "Older puzzle" button shows its whole date, and Wordwright's messages are no longer cut off at the top.
+
 ## 0.35 (2026-12-13, 427c30f)
 - 🎨 All five games now sit lower on the screen, in thumb reach, with the game's name easier to read and calmer buttons when you finish.
 - ✨ Wordwright zooms in when you place your first tile, so the squares are big enough to tap. Drag to move around, pinch any time, and Play or Recall zooms back out. Both players' scores are in big numbers above the board, and a tap on the last word played shows it up close.
