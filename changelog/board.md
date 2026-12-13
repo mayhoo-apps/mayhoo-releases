@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.40 (2026-12-13, 13c80d9)
+- The back arrow sits in the middle of its circle now.
+
 ## 0.39 (2026-12-12, d15a824)
 - 🎨 A new look for the menu: one big picture with a Play button for the game you're in the middle of (or played last), and every game below it. Settings has real switches now.
 - Chess and the other board games: dark pieces on the player bars have a light edge, so you can see what's been taken.
