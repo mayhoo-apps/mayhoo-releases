@@ -2,6 +2,18 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.46 (2026-12-13, daa8461)
+- Disc Golf: the three discs you pick from now show whole, above the bar at the bottom. Wind is in mph, as on the Driving Range.
+- The phone button that switches between swinging and the screen sits in a ring like the other buttons and is easier to tap.
+- Hoops and Owl Lake: the instruction is now in a bar at the bottom, as in the other games. It is always two lines tall, so the picture never moves.
+- Hoops O-W-L: the court you pick your spot on sits lower, just above "Shoot from here".
+- Passing the phone: the card says "Pass to Player 2".
+- Pool: bigger "Solids" and "Stripes" labels, and a shorter instruction after your first shot.
+- Bowling: less dark space between the score sheet and the lane.
+- The "Don't throw your phone!" card that opens the app now has a gold rim, a darker screen behind it and a big "Got it" button, so it reads as a box on top of the menu.
+- The game in the big picture at the top now keeps its own spot in the grid too, so your tiles stay where you put them. The picture says Continue when you have a game in progress, and Play again when you don't.
+- Arrange: rest your finger on a tile for a moment, then drag it any way you like, straight up and down too. Drag to the top or bottom edge and the page moves with you.
+
 ## 0.45 (2026-12-13, 425d0a5)
 - The "Don't throw your phone!" card that opens the app now has a gold rim, a darker screen behind it and a big "Got it" button, so it reads as a box on top of the menu.
 - The game in the big picture at the top now keeps its own spot in the grid too, so your tiles stay where you put them. The picture says Continue when you have a game in progress, and Play again when you don't.
