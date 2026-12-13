@@ -2,6 +2,72 @@
  {
   "assets": [
    {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261213-2213-cards-v0.151/mayhoo-cards-0.151.apk",
+    "name": "mayhoo-cards-0.151.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261213-2213-cards-v0.151"
+ },
+ {
+  "assets": [
+   {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261213-2211-casino-v0.139/mayhoo-casino-0.139.apk",
+    "name": "mayhoo-casino-0.139.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261213-2211-casino-v0.139"
+ },
+ {
+  "assets": [
+   {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261213-2208-words-v0.38/mayhoo-words-0.38.apk",
+    "name": "mayhoo-words-0.38.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261213-2208-words-v0.38"
+ },
+ {
+  "assets": [
+   {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261213-2206-numbers-v0.49/mayhoo-numbers-0.49.apk",
+    "name": "mayhoo-numbers-0.49.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261213-2206-numbers-v0.49"
+ },
+ {
+  "assets": [
+   {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261213-2204-hub-v0.110/mayhoo-hub-0.110.apk",
+    "name": "mayhoo-hub-0.110.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261213-2204-hub-v0.110"
+ },
+ {
+  "assets": [
+   {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261213-2203-sports-v0.45/mayhoo-sports-0.45.apk",
+    "name": "mayhoo-sports-0.45.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261213-2203-sports-v0.45"
+ },
+ {
+  "assets": [
+   {
     "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261213-2139-learn-v0.72/mayhoo-learn-0.72.apk",
     "name": "mayhoo-learn-0.72.apk"
    }
@@ -233,17 +299,6 @@
  {
   "assets": [
    {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261213-1808-hub-v0.107/mayhoo-hub-0.107.apk",
-    "name": "mayhoo-hub-0.107.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261213-1808-hub-v0.107"
- },
- {
-  "assets": [
-   {
     "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261213-1806-learn-v0.70/mayhoo-learn-0.70.apk",
     "name": "mayhoo-learn-0.70.apk"
    }
@@ -288,17 +343,6 @@
  {
   "assets": [
    {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261213-0510-casino-v0.136/mayhoo-casino-0.136.apk",
-    "name": "mayhoo-casino-0.136.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261213-0510-casino-v0.136"
- },
- {
-  "assets": [
-   {
     "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261213-0454-puzzles-v0.136/mayhoo-puzzles-0.136.apk",
     "name": "mayhoo-puzzles-0.136.apk"
    }
@@ -306,28 +350,6 @@
   "draft": false,
   "prerelease": false,
   "tag_name": "20261213-0454-puzzles-v0.136"
- },
- {
-  "assets": [
-   {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261213-0452-numbers-v0.46/mayhoo-numbers-0.46.apk",
-    "name": "mayhoo-numbers-0.46.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261213-0452-numbers-v0.46"
- },
- {
-  "assets": [
-   {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261213-0450-words-v0.35/mayhoo-words-0.35.apk",
-    "name": "mayhoo-words-0.35.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261213-0450-words-v0.35"
  },
  {
   "assets": [
@@ -482,28 +504,6 @@
   "draft": false,
   "prerelease": false,
   "tag_name": "20261212-2302-rummy-v0.171"
- },
- {
-  "assets": [
-   {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261212-2259-cards-v0.148/mayhoo-cards-0.148.apk",
-    "name": "mayhoo-cards-0.148.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261212-2259-cards-v0.148"
- },
- {
-  "assets": [
-   {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261212-2241-sports-v0.42/mayhoo-sports-0.42.apk",
-    "name": "mayhoo-sports-0.42.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261212-2241-sports-v0.42"
  },
  {
   "assets": [
