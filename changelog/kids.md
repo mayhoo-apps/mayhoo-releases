@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.52 (2026-12-13, 30d5e10)
+- The "More help" card at the end of each game's tips now shows only once per app.
+- The back arrow sits in the middle of its circle now.
+
 ## 0.51 (2026-12-06, a9f7b58)
 - Updated a support library Google Play flagged as out of date.
 
