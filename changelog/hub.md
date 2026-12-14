@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.111 (2026-12-14, 7e696b6)
+- Mayhoo Party is coming: game night on one phone, with charades, drawing and a secret word game. Its tile says Soon for now.
+- Arrange: rest your finger on an app for a moment, then drag it any way you like, straight up and down too. Drag to the top or bottom edge and the page moves with you.
+
 ## 0.110 (2026-12-13, 425d0a5)
 - If you test some Mayhoo apps and have the public version of others, Update shows only on the ones you can really update.
 
