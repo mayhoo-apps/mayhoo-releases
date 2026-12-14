@@ -2,6 +2,12 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.52 (2026-12-14, b125734)
+- 🎨 Cleaner, flatter buttons and panels on the game screens, to match the menus.
+- 🎨 Every game has its own scene above the board: a cozy desk for Sudoku, a detective's hat for Killer Sudoku, an abacus for Kakuro, and more. Hootie sits on the board's edge when he has a hint, and a small line shows how many squares are filled.
+- Figures: the tiles sit lower, right above the keys, and Hootie's tips show above them.
+- Arrange: rest your finger on a tile for a moment, then drag it any way you like, straight up and down too. Drag to the top or bottom edge and the page moves with you.
+
 ## 0.49 (2026-12-13, 425d0a5)
 - The game in the big picture at the top now keeps its own spot in the grid too, so your tiles stay where you put them. The picture says Continue when you have a game in progress, and Play again when you don't.
 - The Daily tile shows when you have today's puzzle in progress.
