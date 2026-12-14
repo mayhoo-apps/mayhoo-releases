@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.46 (2026-12-14, 00e3d1d)
+- ✨ Tap a game you have in progress and you can now continue it or start a new one.
+- 🐛 Picking another level no longer ends the game you have in progress without asking.
+- 🐛 A new game no longer starts over when your phone closes the app in the background.
+
 ## 0.45 (2026-12-14, 8213f1b)
 - 🐛 A game you started before December 4 no longer disappears when you open it and leave without making a move.
 
