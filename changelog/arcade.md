@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.35 (2026-12-14, 6829176)
+- The game's name at the top no longer touches the pause button.
+
 ## 0.34 (2026-12-14, b125734)
 - 🎨 Cleaner, flatter buttons and panels on the game screens, to match the menus.
 
