@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.55 (2026-12-14, 5b744e0)
+- 🎨 Cleaner, flatter buttons and panels on the game screens, to match the menus.
+
 ## 0.54 (2026-12-14, 24c79fb)
 - 🎨 Games fit the phone better. Darts and Archery: the scores sit along the bottom, and big letters say whose throw it is.
 - Tic-Tac-Toe is made for a player at each end now: you both get your own score, "Your turn" and "Next round", facing you. X sits at the bottom, O at the top.
