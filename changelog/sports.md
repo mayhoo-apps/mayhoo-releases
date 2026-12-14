@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.48 (2026-12-14, 6829176)
+- Hoops O-W-L against Hootie: the bar says "You lead", not "You, you lead".
+
 ## 0.47 (2026-12-14, b125734)
 - Owl Lake: a game is now 3 casts or 5 (it was 5 or 10). Your best for 5 casts is kept; 3 casts starts fresh.
 - Owl Lake: each new game starts at a place on the lake picked at random, and tells you about it the first time you land there. Before, everyone started at the Old Dock.
