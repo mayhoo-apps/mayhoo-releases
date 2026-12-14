@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.141 (2026-12-14, b73aedd)
+- 🎨 Cleaner, flatter buttons and panels on the game screens, to match the menus.
+- Tracks: the B sign is no longer cut off when the line ends at the bottom left corner.
+- Menu: on a small phone with large text, a size and its best time no longer overlap.
+
 ## 0.140 (2026-12-14, 4e67320)
 - ✨ Every board now sits low, right above the buttons, so it's easier to reach with your thumb.
 - 🎨 Every game has its own picture in the space above the board: a toy train for Tracks, a basket of acorns, a bakery at night for Gridlock. Hootie steps in front of it when he has a hint, and leaves when you play on.
