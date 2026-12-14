@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.56 (2026-12-14, 6829176)
+- Go Fish: old speech bubbles no longer leave a faint ghost over the pond.
+
 ## 0.55 (2026-12-14, 5b744e0)
 - The animals wait for you while How to play is open.
 - Spot the Match: the animal's name is no longer cut off at the edge.
