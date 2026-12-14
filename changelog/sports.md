@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.49 (2026-12-14, 8213f1b)
+- Phone Putt and Disc Golf: a new round now plays different holes from the one you just played, and never opens on the same hole twice in a row. Before, a 3-hole round always put its easiest hole first, so the same hole opened most rounds.
+
 ## 0.48 (2026-12-14, 6829176)
 - Hoops O-W-L against Hootie: the bar says "You lead", not "You, you lead".
 
