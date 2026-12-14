@@ -2,6 +2,15 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.140 (2026-12-14, 4e67320)
+- ✨ Every board now sits low, right above the buttons, so it's easier to reach with your thumb.
+- 🎨 Every game has its own picture in the space above the board: a toy train for Tracks, a basket of acorns, a bakery at night for Gridlock. Hootie steps in front of it when he has a hint, and leaves when you play on.
+- HootDoku, Circuits, Pipes, Escape the Lot and Loose Ends: how far along you are is one small line at the top.
+- Acorns: the = and × clues are bigger and bolder, and each has its own color.
+- Tracks: the board fills the screen, so the squares are bigger.
+- Loose Ends: shapes are bigger, and a tap that just misses a lace still counts for it.
+- 🎨 New flat buttons, like the menu's.
+
 ## 0.139 (2026-12-13, 975da59)
 - Stitchwork: rows with lots of clues no longer run off the left edge of the screen.
 - Arrange: rest your finger on a tile for a moment, then drag it any way you like, straight up and down too. Drag to the top or bottom edge and the page moves with you.
