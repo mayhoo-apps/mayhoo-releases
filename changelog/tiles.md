@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.61 (2026-12-14, 6829176)
+- 🐛 The players and layout pickers on the menu show the whole choice on small phones and with large text.
+
 ## 0.60 (2026-12-14, 70c5513)
 - The panels around every table are flat navy now, with no gold edges, to match the new buttons. The gold ring still shows whose turn it is.
 
