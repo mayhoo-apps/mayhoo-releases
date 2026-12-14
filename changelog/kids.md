@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.57 (2026-12-14, 8213f1b)
+- Go Fish: one animal's answer no longer covers the other's question, and cards are named in words ("an Ace").
+
 ## 0.56 (2026-12-14, 6829176)
 - Go Fish: old speech bubbles no longer leave a faint ghost over the pond.
 
