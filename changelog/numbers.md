@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.53 (2026-12-14, 70c5513)
+- The size list on the menu: the size and your best time always have room between them.
+
 ## 0.52 (2026-12-14, b125734)
 - 🎨 Cleaner, flatter buttons and panels on the game screens, to match the menus.
 - 🎨 Every game has its own scene above the board: a cozy desk for Sudoku, a detective's hat for Killer Sudoku, an abacus for Kakuro, and more. Hootie sits on the board's edge when he has a hint, and a small line shows how many squares are filled.
