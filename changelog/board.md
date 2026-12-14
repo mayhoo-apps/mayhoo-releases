@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.44 (2026-12-14, 6829176)
+- The menu's drop-downs show the whole choice ("Medium · vs 3") when you have a game in progress.
+
 ## 0.43 (2026-12-14, 974701d)
 - 🎨 The same modern look in play as in the menu: flat buttons with one amber one for the next step, and flat player panels without outlines. The gold ring still means it's your move. Boards and pieces are unchanged.
 
