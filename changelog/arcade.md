@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.36 (2026-12-14, 00e3d1d)
+- A level you leave is kept even if Android closes the app while you are away. Before, a new game could start over.
+
 ## 0.35 (2026-12-14, 6829176)
 - The game's name at the top no longer touches the pause button.
 
