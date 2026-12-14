@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.59 (2026-12-14, 5b744e0)
+- 🎨 Cleaner, flatter buttons and panels on the game screens, to match the menus.
+- ✨ Mahjong Solitaire: the tiles sit lower, in a tray by your thumb, with a tea table painted above them. Hootie's tips and the game's messages show there now.
+
 ## 0.58 (2026-12-14, 6a584c2)
 - ✨ Mahjong Solitaire: the tiles sit lower, in a tray by your thumb, with a tea table painted above them. Hootie's tips and the game's messages show there now.
 
