@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.109 (2026-12-14, 70c5513)
+- Acorn Pop: in the menu, Counted moves and its level number no longer run together.
+
 ## 0.108 (2026-12-14, 5b744e0)
 - 🎨 Cleaner, flatter buttons and panels on the game screens, to match the menus.
 - Picture Snap: the picture list answers right away after you change the size, and keeps its place.
