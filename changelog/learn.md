@@ -2,6 +2,13 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.73 (2026-12-14, 0d92852)
+- 🎨 Math Flash: the keypad sits at the bottom now, with the question right above it, so your thumb is always close. A cozy desk fills the space above, and Hootie pops up there when he has a tip, without moving the keys.
+- Balance: tap anywhere on a pan to take one acorn off. The messages are shorter once you start moving, the progress dots are bigger, and Start over asks first when you've made a few moves.
+- Math Solitaire: bigger sums on the cards, and New game asks before it clears a game you're playing.
+- New flat buttons in every game, and taller region buttons in Maps.
+- Arrange: rest your finger on a tile for a moment, then drag it any way you like, straight up and down too. Drag to the top or bottom edge and the page moves with you.
+
 ## 0.72 (2026-12-13, 489999b)
 - The game in the big picture at the top now keeps its own spot in the grid too, so your tiles stay where you put them. The picture says Continue when you have a game in progress, and Play again when you don't.
 
