@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.74 (2026-12-14, 974701d)
+- 🎨 Cleaner, flatter buttons and panels on the game screens, to match the menus.
+- 🗺️ Maps: sharper maps, and no more slivers of sea between countries when you zoom in. Land around a region is plain gray now, and Russia shows beside Europe. Kazakhstan and Cuba join the countries you can find.
+- Balance: tap where the acorns are, or were, to take another one. An extra tap never takes the box. Levels with two scales have a sturdier post.
+
 ## 0.73 (2026-12-14, 0d92852)
 - 🎨 Math Flash: the keypad sits at the bottom now, with the question right above it, so your thumb is always close. A cozy desk fills the space above, and Hootie pops up there when he has a tip, without moving the keys.
 - Balance: tap anywhere on a pan to take one acorn off. The messages are shorter once you start moving, the progress dots are bigger, and Start over asks first when you've made a few moves.
