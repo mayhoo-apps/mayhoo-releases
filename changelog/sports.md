@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.50 (2026-12-14, 00e3d1d)
+- 🎉 Phone Putt: the course grew from 9 holes to 24. New: Dogleg, Twin Mills, Sandy Lane, Lily Pond, Downhill Run, Side Hill, Night Watch, Back Door, Parliament, Mill Bend, Funnel, Two Paths, Creek Crossing, Fairground and Three Lanes. A round is still 3 or 9 holes, drawn fresh from the 24.
+- Every game: a game started new from the menu is no longer lost when Android closes the app in the background.
+- Phone Putt and Disc Golf: the line above the course no longer wraps and leaves "3" alone on a third line; the type shrinks to fit.
+
 ## 0.49 (2026-12-14, 8213f1b)
 - Phone Putt and Disc Golf: a new round now plays different holes from the one you just played, and never opens on the same hole twice in a row. Before, a 3-hole round always put its easiest hole first, so the same hole opened most rounds.
 
