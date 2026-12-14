@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.57 (2026-12-14, 9b87589)
+- Tic-Tac-Toe, Match, Darts and Archery: a game you just started is no longer lost if your phone closes the app in the background.
+- Darts: coming back in the middle of a turn shows your score with the darts you've already thrown.
+- The game's name at the top is bright white now, so it's easier to read over the picture.
+
 ## 0.56 (2026-12-14, 00e3d1d)
 - 🎨 New tables to play on: a garden table with fairy lights for Tic-Tac-Toe, and a walnut and brass games table for Double Take.
 
