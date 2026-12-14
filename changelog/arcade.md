@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.34 (2026-12-14, b125734)
+- 🎨 Cleaner, flatter buttons and panels on the game screens, to match the menus.
+
 ## 0.33 (2026-12-14, 0e5d1fa)
 - ✨ More room for your thumb: nothing sits under the game while you play, so you can't hit Restart by accident. A new pause button at the top has Resume, Restart and Level #.
 - Come back to a level after a call or another app and it waits for you, paused.
