@@ -2,6 +2,13 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.54 (2026-12-14, 24c79fb)
+- 🎨 Games fit the phone better. Darts and Archery: the scores sit along the bottom, and big letters say whose throw it is.
+- Tic-Tac-Toe is made for a player at each end now: you both get your own score, "Your turn" and "Next round", facing you. X sits at the bottom, O at the top.
+- Match, Double Take, Snakes, Sumo Push and Table Tennis: the back arrow has its own corner with a "?" for the rules, and it asks before it leaves a match you're in the middle of.
+- Table Tennis: a bigger pause button. Sumo Push: a wooden floor all the way around the ring. Snakes: the dots say "Rounds won".
+- Double Take: Hootie no longer gets a free turn while you're away from the game.
+
 ## 0.53 (2026-12-13, 975da59)
 - The game in the big picture at the top now keeps its own spot in the grid too, so your tiles stay where you put them. The picture says Continue when you have a game in progress, and Play again when you don't.
 - Match: a two-player game you reopen and leave again is no longer lost.
