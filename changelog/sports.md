@@ -2,6 +2,15 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.47 (2026-12-14, b125734)
+- Owl Lake: a game is now 3 casts or 5 (it was 5 or 10). Your best for 5 casts is kept; 3 casts starts fresh.
+- Owl Lake: each new game starts at a place on the lake picked at random, and tells you about it the first time you land there. Before, everyone started at the Old Dock.
+- Owl Lake: after each cast, the fish you've caught this game hang together on a line across the top, with what they weigh in all.
+- Owl Lake: a new Fish book button. It keeps every kind of fish you've caught, how many and your biggest, and a second tab shows all 25 fish in the lake with the ones you haven't caught yet as shadows.
+- Passing the phone: the big "Player 2 up" card is flat amber now, like the other buttons.
+- 🎨 Cleaner, flatter buttons and panels on the game screens, to match the menus.
+- Owl Lake and Hoops: the bar at the bottom no longer cuts off a long instruction when your phone's text is set larger.
+
 ## 0.46 (2026-12-13, daa8461)
 - Disc Golf: the three discs you pick from now show whole, above the bar at the bottom. Wind is in mph, as on the Driving Range.
 - The phone button that switches between swinging and the screen sits in a ring like the other buttons and is easier to tap.
