@@ -2,6 +2,12 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.108 (2026-12-14, 5b744e0)
+- 🎨 Cleaner, flatter buttons and panels on the game screens, to match the menus.
+- Picture Snap: the picture list answers right away after you change the size, and keeps its place.
+- The board no longer moves when the sentence under it changes.
+- Acorn Pop: the name at the top fits when you play with Infinite moves.
+
 ## 0.107 (2026-12-14, 0845b81)
 - Every game has the new flat buttons, and after a win they sit under the board instead of over it.
 - Corner Shop: the shelves sit lower, near your thumb. Early levels have bigger shelves and goods, and later levels grow to ten and then twelve shelves. Levels 24 and up are new puzzles.
