@@ -2,6 +2,12 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.54 (2026-12-14, a81aac4)
+- 🎨 Bigger for little fingers: the back arrow, the "?" and the buttons on the How it works cards.
+- Star counts in Go Fish and Old Maid are bigger, and Spot the Match shows the cards left in a round badge.
+- The win screen shows your stars filling up toward the next card back.
+- Old Maid: picture names are bigger, and tapping one of your cards lets Hoots say what it is.
+
 ## 0.53 (2026-12-13, 9c58852)
 - If you open the app while your phone is still restoring your saved games, it now waits for them. Before, it could crash and lose them.
 
