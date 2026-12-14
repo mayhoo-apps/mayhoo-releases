@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.58 (2026-12-14, 00e3d1d)
+- A game you just started is still there when you come back, even if your phone closed the app while you were away. Before, it could start over.
+
 ## 0.57 (2026-12-14, 8213f1b)
 - Go Fish: one animal's answer no longer covers the other's question, and cards are named in words ("an Ace").
 
