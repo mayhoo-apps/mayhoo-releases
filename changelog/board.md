@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.45 (2026-12-14, 8213f1b)
+- 🐛 A game you started before December 4 no longer disappears when you open it and leave without making a move.
+
 ## 0.44 (2026-12-14, 6829176)
 - The menu's drop-downs show the whole choice ("Medium · vs 3") when you have a game in progress.
 
