@@ -2,6 +2,12 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.39 (2026-12-14, af5c6c4)
+- 🎨 Fourfold has a sea floor with four little piles of treasure above the board, and a small line shows how many groups you've found.
+- 🎨 Hunch has a little mystery on the sea floor above your guesses, and the guesses sit closer to the keys.
+- Fourfold and Hunch: Hootie now looks over the top of the board when he has a hint. Tap "Got it" or play on and he leaves.
+- Arrange: rest your finger on a tile for a moment, then drag it any way you like, straight up and down too. Drag to the top or bottom edge and the page moves with you.
+
 ## 0.38 (2026-12-13, 425d0a5)
 - The game in the big picture at the top now keeps its own spot in the grid too, so your tiles stay where you put them. The picture says Continue when you have a game in progress, and Play again when you don't.
 
