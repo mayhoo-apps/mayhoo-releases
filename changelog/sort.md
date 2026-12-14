@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.110 (2026-12-14, 8213f1b)
+- 🎨 More room for the games: Undo is a small arrow at the top now, and the row of buttons at the bottom is gone. Tap the level at the top to restart it, go to another one, or copy it for a friend.
+- The game's name at the top is white and easier to read.
+
 ## 0.109 (2026-12-14, 70c5513)
 - Acorn Pop: in the menu, Counted moves and its level number no longer run together.
 
