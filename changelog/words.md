@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.40 (2026-12-14, b73aedd)
+- 🎨 Cleaner, flatter buttons and panels on the game screens, to match the menus.
+- Hunch: Hootie now shows up beside his hint on more phones, not just his words.
+
 ## 0.39 (2026-12-14, af5c6c4)
 - 🎨 Fourfold has a sea floor with four little piles of treasure above the board, and a small line shows how many groups you've found.
 - 🎨 Hunch has a little mystery on the sea floor above your guesses, and the guesses sit closer to the keys.
