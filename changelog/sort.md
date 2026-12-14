@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.111 (2026-12-14, 00e3d1d)
+- The board stays put when you win: the line at the top always fits on one line.
+
 ## 0.110 (2026-12-14, 8213f1b)
 - 🎨 More room for the games: Undo is a small arrow at the top now, and the row of buttons at the bottom is gone. Tap the level at the top to restart it, go to another one, or copy it for a friend.
 - The game's name at the top is white and easier to read.
