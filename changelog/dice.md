@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.63 (2026-12-14, 6829176)
+- The pickers on the menu always show your whole choice, on small phones and with large text too.
+
 ## 0.62 (2026-12-14, 974701d)
 - 🎨 Cleaner, flatter buttons and panels on the game screens, to match the menus.
 - Arrange: rest your finger on a tile for a moment, then drag it any way you like, straight up and down too. Drag to the top or bottom edge and the page moves with you.
