@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.64 (2026-12-14, 00e3d1d)
+- Tap a game you have in progress and it asks: Continue, or New game. Starting over is easy to find now.
+
 ## 0.63 (2026-12-14, 6829176)
 - The pickers on the menu always show your whole choice, on small phones and with large text too.
 
