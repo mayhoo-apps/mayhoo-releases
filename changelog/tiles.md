@@ -2,6 +2,13 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.62 (2026-12-14, 00e3d1d)
+- 🐛 A game you started before December 4 no longer disappears when you open it and leave without making a move.
+- ✨ The line of words and buttons under the board is gone in Jewelers, Mosaic, Sunfield, Up North, Hootlands and the dominoes games. Buttons sit beside your own things, and messages show over the free space and then leave.
+- Jewelers: the gems you can take and the gems you have are in separate panels now.
+- Tapping a game in progress asks if you want to go back to it or start a new one. "Start a new game" is in every game's drop-down too.
+- 🐛 A game you just started no longer starts over if your phone closes the app while you're doing something else.
+
 ## 0.61 (2026-12-14, 6829176)
 - 🐛 The players and layout pickers on the menu show the whole choice on small phones and with large text.
 
