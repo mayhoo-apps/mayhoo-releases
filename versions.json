@@ -2,6 +2,50 @@
  {
   "assets": [
    {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261214-0954-kids-v0.57/mayhoo-kids-0.57.apk",
+    "name": "mayhoo-kids-0.57.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261214-0954-kids-v0.57"
+ },
+ {
+  "assets": [
+   {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261214-0951-board-v0.45/mayhoo-board-0.45.apk",
+    "name": "mayhoo-board-0.45.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261214-0951-board-v0.45"
+ },
+ {
+  "assets": [
+   {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261214-0931-sports-v0.49/mayhoo-sports-0.49.apk",
+    "name": "mayhoo-sports-0.49.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261214-0931-sports-v0.49"
+ },
+ {
+  "assets": [
+   {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261214-0925-sort-v0.110/mayhoo-sort-0.110.apk",
+    "name": "mayhoo-sort-0.110.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261214-0925-sort-v0.110"
+ },
+ {
+  "assets": [
+   {
     "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261214-0653-dice-v0.63/mayhoo-dice-0.63.apk",
     "name": "mayhoo-dice-0.63.apk"
    }
@@ -321,17 +365,6 @@
  {
   "assets": [
    {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261214-0054-sort-v0.107/mayhoo-sort-0.107.apk",
-    "name": "mayhoo-sort-0.107.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261214-0054-sort-v0.107"
- },
- {
-  "assets": [
-   {
     "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261214-0042-puzzles-v0.140/mayhoo-puzzles-0.140.apk",
     "name": "mayhoo-puzzles-0.140.apk"
    }
@@ -361,39 +394,6 @@
   "draft": false,
   "prerelease": false,
   "tag_name": "20261214-0015-learn-v0.73"
- },
- {
-  "assets": [
-   {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261214-0003-kids-v0.54/mayhoo-kids-0.54.apk",
-    "name": "mayhoo-kids-0.54.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261214-0003-kids-v0.54"
- },
- {
-  "assets": [
-   {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261213-2348-sports-v0.46/mayhoo-sports-0.46.apk",
-    "name": "mayhoo-sports-0.46.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261213-2348-sports-v0.46"
- },
- {
-  "assets": [
-   {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261213-2252-board-v0.42/mayhoo-board-0.42.apk",
-    "name": "mayhoo-board-0.42.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261213-2252-board-v0.42"
  },
  {
   "assets": [
