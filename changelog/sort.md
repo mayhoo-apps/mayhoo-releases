@@ -2,6 +2,14 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.107 (2026-12-14, 0845b81)
+- Every game has the new flat buttons, and after a win they sit under the board instead of over it.
+- Corner Shop: the shelves sit lower, near your thumb. Early levels have bigger shelves and goods, and later levels grow to ten and then twelve shelves. Levels 24 and up are new puzzles.
+- Car Pool: a tap just beside a car counts for the nearest one, so the little cars are easier to hit.
+- Car Pool, Parking sort and Blaster sort: bigger, clearer labels, and the road counter in Parking sort says what it counts.
+- Picture Snap: the finished picture now shows above the board as a guide, and the board sits lower, nearer your thumb.
+- Blaster drop: the blasters are bigger on the early levels.
+
 ## 0.106 (2026-12-13, 975da59)
 - The game in the big picture at the top now keeps its own spot in the grid too, so your tiles stay where you put them. The picture says Continue when you have a game in progress, and Play again when you don't.
 - Arrange: rest your finger on a tile for a moment, then drag it any way you like, straight up and down too. Drag to the top or bottom edge and the page moves with you.
