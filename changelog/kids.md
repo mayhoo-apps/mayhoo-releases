@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.55 (2026-12-14, 5b744e0)
+- The animals wait for you while How to play is open.
+- Spot the Match: the animal's name is no longer cut off at the edge.
+
 ## 0.54 (2026-12-14, a81aac4)
 - 🎨 Bigger for little fingers: the back arrow, the "?" and the buttons on the How it works cards.
 - Star counts in Go Fish and Old Maid are bigger, and Spot the Match shows the cards left in a round badge.
