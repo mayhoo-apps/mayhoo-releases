@@ -2,6 +2,13 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.33 (2026-12-14, 0e5d1fa)
+- ✨ More room for your thumb: nothing sits under the game while you play, so you can't hit Restart by accident. A new pause button at the top has Resume, Restart and Level #.
+- Come back to a level after a call or another app and it waits for you, paused.
+- Easier to read: words on snow have a dark backing, and lives and misses are bigger.
+- ✨ Hoot Maze: the middle of each side is open now. Go out on the left and come in on the right, or out the top and in at the bottom. Watch out, cats can too!
+- Slice Fest: a piece you cut off stays off while the fruit spins.
+
 ## 0.32 (2026-12-13, 975da59)
 - The game in the big picture at the top now keeps its own spot in the grid too, so your tiles stay where you put them. The picture says Continue when you have a game in progress, and Play again when you don't.
 - Arrange: rest your finger on a tile for a moment, then drag it any way you like, straight up and down too. Drag to the top or bottom edge and the page moves with you.
