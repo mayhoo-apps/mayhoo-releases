@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.56 (2026-12-14, 00e3d1d)
+- 🎨 New tables to play on: a garden table with fairy lights for Tic-Tac-Toe, and a walnut and brass games table for Double Take.
+
 ## 0.55 (2026-12-14, 5b744e0)
 - 🎨 Cleaner, flatter buttons and panels on the game screens, to match the menus.
 
