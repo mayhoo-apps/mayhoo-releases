@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.141 (2026-12-14, 70c5513)
+- 🎨 The card shoe in Blackjack and Baccarat holds our owl cards now. In Blackjack it stands up beside the dealer's chip tray.
+
 ## 0.140 (2026-12-14, b125734)
 - 🎨 Cleaner, flatter buttons and panels on the game screens, to match the menus.
 - 🎨 New printed tables for Craps, Roulette and Blackjack, made to fit a phone and fill the width of the screen.
