@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.43 (2026-12-14, 974701d)
+- 🎨 The same modern look in play as in the menu: flat buttons with one amber one for the next step, and flat player panels without outlines. The gold ring still means it's your move. Boards and pieces are unchanged.
+
 ## 0.42 (2026-12-13, 975da59)
 - The game in the big picture at the top now keeps its own spot in the grid too, so your tiles stay where you put them. The picture says Continue when you have a game in progress, and Play again when you don't.
 - Chinese Checkers: a game you open and leave without a move no longer counts as in progress.
