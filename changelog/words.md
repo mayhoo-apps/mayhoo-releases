@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.41 (2026-12-14, 6829176)
+- Hunch: Hootie's opening tip no longer comes back after your first guess.
+
 ## 0.40 (2026-12-14, b73aedd)
 - 🎨 Cleaner, flatter buttons and panels on the game screens, to match the menus.
 - Hunch: Hootie now shows up beside his hint on more phones, not just his words.
