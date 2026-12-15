@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.75 (2026-12-15, b479331)
+- The game's name at the top is bright white now, so it's easier to read over the picture.
+- Adjust frequency of popups.
+- Maps: Russia is one of the countries to find in Europe, and now you can see it there.
+
 ## 0.74 (2026-12-14, 974701d)
 - 🎨 Cleaner, flatter buttons and panels on the game screens, to match the menus.
 - 🗺️ Maps: sharper maps, and no more slivers of sea between countries when you zoom in. Land around a region is plain gray now, and Russia shows beside Europe. Kazakhstan and Cuba join the countries you can find.
