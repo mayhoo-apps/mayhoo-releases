@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.112 (2026-12-15, 1410697)
+- Tap an app marked Soon to read all about it. The message used to be cut off.
+- Arrange: the page now scrolls up as soon as you drag an app near the top, just under the clock.
+
 ## 0.111 (2026-12-14, 7e696b6)
 - Mayhoo Party is coming: game night on one phone, with charades, drawing and a secret word game. Its tile says Soon for now.
 - Arrange: rest your finger on an app for a moment, then drag it any way you like, straight up and down too. Drag to the top or bottom edge and the page moves with you.
