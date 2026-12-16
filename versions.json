@@ -2,6 +2,17 @@
  {
   "assets": [
    {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261216-2203-sports-v0.54/mayhoo-sports-0.54.apk",
+    "name": "mayhoo-sports-0.54.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261216-2203-sports-v0.54"
+ },
+ {
+  "assets": [
+   {
     "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261216-2145-tiles-v0.65/mayhoo-tiles-0.65.apk",
     "name": "mayhoo-tiles-0.65.apk"
    }
@@ -97,17 +108,6 @@
   "draft": false,
   "prerelease": false,
   "tag_name": "20261216-0747-words-v0.42"
- },
- {
-  "assets": [
-   {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261216-0743-sports-v0.51/mayhoo-sports-0.51.apk",
-    "name": "mayhoo-sports-0.51.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261216-0743-sports-v0.51"
  },
  {
   "assets": [
