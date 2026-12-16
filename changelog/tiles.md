@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.64 (2026-12-16, b04052f)
+- Your name in Settings says when it's synced from the Hub. Tap it to use another name in this app, or tick Sync with Hub to go back.
+
 ## 0.63 (2026-12-16, b29c0ee)
 - ✨ Your own name and first letter on the table. Type it in Mayhoo Hub, or in Settings here. Blank still says "You".
 - The first player changes from game to game, so you don't always start.
