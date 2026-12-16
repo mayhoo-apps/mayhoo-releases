@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.52 (2026-12-16, 1457101)
+- A game you leave in the middle is still there after the app updates. With this one update, games left in the middle may still start over.
+
 ## 0.51 (2026-12-16, b04052f)
 - ✨ Your own name is on the scoreboards now. It's the name you gave Hootie in the Hub, or type one in Settings.
 - Your name in Settings says when it's synced from the Hub. Tap it to use another name in this app, or tick Sync with Hub to go back.
