@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.66 (2026-12-16, 297c188)
+- 🐛 The drop-down under a game shows the number of players or layout you just picked. It kept showing the old one.
+
 ## 0.65 (2026-12-16, dc8b7a8)
 - ✨ Jewelers: play to 20 points for a longer game, with more time to use the cards you've built up. Set Points to win to 15 or 20 in the drop-down under the game.
 
