@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.66 (2026-12-16, 0bdce42)
+- ✨ You can't miss who won: the winner's picture and "You win!" in big letters, in every dice game.
+
 ## 0.65 (2026-12-16, b04052f)
 - ✨ Your own name is on your score now, with your first letter as your picture. It's the name you gave Hootie in the Hub, or type one in Settings.
 - Your name in Settings says when it's synced from the Hub. Tap it to use another name in this app, or tick Sync with Hub to go back.
