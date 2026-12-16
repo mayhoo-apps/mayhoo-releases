@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.114 (2026-12-16, b29c0ee)
+- ✨ Hootie asks what to call you, and your games can use your name instead of "You". Change it any time in Settings, or leave it blank.
+
 ## 0.113 (2026-12-15, 8e82b3f)
 - Mayhoo Strategy is coming: longer board games to think about, against the bots or around one phone. Its tile says Soon for now.
 
