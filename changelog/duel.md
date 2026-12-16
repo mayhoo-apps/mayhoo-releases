@@ -2,6 +2,13 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.58 (2026-12-16, b04052f)
+- ✨ Your own name is on the scoreboards now. It's the name you gave Hootie in the Hub, or type one in Settings.
+- Your name in Settings says when it's synced from the Hub. Tap it to use another name in this app, or tick Sync with Hub to go back.
+- ✨ Two or more people: type your names before you start, and they take the place of Red, Blue and Player 1.
+- Darts, Archery, Match, Table Tennis and Tic-Tac-Toe: a different player goes first each new game.
+- Adjust frequency of popups.
+
 ## 0.57 (2026-12-14, 9b87589)
 - Tic-Tac-Toe, Match, Darts and Archery: a game you just started is no longer lost if your phone closes the app in the background.
 - Darts: coming back in the middle of a turn shows your score with the darts you've already thrown.
