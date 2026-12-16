@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.54 (2026-12-16, 3fd740e)
+- ✨ When a game ends, a big card says who won and the score, in all nine games.
+
 ## 0.53 (2026-12-16, f0cc263)
 - 🎨 An illustrated splash screen welcomes you to Mayhoo Sports.
 
