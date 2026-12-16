@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.37 (2026-12-16, c8f8cb2)
+- The game's name at the top is bright white now, so it's easier to read over the picture.
+- Adjust frequency of popups.
+- A level you leave part way now survives app updates. This one update may start it over, but on the same level.
+
 ## 0.36 (2026-12-14, 00e3d1d)
 - A level you leave is kept even if Android closes the app while you are away. Before, a new game could start over.
 
