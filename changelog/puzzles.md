@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.142 (2026-12-16, ae45969)
+- Adjust frequency of popups.
+- Calendar: days without a puzzle are gray now, and it goes back only as far as the first puzzle.
+
 ## 0.141 (2026-12-14, b73aedd)
 - 🎨 Cleaner, flatter buttons and panels on the game screens, to match the menus.
 - Tracks: the B sign is no longer cut off when the line ends at the bottom left corner.
