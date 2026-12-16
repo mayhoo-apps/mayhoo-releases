@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.76 (2026-12-16, ae45969)
+- Math Flash: the streak calendar goes back only as far as your first round.
+
 ## 0.75 (2026-12-15, b479331)
 - The game's name at the top is bright white now, so it's easier to read over the picture.
 - Adjust frequency of popups.
