@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.67 (2026-12-16, 7c80d63)
+- Left Right Hoot: New game no longer closes the app after some games.
+
 ## 0.66 (2026-12-16, 0bdce42)
 - ✨ You can't miss who won: the winner's picture and "You win!" in big letters, in every dice game.
 
