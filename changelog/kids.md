@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.59 (2026-12-16, b29c0ee)
+- ✨ Play with your own name! A grown-up can type it in Settings (hold the Grown-ups button). If more than one kid plays, leave it blank and the games say "You".
+- Who goes first changes from game to game in Go Fish, Memory and Old Maid.
+
 ## 0.58 (2026-12-14, 00e3d1d)
 - A game you just started is still there when you come back, even if your phone closed the app while you were away. Before, it could start over.
 
