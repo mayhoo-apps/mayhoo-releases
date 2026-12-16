@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.53 (2026-12-16, f0cc263)
+- 🎨 An illustrated splash screen welcomes you to Mayhoo Sports.
+
 ## 0.52 (2026-12-16, 1457101)
 - A game you leave in the middle is still there after the app updates. With this one update, games left in the middle may still start over.
 
