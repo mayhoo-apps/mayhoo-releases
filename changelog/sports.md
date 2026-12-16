@@ -2,6 +2,19 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.51 (2026-12-16, b04052f)
+- ✨ Your own name is on the scoreboards now. It's the name you gave Hootie in the Hub, or type one in Settings.
+- Your name in Settings says when it's synced from the Hub. Tap it to use another name in this app, or tick Sync with Hub to go back.
+- ✨ Multiplayer: type everybody's names before you start, and pick colors.
+- A different player goes first each new game, and Hootie takes his turn at it too.
+- Hoops: Hootie holds the ball over his head with both wings to shoot, so it leaves from where he holds it.
+- ✨ Phone Putt: a new hole, Three Terraces. Tee off on the bottom terrace and find the pipe that sends your ball out onto the next one. The cup is on the top terrace.
+- ✨ Phone Putt: a new hole, Three Terraces. Tee off on the top terrace and find the pipe that drops your ball to the next one down. The cup is on the third.
+- Phone Putt, Disc Golf, Bowling and Driving Range: the line reads "You are in for a birdie!" and "You putt", not "You is in" and "You putts".
+- Phone Putt: Three Lanes has its white rail behind the tee.
+- The game's name at the top is bright white now, so it's easier to read over the picture.
+- Adjust frequency of popups.
+
 ## 0.50 (2026-12-14, 00e3d1d)
 - 🎉 Phone Putt: the course grew from 9 holes to 24. New: Dogleg, Twin Mills, Sandy Lane, Lily Pond, Downhill Run, Side Hill, Night Watch, Back Door, Parliament, Mill Bend, Funnel, Two Paths, Creek Crossing, Fairground and Three Lanes. A round is still 3 or 9 holes, drawn fresh from the 24.
 - Every game: a game started new from the menu is no longer lost when Android closes the app in the background.
