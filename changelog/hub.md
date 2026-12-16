@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.115 (2026-12-16, 77b4d70)
+- Hootie says hi when he asks your name.
+
 ## 0.114 (2026-12-16, b29c0ee)
 - ✨ Hootie asks what to call you, and your games can use your name instead of "You". Change it any time in Settings, or leave it blank.
 
