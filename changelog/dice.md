@@ -2,6 +2,14 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.65 (2026-12-16, b04052f)
+- ✨ Your own name is on your score now, with your first letter as your picture. It's the name you gave Hootie in the Hub, or type one in Settings.
+- Your name in Settings says when it's synced from the Hub. Tap it to use another name in this app, or tick Sync with Hub to go back.
+- ✨ Passing the phone? Type everybody's name and tap a circle to pick a color. Leave a name blank for Player 1, Player 2.
+- A different player goes first each new game.
+- The game's name at the top is bright white now, so it's easier to read over the picture.
+- Adjust frequency of popups.
+
 ## 0.64 (2026-12-14, 00e3d1d)
 - Tap a game you have in progress and it asks: Continue, or New game. Starting over is easy to find now.
 
