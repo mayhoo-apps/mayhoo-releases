@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.54 (2026-12-16, ae45969)
+- The game's name at the top is bright white now, so it's easier to read over the picture.
+- Adjust frequency of popups.
+- Calendar: days without a puzzle are gray now, and it goes back only as far as the first puzzle.
+
 ## 0.53 (2026-12-14, 70c5513)
 - The size list on the menu: the size and your best time always have room between them.
 
