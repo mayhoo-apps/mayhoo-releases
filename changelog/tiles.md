@@ -2,6 +2,13 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.63 (2026-12-16, b29c0ee)
+- ✨ Your own name and first letter on the table. Type it in Mayhoo Hub, or in Settings here. Blank still says "You".
+- The first player changes from game to game, so you don't always start.
+- The game's name at the top is bright white now, so it's easier to read over the picture.
+- Up North: when you follow Hootie's hint, only the tile for the animal is ringed in blue.
+- Adjust frequency of popups.
+
 ## 0.62 (2026-12-14, 00e3d1d)
 - 🐛 A game you started before December 4 no longer disappears when you open it and leave without making a move.
 - ✨ The line of words and buttons under the board is gone in Jewelers, Mosaic, Sunfield, Up North, Hootlands and the dominoes games. Buttons sit beside your own things, and messages show over the free space and then leave.
