@@ -2,6 +2,12 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.42 (2026-12-16, b04052f)
+- ✨ Wordwright: your own name is over your score. It's the name you gave Hootie in the Hub, or type one in Settings. With two players, type both names and pick colors.
+- Your name in Settings says when it's synced from the Hub. Tap it to use another name in this app, or tick Sync with Hub to go back.
+- Wordwright: you and Hootie take turns going first.
+- Adjust frequency of popups.
+
 ## 0.41 (2026-12-14, 6829176)
 - Hunch: Hootie's opening tip no longer comes back after your first guess.
 
