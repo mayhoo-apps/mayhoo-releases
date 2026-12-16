@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.43 (2026-12-16, ae45969)
+- Calendar: days without a puzzle are gray now, and it goes back only as far as the first puzzle.
+
 ## 0.42 (2026-12-16, b04052f)
 - ✨ Wordwright: your own name is over your score. It's the name you gave Hootie in the Hub, or type one in Settings. With two players, type both names and pick colors.
 - Your name in Settings says when it's synced from the Hub. Tap it to use another name in this app, or tick Sync with Hub to go back.
