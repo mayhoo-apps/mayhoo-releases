@@ -2,6 +2,14 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.47 (2026-12-16, b04052f)
+- ✨ Your own name is beside the board now, with your first letter as your picture. It's the name you gave Hootie in the Hub, or type one in Settings.
+- Your name in Settings says when it's synced from the Hub. Tap it to use another name in this app, or tick Sync with Hub to go back.
+- ✨ Two or more people on one phone? Type everybody's names before a new game.
+- A different player goes first each new game, so you take turns with the colors too. You can still tap a button to change who starts in Checkers, Chess and Reversi.
+- The game's name at the top is bright white now, so it's easier to read over the picture.
+- Adjust frequency of popups.
+
 ## 0.46 (2026-12-14, 00e3d1d)
 - ✨ Tap a game you have in progress and you can now continue it or start a new one.
 - 🐛 Picking another level no longer ends the game you have in progress without asking.
