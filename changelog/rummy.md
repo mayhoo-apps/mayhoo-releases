@@ -2,6 +2,12 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.176 (2026-12-16, b04052f)
+- ✨ Your own name is at the table and on the scores now. It's the name you gave Hootie in the Hub, or type one in Settings.
+- Your name in Settings says when it's synced from the Hub. Tap it to use another name in this app, or tick Sync with Hub to go back.
+- The game's name at the top is bright white now, so it's easier to read over the picture.
+- Adjust frequency of popups.
+
 ## 0.175 (2026-12-14, b73aedd)
 - 🎨 Cleaner, flatter buttons and panels on the game screens, to match the menus.
 
