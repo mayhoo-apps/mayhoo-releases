@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.120 (2026-12-17, 482f9cb)
+- Parking sort: a half-played level from before the new levels now starts over at the same level number.
+
 ## 0.119 (2026-12-17, 7d2d503)
 - ✨ Parking sort gets harder much more gradually. There's always a spare garage, and new colors, "?" cars, P garages, locks and timed gates come later and further apart. Every level is a new puzzle; you keep your place, but a half-played level starts over.
 
