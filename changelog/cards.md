@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.154 (2026-12-17, 416bebc)
+- 🎨 A new app icon, and a new opening picture with Hootie.
+
 ## 0.153 (2026-12-16, b04052f)
 - ✨ Your own name is at the table and on the scores now. It's the name you gave Hootie in the Hub, or type one in Settings.
 - Your name in Settings says when it's synced from the Hub. Tap it to use another name in this app, or tick Sync with Hub to go back.
