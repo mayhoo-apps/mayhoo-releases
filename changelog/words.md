@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.44 (2026-12-17, abf6d4e)
+- The Replay arrow at the top of a finished puzzle now works wherever you tap it.
+
 ## 0.43 (2026-12-16, ae45969)
 - Calendar: days without a puzzle are gray now, and it goes back only as far as the first puzzle.
 
