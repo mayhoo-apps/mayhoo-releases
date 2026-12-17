@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.58 (2026-12-17, 9e97ecf)
+- Hoops: the ball and its shadow stay behind Hootie when a shot lands past him.
+
 ## 0.57 (2026-12-17, 72110fc)
 - Bowling: a gutter ball and then all ten pins is a spare now. It was called a strike, with an X on the score sheet. The score was already right.
 - Hoops: Hootie lowers his wings after he shoots.
