@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.113 (2026-12-17, 8748357)
+- Restart is back in plain sight, beside the level at the top.
+- Undo still works after you leave a level and come back to it.
+
 ## 0.112 (2026-12-17, f0eb310)
 - Parking sort: cars that pull out no longer turn straight back into their own garage ahead of the cars already circling.
 - Adjust frequency of popups.
