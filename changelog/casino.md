@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.142 (2026-12-17, 416bebc)
+- 🎨 A new app icon, and a new opening picture with Hootie.
+- The game's name at the top is bright white now, so it's easier to read over the picture.
+- Adjust frequency of popups.
+
 ## 0.141 (2026-12-14, 70c5513)
 - 🎨 The card shoe in Blackjack and Baccarat holds our owl cards now. In Blackjack it stands up beside the dealer's chip tray.
 
