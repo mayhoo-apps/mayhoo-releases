@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.38 (2026-12-17, 416bebc)
+- 🎨 A new app icon, and a new opening picture with Hootie.
+
 ## 0.37 (2026-12-16, c8f8cb2)
 - The game's name at the top is bright white now, so it's easier to read over the picture.
 - Adjust frequency of popups.
