@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.69 (2026-12-17, 416bebc)
+- 🎨 A new app icon, and a new opening picture with Hootie.
+
 ## 0.68 (2026-12-17, 8748357)
 - 🎉 Play with people on one phone in every game but Mahjong Solitaire. Tap Add a person when you set up a game, mix people and computer players, and pass the phone. Your hand or saved cards turn face down until the next person has it.
 
