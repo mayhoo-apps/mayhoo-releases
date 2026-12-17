@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.60 (2026-12-17, 416bebc)
+- 🎨 A new app icon, and a new opening picture with Hoots.
+- The grown-ups lock in Settings never shows the right number twice.
+
 ## 0.59 (2026-12-16, b29c0ee)
 - ✨ Play with your own name! A grown-up can type it in Settings (hold the Grown-ups button). If more than one kid plays, leave it blank and the games say "You".
 - Who goes first changes from game to game in Go Fish, Memory and Old Maid.
