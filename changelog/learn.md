@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.77 (2026-12-17, 416bebc)
+- 🎨 A new app icon, and a new opening picture with Hootie.
+
 ## 0.76 (2026-12-16, ae45969)
 - Math Flash: the streak calendar goes back only as far as your first round.
 
