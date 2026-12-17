@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.67 (2026-12-17, 6f8e447)
+- ✨ A new game opens a setup screen: pick who plays, set each computer player to Easy, Medium or Hard, and choose Points to win in Jewelers. It remembers your last table.
+- ✨ The computer players play in their own way now. Easy ones make mistakes, and bold, careful and tricky ones each go about it differently. New tables start with Easy.
+- Mosaic: the game ends if three rounds go by and nobody can set a tile.
+
 ## 0.66 (2026-12-16, 297c188)
 - 🐛 The drop-down under a game shows the number of players or layout you just picked. It kept showing the old one.
 
