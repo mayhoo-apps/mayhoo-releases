@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.72 (2026-12-17, f32582d)
+- Closing one of Hootie's cards no longer rushes the bots through their turn.
+
 ## 0.71 (2026-12-17, 6a4ea49)
 - Bots wait while Hootie explains something, so you never miss their turn.
 - Shut the Box: the result no longer covers the score.
