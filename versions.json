@@ -2,6 +2,17 @@
  {
   "assets": [
    {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261217-0348-sort-v0.116/mayhoo-sort-0.116.apk",
+    "name": "mayhoo-sort-0.116.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261217-0348-sort-v0.116"
+ },
+ {
+  "assets": [
+   {
     "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261217-0335-numbers-v0.55/mayhoo-numbers-0.55.apk",
     "name": "mayhoo-numbers-0.55.apk"
    }
@@ -53,17 +64,6 @@
   "draft": false,
   "prerelease": false,
   "tag_name": "20261217-0259-tiles-v0.68"
- },
- {
-  "assets": [
-   {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261217-0249-sort-v0.113/mayhoo-sort-0.113.apk",
-    "name": "mayhoo-sort-0.113.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261217-0249-sort-v0.113"
  },
  {
   "assets": [
