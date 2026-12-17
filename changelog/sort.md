@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.116 (2026-12-17, 4f596ba)
+- Parking sort: Hootie no longer gives a hint that can leave you stuck when cars are circling.
+
 ## 0.115 (2026-12-17, abf6d4e)
 - The Undo arrow at the top now works wherever you tap it.
 
