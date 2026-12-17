@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.56 (2026-12-17, 416bebc)
+- 🎨 A new app icon, and a new opening picture with Hootie.
+
 ## 0.55 (2026-12-17, c6a6420)
 - ✨ Finished a mini game and want more? Bowling, mini golf, Disc Golf and Owl Lake now offer "Finish the full game", and your score carries on. Or start a new mini game.
 - 🎉 Seven new mini golf holes make 32: Treasure Island, Mystery Pipes, Owl Pyramid, Clockwork, Snail Shell, Switchbacks and Owl Castle. Every mini game has at least one of the big ones in it.
