@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.143 (2026-12-17, 416bebc)
+- 🎨 A new app icon, and a new opening picture with Hootie.
+
 ## 0.142 (2026-12-16, ae45969)
 - Adjust frequency of popups.
 - Calendar: days without a puzzle are gray now, and it goes back only as far as the first puzzle.
