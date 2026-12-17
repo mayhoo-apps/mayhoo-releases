@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.117 (2026-12-17, 416bebc)
+- 🎨 A new app icon, and a new opening picture with Hootie.
+
 ## 0.116 (2026-12-17, 4f596ba)
 - Parking sort: Hootie no longer gives a hint that can leave you stuck when cars are circling.
 
