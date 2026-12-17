@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.69 (2026-12-17, 416bebc)
+- 🎨 A new app icon, and a new opening picture with Hootie.
+
 ## 0.68 (2026-12-16, c7f808b)
 - Left Right Hoot: the dice keep clear of everyone's acorns, and the player across the table keeps theirs behind them.
 
