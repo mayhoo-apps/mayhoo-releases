@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.114 (2026-12-17, 114d62c)
+- Parking sort: Hootie's hints now lead all the way to a finished level instead of going in circles.
+- Parking sort: a full road no longer counts as a traffic jam while the garage those cars need just has its gate shut for a moment.
+- Parking sort: cars that circle for a long time keep their distance.
+
 ## 0.113 (2026-12-17, 8748357)
 - Restart is back in plain sight, beside the level at the top.
 - Undo still works after you leave a level and come back to it.
