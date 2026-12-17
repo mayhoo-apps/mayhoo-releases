@@ -2,6 +2,15 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.55 (2026-12-17, c6a6420)
+- ✨ Finished a mini game and want more? Bowling, mini golf, Disc Golf and Owl Lake now offer "Finish the full game", and your score carries on. Or start a new mini game.
+- 🎉 Seven new mini golf holes make 32: Treasure Island, Mystery Pipes, Owl Pyramid, Clockwork, Snail Shell, Switchbacks and Owl Castle. Every mini game has at least one of the big ones in it.
+- Phone Putt is now called Pocket Putt.
+- Pocket Putt: on Back Door, Pipe Dream and Three Lanes the ball now rolls out of a pipe in the rail, not up out of the green.
+- Pocket Putt: on a steep hill, a ball that doesn't make it rolls back down.
+- Pocket Putt: round a bend, the aim and Hootie now go the way the lane goes.
+- The setup card says "Mini game" and "Full game" with how long each one is.
+
 ## 0.54 (2026-12-16, 3fd740e)
 - ✨ When a game ends, a big card says who won and the score, in all nine games.
 
