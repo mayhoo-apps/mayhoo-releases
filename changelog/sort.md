@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.115 (2026-12-17, abf6d4e)
+- The Undo arrow at the top now works wherever you tap it.
+
 ## 0.114 (2026-12-17, 114d62c)
 - Parking sort: Hootie's hints now lead all the way to a finished level instead of going in circles.
 - Parking sort: a full road no longer counts as a traffic jam while the garage those cars need just has its gate shut for a moment.
