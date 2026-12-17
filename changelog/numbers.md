@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.56 (2026-12-17, 416bebc)
+- 🎨 A new app icon, and a new opening picture with Hootie.
+
 ## 0.55 (2026-12-17, abf6d4e)
 - Figures: the Replay arrow at the top of a finished puzzle now works wherever you tap it.
 
