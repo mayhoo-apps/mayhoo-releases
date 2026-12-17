@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.71 (2026-12-17, 6a4ea49)
+- Bots wait while Hootie explains something, so you never miss their turn.
+- Shut the Box: the result no longer covers the score.
+
 ## 0.70 (2026-12-17, 72110fc)
 - ✨ A new game now asks who's playing. Add up to three bots or people, mix them at one table, and set each bot to Easy, Medium or Hard.
 - ✨ Shut the Box can be played against bots.
