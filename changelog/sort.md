@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.118 (2026-12-17, 72110fc)
+- After you finish a level, the second button says which level it jumps to, five ahead, in place of "Try a harder one".
+- Acorn Pop: fairer boards. Some levels, mostly past 30, dealt the same unlucky board every time and were close to impossible. Level 25 has a new board too.
+- Parking sort: Hootie marks the garage to tap with TAP and puts a dashed line around the one the cars will go to. With cars circling, he also says when to tap.
+
 ## 0.117 (2026-12-17, 416bebc)
 - 🎨 A new app icon, and a new opening picture with Hootie.
 
