@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.70 (2026-12-17, 9e97ecf)
+- Jewelers has moved to Mayhoo Strategy.
+
 ## 0.69 (2026-12-17, 416bebc)
 - 🎨 A new app icon, and a new opening picture with Hootie.
 
