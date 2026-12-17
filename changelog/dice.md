@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.70 (2026-12-17, 72110fc)
+- ✨ A new game now asks who's playing. Add up to three bots or people, mix them at one table, and set each bot to Easy, Medium or Hard.
+- ✨ Shut the Box can be played against bots.
+- Farkle's house rules are on that screen too, and the drop-downs are gone from the menu.
+
 ## 0.69 (2026-12-17, 416bebc)
 - 🎨 A new app icon, and a new opening picture with Hootie.
 
