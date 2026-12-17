@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.112 (2026-12-17, f0eb310)
+- Parking sort: cars that pull out no longer turn straight back into their own garage ahead of the cars already circling.
+- Adjust frequency of popups.
+
 ## 0.111 (2026-12-14, 00e3d1d)
 - The board stays put when you win: the line at the top always fits on one line.
 
