@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.68 (2026-12-17, 8748357)
+- 🎉 Play with people on one phone in every game but Mahjong Solitaire. Tap Add a person when you set up a game, mix people and computer players, and pass the phone. Your hand or saved cards turn face down until the next person has it.
+
 ## 0.67 (2026-12-17, 6f8e447)
 - ✨ A new game opens a setup screen: pick who plays, set each computer player to Easy, Medium or Hard, and choose Points to win in Jewelers. It remembers your last table.
 - ✨ The computer players play in their own way now. Easy ones make mistakes, and bold, careful and tricky ones each go about it differently. New tables start with Easy.
