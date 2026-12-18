@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.72 (2026-12-18, accbdd3)
+- A new game goes straight to "Who's playing?", with the rules behind the "?" at the top.
+- The big picture's dots now sit at the top left, under the Hub link.
+
 ## 0.71 (2026-12-18, dbf9c7b)
 - The title, Settings and the Hub link stay at the top of the menu as you scroll.
 - The big picture at the top takes turns with two more games, 15 seconds each.
