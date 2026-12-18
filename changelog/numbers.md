@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.58 (2026-12-18, accbdd3)
+- The big picture's dots now sit at the top left, under the Hub link.
+
 ## 0.57 (2026-12-18, dbf9c7b)
 - The title, Settings and the Hub link stay at the top of the menu as you scroll.
 - The big picture at the top takes turns with two more games, 15 seconds each.
