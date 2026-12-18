@@ -2,6 +2,17 @@
  {
   "assets": [
    {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261218-2359-hub-v0.120/mayhoo-hub-0.120.apk",
+    "name": "mayhoo-hub-0.120.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261218-2359-hub-v0.120"
+ },
+ {
+  "assets": [
+   {
     "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261218-2356-hub-v0.119/mayhoo-hub-0.119.apk",
     "name": "mayhoo-hub-0.119.apk"
    }
@@ -196,17 +207,6 @@
   "draft": false,
   "prerelease": false,
   "tag_name": "20261218-1504-words-v0.49"
- },
- {
-  "assets": [
-   {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261218-1006-hub-v0.117/mayhoo-hub-0.117.apk",
-    "name": "mayhoo-hub-0.117.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261218-1006-hub-v0.117"
  },
  {
   "assets": [
