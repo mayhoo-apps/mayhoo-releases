@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.47 (2026-12-18, 122a8bf)
+- The title, Settings and the Hub link stay at the top of the menu as you scroll.
+- The big picture at the top takes turns with two more games, 15 seconds each.
+- Modified upcoming puzzles.
+
 ## 0.46 (2026-12-18, 286cece)
 - Modified upcoming Word Search puzzles.
 
