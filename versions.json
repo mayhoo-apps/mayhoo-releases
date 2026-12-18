@@ -2,6 +2,39 @@
  {
   "assets": [
    {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261218-0733-rummy-v0.178/mayhoo-rummy-0.178.apk",
+    "name": "mayhoo-rummy-0.178.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261218-0733-rummy-v0.178"
+ },
+ {
+  "assets": [
+   {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261218-0731-cards-v0.155/mayhoo-cards-0.155.apk",
+    "name": "mayhoo-cards-0.155.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261218-0731-cards-v0.155"
+ },
+ {
+  "assets": [
+   {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261218-0729-arcade-v0.39/mayhoo-arcade-0.39.apk",
+    "name": "mayhoo-arcade-0.39.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261218-0729-arcade-v0.39"
+ },
+ {
+  "assets": [
+   {
     "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261218-0715-solitaire-v0.78/mayhoo-solitaire-0.78.apk",
     "name": "mayhoo-solitaire-0.78.apk"
    }
@@ -486,17 +519,6 @@
  {
   "assets": [
    {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261214-1115-arcade-v0.36/mayhoo-arcade-0.36.apk",
-    "name": "mayhoo-arcade-0.36.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261214-1115-arcade-v0.36"
- },
- {
-  "assets": [
-   {
     "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261214-1052-board-v0.46/mayhoo-board-0.46.apk",
     "name": "mayhoo-board-0.46.apk"
    }
@@ -515,28 +537,6 @@
   "draft": false,
   "prerelease": false,
   "tag_name": "20261214-0553-casino-v0.141"
- },
- {
-  "assets": [
-   {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261214-0509-cards-v0.152/mayhoo-cards-0.152.apk",
-    "name": "mayhoo-cards-0.152.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261214-0509-cards-v0.152"
- },
- {
-  "assets": [
-   {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261214-0454-rummy-v0.175/mayhoo-rummy-0.175.apk",
-    "name": "mayhoo-rummy-0.175.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261214-0454-rummy-v0.175"
  },
  {
   "assets": [
