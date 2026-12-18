@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.119 (2026-12-18, 973a044)
+- The big picture now takes turns through three apps every 15 seconds (the one you opened last, others opened in the last two days, then a few more), with dots under the owl. Swipe it to flip between them.
+
 ## 0.118 (2026-12-18, accbdd3)
 - Checking for updates now says when Mayhoo Hub itself has one, and offers it right away.
 - The big picture's dots now sit at the top left, under the owl.
