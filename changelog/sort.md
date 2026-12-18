@@ -2,6 +2,12 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.121 (2026-12-18, 700a79e)
+- Every level game: a SKIP button shows beside Restart when a level is giving you trouble (4 minutes, or 3 losses or restarts; not in Acorn Pop counted moves). A skipped level comes back after you solve 3 more.
+- Every level game: tap the level to go back to any level up to yours (type it or step with − and +), never past it. The "Jump to level" button and "Copy for a friend" are gone.
+- The title, Settings and the Hub link stay at the top of the menu as you scroll.
+- The big picture at the top takes turns with two more games, 15 seconds each.
+
 ## 0.120 (2026-12-17, 482f9cb)
 - Parking sort: a half-played level from before the new levels now starts over at the same level number.
 
