@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.51 (2026-12-18, accbdd3)
+- The big picture's dots now sit at the top left, under the Hub link.
+
 ## 0.50 (2026-12-18, d20c84d)
 - Modified upcoming puzzles.
 
