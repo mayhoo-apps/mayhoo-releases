@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.51 (2026-12-18, 2d2572f)
+- The title, Settings and the Hub link stay at the top of the menu as you scroll.
+- The big picture at the top takes turns with two more games, 15 seconds each.
+
 ## 0.48 (2026-12-16, ed13fb3)
 - ✨ A big card says who won at the end of every game, and why. The board stays in view so you can see how it ended.
 
