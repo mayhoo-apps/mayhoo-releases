@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.50 (2026-12-18, d20c84d)
+- Modified upcoming puzzles.
+
 ## 0.49 (2026-12-18, 8a11e67)
 - Modified upcoming puzzles.
 
