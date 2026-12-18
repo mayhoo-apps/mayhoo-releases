@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.46 (2026-12-18, 286cece)
+- Modified upcoming Word Search puzzles.
+
 ## 0.45 (2026-12-17, 416bebc)
 - 🎨 A new app icon, and a new opening picture with Hootie.
 
