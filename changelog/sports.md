@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.59 (2026-12-18, dbf9c7b)
+- The title, Settings and the Hub link stay at the top of the menu as you scroll.
+- The big picture at the top takes turns with two more games, 15 seconds each.
+
 ## 0.58 (2026-12-17, 9e97ecf)
 - Hoops: the ball and its shadow stay behind Hootie when a shot lands past him.
 
