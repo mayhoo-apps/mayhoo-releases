@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.117 (2026-12-18, 2d2572f)
+- The title and Settings stay at the top as you scroll.
+- The big picture at the top takes turns with two more apps, 15 seconds each.
+
 ## 0.116 (2026-12-17, 416bebc)
 - 🎨 A new app icon, and a new opening picture with Hootie.
 
