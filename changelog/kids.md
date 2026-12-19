@@ -2,6 +2,12 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.61 (2026-12-19, 9ccb1ae)
+- The support page is shorter: where support goes is one row of three icons, so the amounts, the Support button and Maybe later all fit on the screen.
+- Typing your name now asks for the keyboard outright, for tablets turned sideways where it didn't come up.
+- 🎨 The support page has a new look: Hoot's workshop, where support goes, then pick an amount.
+- 🎨 Settings shows your total record with a More link: tap it for each game on its own line.
+
 ## 0.60 (2026-12-17, 416bebc)
 - 🎨 A new app icon, and a new opening picture with Hoots.
 - The grown-ups lock in Settings never shows the right number twice.
