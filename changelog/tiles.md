@@ -2,6 +2,13 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.73 (2026-12-19, 6eca591)
+- 🎨 Settings has a new look: clear sections with small icons, the rows of each together in a card.
+- 🎨 The support page has a new look: Hoot's workshop, where support goes, then pick an amount.
+- 🎨 Settings shows your total record with a More link: tap it for each game on its own line.
+- Settings and the rules scroll cleanly under the back arrow.
+- The big picture at the top now changes every 8 seconds.
+
 ## 0.72 (2026-12-18, accbdd3)
 - A new game goes straight to "Who's playing?", with the rules behind the "?" at the top.
 - The big picture's dots now sit at the top left, under the Hub link.
