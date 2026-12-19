@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.59 (2026-12-19, 076c8fb)
+- 🎨 Settings has a new look: clear sections with small icons, the rows of each together in a card.
+- Settings and the rules scroll cleanly under the back arrow.
+- The big picture at the top now changes every 8 seconds.
+
 ## 0.58 (2026-12-18, accbdd3)
 - The big picture's dots now sit at the top left, under the Hub link.
 
