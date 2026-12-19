@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.125 (2026-12-19, 9ccb1ae)
+- The support page is shorter: where support goes is one row of three icons, so the amounts, the Support button and Maybe later all fit on the screen.
+- Pocket Change: during the first-box tour, a move the tour isn't on yet now says why, and a tap on Hootie's bubble skips the tour.
+
 ## 0.124 (2026-12-19, 543ed50)
 - 🎨 The support page has a new look: Hoot's workshop, where support goes, then pick an amount.
 
