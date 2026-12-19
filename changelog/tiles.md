@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.74 (2026-12-19, 48f9947)
+- The support page is shorter: where support goes is one row of three icons, so the amounts, the Support button and Maybe later all fit on the screen.
+- Typing your name now asks for the keyboard outright, for tablets turned sideways where it didn't come up.
+- In Settings, "Synced from Hub" sits on its own smaller line under your name, so the name no longer wraps.
+
 ## 0.73 (2026-12-19, 6eca591)
 - 🎨 Settings has a new look: clear sections with small icons, the rows of each together in a card.
 - 🎨 The support page has a new look: Hoot's workshop, where support goes, then pick an amount.
