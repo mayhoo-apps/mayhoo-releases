@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.81 (2026-12-19, fb7f415)
+- The support page is shorter: where support goes is one row of three icons, so the amounts, the Support button and Maybe later all fit on the screen.
+
 ## 0.80 (2026-12-19, 6eca591)
 - 🎨 Settings has a new look: clear sections with small icons, the rows of each together in a card.
 - 🎨 The support page has a new look: Hoot's workshop, where support goes, then pick an amount.
