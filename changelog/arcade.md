@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.41 (2026-12-19, 245e921)
+- Settings and the rules scroll cleanly under the back arrow.
+- The big picture at the top now changes every 8 seconds.
+
 ## 0.40 (2026-12-18, accbdd3)
 - The big picture's dots now sit at the top left, under the Hub link.
 
