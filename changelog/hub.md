@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.122 (2026-12-19, 076c8fb)
+- 🎨 Settings has a new look: clear sections with small icons, the rows of each together in a card.
+
 ## 0.121 (2026-12-19, 245e921)
 - Settings and the rules scroll cleanly under the back arrow.
 - The big picture now changes every 8 seconds.
