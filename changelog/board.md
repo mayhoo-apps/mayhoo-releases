@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.55 (2026-12-19, 6eca591)
+- 🎨 The support page has a new look: Hoot's workshop, where support goes, then pick an amount.
+- 🎨 Settings shows your total record with a More link: tap it for each game on its own line.
+
 ## 0.54 (2026-12-19, 6b70f11)
 - 🎨 Settings has a new look: clear sections with small icons, the rows of each together in a card.
 
