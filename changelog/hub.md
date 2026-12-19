@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.121 (2026-12-19, 245e921)
+- Settings and the rules scroll cleanly under the back arrow.
+- The big picture now changes every 8 seconds.
+
 ## 0.120 (2026-12-18, fd4946b)
 - The title at the top now reads "Mayhoo Hub".
 - The big picture now takes turns through three apps every 15 seconds (the one you opened last, others opened in the last two days, then a few more), with dots at the top left. Swipe it to flip between them.
