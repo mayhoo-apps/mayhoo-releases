@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.43 (2026-12-19, 6eca591)
+- 🎨 The support page has a new look: Hoot's workshop, where support goes, then pick an amount.
+
 ## 0.42 (2026-12-19, 6b70f11)
 - 🎨 Settings has a new look: clear sections with small icons, the rows of each together in a card.
 
