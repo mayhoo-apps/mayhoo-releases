@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 1.0.127 (2026-12-20, 2c5a4a3)
+- Small improvements and fixes.
+
 ## 0.126 (2026-12-20, ba016ee)
 - 🎨 The support page shows where support goes as a little flow: you, then art, building and store fees, into new games.
 
