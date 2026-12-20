@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.82 (2026-12-20, 834f0ce)
+- 🎨 The support page shows where support goes as a little flow: you, then art, building and store fees, into new games.
+
 ## 0.81 (2026-12-19, fb7f415)
 - The support page is shorter: where support goes is one row of three icons, so the amounts, the Support button and Maybe later all fit on the screen.
 
