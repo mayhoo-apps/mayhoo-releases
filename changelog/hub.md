@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.126 (2026-12-20, ba016ee)
+- 🎨 The support page shows where support goes as a little flow: you, then art, building and store fees, into new games.
+
 ## 0.125 (2026-12-20, ef799a0)
 - Apps on Google Play testing that aren't on GitHub yet, like Strategy and Party, now say Get instead of Soon.
 
