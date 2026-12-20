@@ -2,6 +2,50 @@
  {
   "assets": [
    {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261220-0034-sports-v0.62/mayhoo-sports-0.62.apk",
+    "name": "mayhoo-sports-0.62.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261220-0034-sports-v0.62"
+ },
+ {
+  "assets": [
+   {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261220-0022-board-v0.56/mayhoo-board-0.56.apk",
+    "name": "mayhoo-board-0.56.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261220-0022-board-v0.56"
+ },
+ {
+  "assets": [
+   {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261219-2344-arcade-v0.44/mayhoo-arcade-0.44.apk",
+    "name": "mayhoo-arcade-0.44.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261219-2344-arcade-v0.44"
+ },
+ {
+  "assets": [
+   {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261219-2342-learn-v0.81/mayhoo-learn-0.81.apk",
+    "name": "mayhoo-learn-0.81.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261219-2342-learn-v0.81"
+ },
+ {
+  "assets": [
+   {
     "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261219-2324-tiles-v0.74/mayhoo-tiles-0.74.apk",
     "name": "mayhoo-tiles-0.74.apk"
    }
@@ -409,28 +453,6 @@
  {
   "assets": [
    {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261219-0657-board-v0.53/mayhoo-board-0.53.apk",
-    "name": "mayhoo-board-0.53.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261219-0657-board-v0.53"
- },
- {
-  "assets": [
-   {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261219-0636-arcade-v0.41/mayhoo-arcade-0.41.apk",
-    "name": "mayhoo-arcade-0.41.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261219-0636-arcade-v0.41"
- },
- {
-  "assets": [
-   {
     "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261218-2225-tiles-v0.72/mayhoo-tiles-0.72.apk",
     "name": "mayhoo-tiles-0.72.apk"
    }
@@ -482,28 +504,6 @@
   "draft": false,
   "prerelease": false,
   "tag_name": "20261218-2156-learn-v0.79"
- },
- {
-  "assets": [
-   {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261218-0903-sports-v0.59/mayhoo-sports-0.59.apk",
-    "name": "mayhoo-sports-0.59.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261218-0903-sports-v0.59"
- },
- {
-  "assets": [
-   {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261218-0841-learn-v0.78/mayhoo-learn-0.78.apk",
-    "name": "mayhoo-learn-0.78.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261218-0841-learn-v0.78"
  },
  {
   "assets": [
