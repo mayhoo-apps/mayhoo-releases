@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.76 (2026-12-20, 97f23dc)
+- Mosaic: Easy computer players are much easier now. Medium and Hard play as before.
+
 ## 0.75 (2026-12-20, 834f0ce)
 - 🎨 The support page shows where support goes as a little flow: you, then art, building and store fees, into new games.
 
