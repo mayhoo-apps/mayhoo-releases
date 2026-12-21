@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.127 (2026-12-21, 2ee8a24)
+- The game's name now sits at the left, beside the back arrow, with more room for the icons.
+- Mix has crossing arrows beside the word.
+
 ## 0.126 (2026-12-20, ba016ee)
 - 🎨 The support page shows where support goes as a little flow: you, then art, building and store fees, into new games.
 
