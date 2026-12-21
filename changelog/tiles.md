@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.79 (2026-12-21, 2ee8a24)
+- The game's name now sits at the left, beside the back arrow, with more room for the icons.
+- Mahjong: Shuffle and New have their own icons.
+
 ## 0.78 (2026-12-21, fa639e1)
 - Mahjong: Undo shows its arrow beside the word.
 
