@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.65 (2026-12-21, 2ee8a24)
+- The game's name now sits at the left, beside the back arrow, with more room for the icons.
+
 ## 0.64 (2026-12-21, c0bb90f)
 - Hootie is easier to beat. He misses more in Hoops, bowls lower scores, and loses more fish at Owl Lake.
 
