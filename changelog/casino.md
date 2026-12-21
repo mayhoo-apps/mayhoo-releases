@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.151 (2026-12-21, 67a1641)
+- 🎉 Google Play Games: connect in Settings to earn 32 achievements, for rounds played in every game, Texas Hold'em hands and clearing the table.
+
 ## 0.150 (2026-12-21, 2ee8a24)
 - Clear is now called Cancel, with an x: it takes back your bets.
 - The game's name now sits at the left, beside the back arrow, with more room for the icons.
