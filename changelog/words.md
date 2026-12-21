@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.56 (2026-12-21, fa639e1)
+- The broom now replays a finished puzzle too: one icon for "this puzzle from the start".
+
 ## 0.55 (2026-12-20, ba016ee)
 - 🎨 The support page shows where support goes as a little flow: you, then art, building and store fees, into new games.
 
