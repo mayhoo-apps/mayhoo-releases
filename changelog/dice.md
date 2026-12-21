@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.79 (2026-12-21, 2ee8a24)
+- Shut the Box: Clear is now called Cancel, with an x.
+- The game's name now sits at the left, beside the back arrow, with more room for the icons.
+
 ## 0.78 (2026-12-20, ba016ee)
 - 🎨 The support page shows where support goes as a little flow: you, then art, building and store fees, into new games.
 
