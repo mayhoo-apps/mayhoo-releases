@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.78 (2026-12-21, fa639e1)
+- Mahjong: Undo shows its arrow beside the word.
+
 ## 0.77 (2026-12-20, f83bda9)
 - Mosaic: Medium computer players are a little easier, so Easy, Medium and Hard are evenly spread.
 
