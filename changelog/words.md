@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.57 (2026-12-21, 2ee8a24)
+- The game's name now sits at the left, beside the back arrow, with more room for the icons.
+- Mix and Shuffle have the same crossing arrows, Delete and Enter have their own icons, and Clear in Fourfold is now Cancel.
+
 ## 0.56 (2026-12-21, fa639e1)
 - The broom now replays a finished puzzle too: one icon for "this puzzle from the start".
 
