@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.46 (2026-12-21, 2ee8a24)
+- The game's name now sits at the left, beside the back arrow, with more room for the icons.
+- Restart has a broom beside the word.
+
 ## 0.45 (2026-12-20, 834f0ce)
 - 🎨 The support page shows where support goes as a little flow: you, then art, building and store fees, into new games.
 
