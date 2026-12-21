@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.58 (2026-12-21, fa639e1)
+- Undo shows its arrow beside the word.
+
 ## 0.57 (2026-12-20, 834f0ce)
 - 🎨 The support page shows where support goes as a little flow: you, then art, building and store fees, into new games.
 
