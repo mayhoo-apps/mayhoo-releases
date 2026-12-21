@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.84 (2026-12-21, 2ee8a24)
+- The game's name now sits at the left, beside the back arrow, with more room for the icons.
+- Balance and Math Solitaire: Start over and New game have their own icons.
+
 ## 0.83 (2026-12-21, fa639e1)
 - Undo's arrow now matches the other Mayhoo games.
 
