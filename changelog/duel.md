@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.66 (2026-12-21, c0bb90f)
+- Settings now shows how many games you've played, and More lists them game by game.
+
 ## 0.65 (2026-12-20, ba016ee)
 - 🎨 The support page shows where support goes as a little flow: you, then art, building and store fees, into new games.
 
