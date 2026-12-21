@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.68 (2026-12-21, 2ee8a24)
+- The game's name now sits at the left, beside the back arrow, with more room for the icons.
+- In Settings, games from before each one was counted show as "Others".
+
 ## 0.67 (2026-12-21, 69d368e)
 - ✨ Every game now opens the same page: pick Practice, vs Hootie (Easy, Medium or Hard) or people, and it remembers what you picked.
 
