@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.64 (2026-12-21, c0bb90f)
+- Hootie is easier to beat. He misses more in Hoops, bowls lower scores, and loses more fish at Owl Lake.
+
 ## 0.63 (2026-12-20, 834f0ce)
 - 🎨 The support page shows where support goes as a little flow: you, then art, building and store fees, into new games.
 
