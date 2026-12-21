@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.67 (2026-12-21, 69d368e)
+- ✨ Every game now opens the same page: pick Practice, vs Hootie (Easy, Medium or Hard) or people, and it remembers what you picked.
+
 ## 0.66 (2026-12-21, c0bb90f)
 - Settings now shows how many games you've played, and More lists them game by game.
 
