@@ -2,6 +2,17 @@
  {
   "assets": [
    {
+    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261222-1923-solitaire-v1.0.96/mayhoo-solitaire-1.0.96.apk",
+    "name": "mayhoo-solitaire-1.0.96.apk"
+   }
+  ],
+  "draft": false,
+  "prerelease": false,
+  "tag_name": "20261222-1923-solitaire-v1.0.96"
+ },
+ {
+  "assets": [
+   {
     "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261222-1634-casino-v0.152/mayhoo-casino-0.152.apk",
     "name": "mayhoo-casino-0.152.apk"
    }
@@ -515,17 +526,6 @@
   "draft": false,
   "prerelease": false,
   "tag_name": "20261219-0723-cards-v0.158"
- },
- {
-  "assets": [
-   {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261219-0721-solitaire-v0.80/mayhoo-solitaire-0.80.apk",
-    "name": "mayhoo-solitaire-0.80.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261219-0721-solitaire-v0.80"
  },
  {
   "assets": [
