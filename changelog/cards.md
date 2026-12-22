@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 1.0.168 (2026-12-22, b307e70)
+- After your first achievement, the app offers once to connect to Google Play Games, if you haven't chosen yet.
+
 ## 0.159 (2026-12-19, 543ed50)
 - 🎨 The support page has a new look: Hoot's workshop, where support goes, then pick an amount.
 - 🎨 Settings shows your total record with a More link: tap it for each game on its own line.
