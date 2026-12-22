@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 1.0.86 (2026-12-22, e7e0ef1)
+- Fixed crashes on phones, tablets and Chromebooks with an older version of Android (Android 12).
+
 ## 1.0.85 (2026-12-21, 219c9d1)
 - 🎉 The first full release of Mayhoo Learn: Math Flash, Math Solitaire, Balance, Maps and Pin Drop.
 - Balance: Start over fits on one line again.
