@@ -2,6 +2,12 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.66 (2026-12-22, 673138e)
+- 🎉 Google Play Games: connect in Settings for 69 achievements, a weekly and an all-time leaderboard for every game, and your bests and fish book saved to your account.
+- After your first achievement, the app offers once to connect to Google Play Games, if you haven't chosen yet.
+- Your record now shows every game you finish, and your wins and losses against Hootie. Games alone used to be kept as wins.
+- Fixed crashes on phones, tablets and Chromebooks with an older version of Android (Android 12).
+
 ## 0.65 (2026-12-21, 2ee8a24)
 - The game's name now sits at the left, beside the back arrow, with more room for the icons.
 
