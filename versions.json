@@ -530,17 +530,6 @@
  {
   "assets": [
    {
-    "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261219-0723-cards-v0.158/mayhoo-cards-0.158.apk",
-    "name": "mayhoo-cards-0.158.apk"
-   }
-  ],
-  "draft": false,
-  "prerelease": false,
-  "tag_name": "20261219-0723-cards-v0.158"
- },
- {
-  "assets": [
-   {
     "browser_download_url": "https://github.com/mayhoo-apps/mayhoo-releases/releases/download/20261217-0452-kids-v0.60/mayhoo-kids-0.60.apk",
     "name": "mayhoo-kids-0.60.apk"
    }
