@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.167 (2026-12-22, 58595a5)
+- After your first achievement, the app offers once to connect to Google Play Games, if you haven't chosen yet.
+- Your daily calendar and streak now sync between phones through Play Games. Days solved on either phone show on both, and a day solved on time on either phone counts for the streak.
+
 ## 0.143 (2026-12-17, 416bebc)
 - 🎨 A new app icon, and a new opening picture with Hootie.
 

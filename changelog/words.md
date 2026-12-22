@@ -2,11 +2,15 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.60 (2026-12-22, 3686820)
+- After your first achievement, the app offers once to connect to Google Play Games, if you haven't chosen yet.
+
 ## 0.59 (2026-12-22, f28a627)
 - Small improvements and fixes.
 
 ## 0.58 (2026-12-22, af2a10c)
-- Small improvements and fixes.
+- 🎉 Google Play Games (optional): connect in Settings for 37 achievements and leaderboards for puzzles solved on their own day.
+- Your daily calendars and streaks sync between phones once you connect.
 
 ## 0.57 (2026-12-21, 2ee8a24)
 - The game's name now sits at the left, beside the back arrow, with more room for the icons.

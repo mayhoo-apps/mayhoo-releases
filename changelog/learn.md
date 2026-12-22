@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 1.0.85 (2026-12-21, 219c9d1)
+- 🎉 The first full release of Mayhoo Learn: Math Flash, Math Solitaire, Balance, Maps and Pin Drop.
+- Balance: Start over fits on one line again.
+
 ## 0.84 (2026-12-21, 2ee8a24)
 - The game's name now sits at the left, beside the back arrow, with more room for the icons.
 - Balance and Math Solitaire: Start over and New game have their own icons.
