@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.80 (2026-12-22, e7e0ef1)
+- Fixed crashes on phones, tablets and Chromebooks with an older version of Android (Android 12).
+
 ## 0.79 (2026-12-21, 2ee8a24)
 - Shut the Box: Clear is now called Cancel, with an x.
 - The game's name now sits at the left, beside the back arrow, with more room for the icons.
