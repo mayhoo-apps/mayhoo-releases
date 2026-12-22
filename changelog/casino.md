@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.152 (2026-12-22, 41160f6)
+- After your first achievement, the app offers once to connect to Google Play Games, if you haven't chosen yet.
+
 ## 0.151 (2026-12-21, 67a1641)
 - 🎉 Google Play Games: connect in Settings to earn 32 achievements, for rounds played in every game, Texas Hold'em hands and clearing the table.
 
