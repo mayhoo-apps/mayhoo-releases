@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.58 (2026-12-22, af2a10c)
+- Small improvements and fixes.
+
 ## 0.57 (2026-12-21, 2ee8a24)
 - The game's name now sits at the left, beside the back arrow, with more room for the icons.
 - Mix and Shuffle have the same crossing arrows, Delete and Enter have their own icons, and Clear in Fourfold is now Cancel.
