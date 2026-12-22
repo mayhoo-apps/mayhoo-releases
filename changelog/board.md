@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.60 (2026-12-22, ca6191f)
+- ✨ Google Play Games (optional): achievements for games played, wins, and wins on Hard.
+
 ## 0.59 (2026-12-21, 2ee8a24)
 - The game's name now sits at the left, beside the back arrow, with more room for the icons.
 - Setting up your masks: Shuffle has crossing arrows and Clear is now Cancel, with an x.
