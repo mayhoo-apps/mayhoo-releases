@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.128 (2026-12-22, 9b67a33)
+- Fixed crashes on phones, tablets and Chromebooks with an older version of Android (Android 12).
+
 ## 0.127 (2026-12-21, 2ee8a24)
 - The game's name now sits at the left, beside the back arrow, with more room for the icons.
 - Mix has crossing arrows beside the word.
