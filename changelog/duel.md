@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.70 (2026-12-22, b307e70)
+- After your first achievement, the app offers once to connect to Google Play Games, if you haven't chosen yet.
+
 ## 0.68 (2026-12-21, 2ee8a24)
 - The game's name now sits at the left, beside the back arrow, with more room for the icons.
 - In Settings, games from before each one was counted show as "Others".
