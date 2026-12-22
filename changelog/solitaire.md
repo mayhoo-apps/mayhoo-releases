@@ -2,6 +2,10 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 1.0.96 (2026-12-22, c82793c)
+- In Settings, Our other games says Get only for games you can get now. The rest say Soon.
+- Fixed crashes on phones, tablets and Chromebooks with an older version of Android (Android 12).
+
 ## 1.0.95 (2026-12-22, 58595a5)
 - After your first achievement, the app offers once to connect to Google Play Games, if you haven't chosen yet.
 
