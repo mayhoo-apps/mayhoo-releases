@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.61 (2026-12-22, 1ead8ac)
+- Fixed crashes on phones, tablets and Chromebooks with an older version of Android (Android 12 or 13).
+
 ## 0.60 (2026-12-22, 3686820)
 - After your first achievement, the app offers once to connect to Google Play Games, if you haven't chosen yet.
 
