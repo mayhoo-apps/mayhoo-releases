@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 1.0.128 (2026-12-22, e7e0ef1)
+- Fixed crashes on phones, tablets and Chromebooks with an older version of Android (Android 12).
+
 ## 1.0.127 (2026-12-20, 2c5a4a3)
 - Small improvements and fixes.
 
