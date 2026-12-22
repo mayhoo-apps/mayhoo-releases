@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.63 (2026-12-22, e7e0ef1)
+- Fixed crashes on phones, tablets and Chromebooks with an older version of Android (Android 12).
+
 ## 0.62 (2026-12-20, ba016ee)
 - 🎨 The support page shows where support goes as a little flow: you, then art, building and store fees, into new games.
 
