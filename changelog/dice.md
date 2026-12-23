@@ -2,6 +2,11 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.81 (2026-12-23, 9045321)
+- ✨ Google Play Games (optional): connect in Settings for 40 achievements, leaderboards for your best Hootzee and lowest Shut the Box scores, and your record saved to your account.
+- After your first achievement, the app offers once to connect to Google Play Games, if you haven't chosen yet.
+- Hootzee alone now counts as a game played in your record, not a win, since there's nobody to beat.
+
 ## 0.80 (2026-12-22, e7e0ef1)
 - Fixed crashes on phones, tablets and Chromebooks with an older version of Android (Android 12).
 
