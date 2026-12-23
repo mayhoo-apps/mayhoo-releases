@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.82 (2026-12-23, a75a7fb)
+- Shut the Box: a new lowest score reaches the leaderboard right away, and a perfect 0 counts.
+
 ## 0.81 (2026-12-23, 9045321)
 - ✨ Google Play Games (optional): connect in Settings for 40 achievements, leaderboards for your best Hootzee and lowest Shut the Box scores, and your record saved to your account.
 - After your first achievement, the app offers once to connect to Google Play Games, if you haven't chosen yet.
