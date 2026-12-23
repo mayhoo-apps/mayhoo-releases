@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 1.0.83 (2026-12-23, a879ae1)
+- Small improvements and fixes.
+
 ## 0.82 (2026-12-23, a75a7fb)
 - Shut the Box: a new lowest score reaches the leaderboard right away, and a perfect 0 counts.
 
