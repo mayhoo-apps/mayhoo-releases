@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 1.0.129 (2026-12-24, 71986e8)
+- New on the list: Mayhoo Game Night, team games for one phone.
+
 ## 1.0.128 (2026-12-22, e7e0ef1)
 - Fixed crashes on phones, tablets and Chromebooks with an older version of Android (Android 12).
 
