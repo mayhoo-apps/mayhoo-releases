@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 1.0.82 (2026-12-24, 8ab6424)
+- 🎉 Google Play Games: 52 achievements to earn, and your wins kept in Play Games. Signing in is optional: you can connect after your first game, or from Settings.
+
 ## 0.81 (2026-12-24, 093b6f1)
 - 🎉 Google Play Games: 52 achievements to earn, and your wins kept in Play Games. Signing in is optional: you can connect after your first game, or from Settings.
 
