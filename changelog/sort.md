@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.129 (2026-12-26, ef46e9d)
+- ✨ Google Play Games: connect if you like, and your place in each level game comes with you to a new phone. No account needed to play.
+
 ## 0.128 (2026-12-22, 9b67a33)
 - Fixed crashes on phones, tablets and Chromebooks with an older version of Android (Android 12).
 
