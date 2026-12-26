@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.65 (2026-12-26, 53011a7)
+- ✨ Google Play Games (optional): connect in Settings to keep your Daily Puzzle streak and your best times on your Google account, and for a leaderboard of Daily Puzzles finished on their own day. After your first puzzle the app offers once to connect, if you haven't chosen yet.
+
 ## 0.64 (2026-12-22, e7e0ef1)
 - Fixed crashes on phones, tablets and Chromebooks with an older version of Android (Android 12).
 
