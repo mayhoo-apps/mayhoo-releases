@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 0.48 (2026-12-26, 53011a7)
+- ✨ Connect to Google Play Games in Settings, if you like: your levels, stars and best scores come with you to a new phone, and each game has a leaderboard for the highest level reached.
+
 ## 0.47 (2026-12-22, 9b67a33)
 - Fixed crashes on phones, tablets and Chromebooks with an older version of Android (Android 12).
 
