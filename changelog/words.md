@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 1.0.62 (2026-12-26, 59178e6)
+- 🏆 Word of the Day achievements: read the word on its own day 90, 180, 360 and 720 times.
+
 ## 0.61 (2026-12-22, 1ead8ac)
 - Fixed crashes on phones, tablets and Chromebooks with an older version of Android (Android 12 or 13).
 
