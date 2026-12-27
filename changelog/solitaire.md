@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 1.0.97 (2026-12-27, 294a622)
+- In Settings, Our other games shows every app's whole name.
+
 ## 1.0.96 (2026-12-22, c82793c)
 - In Settings, Our other games says Get only for games you can get now. The rest say Soon.
 - Fixed crashes on phones, tablets and Chromebooks with an older version of Android (Android 12).
