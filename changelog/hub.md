@@ -2,6 +2,9 @@
 
 Newest first. The app shows the notes for every version newer than the one you have.
 
+## 1.0.131 (2026-12-27, 126fee8)
+- In Settings, Our other games shows every app's whole name.
+
 ## 1.0.129 (2026-12-24, 71986e8)
 - New on the list: Mayhoo Game Night, team games for one phone.
 
